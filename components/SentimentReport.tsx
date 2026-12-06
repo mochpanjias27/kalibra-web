@@ -117,7 +117,7 @@ export default function SentimentReport() {
           {/* KPI */}
           <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {[
-              { l: "IKP terkini", v: live.meta.latest ?? 0, f: (v: number) => v.toFixed(1), sub: "skala 0–100", tone: "text-ink" },
+              { l: "IKP terkini", v: live.meta.latest ?? 0, f: (v: number) => v.toFixed(1), sub: (live.meta.latest ?? 50) >= 60 ? "di atas normal (50)" : (live.meta.latest ?? 50) < 40 ? "di bawah normal (50)" : "sekitar normal (50)", tone: "text-ink" },
               { l: "Berita hari ini", v: ts.n, f: (v: number) => Math.round(v).toString(), sub: today ? fmtDay(today.date) : "", tone: "text-ink" },
               { l: "Bernada negatif", v: ts.neg, f: (v: number) => `${Math.round(v * 100)}%`, sub: `${tc.neg} berita`, tone: "text-amber-500" },
               { l: "Bernada positif", v: ts.pos, f: (v: number) => `${Math.round(v * 100)}%`, sub: `${tc.pos} berita`, tone: "text-leaf-700" },
@@ -222,7 +222,10 @@ export default function SentimentReport() {
                         {it.rule && <span className="text-ink-mute"> · dikoreksi: “{it.rule}”</span>}
                       </div>
                     </div>
-                    <Pill label={it.label} score={it.score} rule={it.rule} />
+                    <div className="flex shrink-0 flex-col items-end gap-1">
+                      <Pill label={it.label} score={it.score} rule={it.rule} />
+                      {it.scope === "luar" && <span title="Berita luar negeri: ditampilkan, tetapi tidak dihitung dalam IKP Indonesia" className="rounded-full bg-paper px-2 py-0.5 text-[10px] text-ink-faint ring-1 ring-paper-line">luar negeri · tidak dihitung</span>}
+                    </div>
                   </motion.li>
                 ))}
               </AnimatePresence>
@@ -234,6 +237,35 @@ export default function SentimentReport() {
               </div>
             )}
           </Card>
+
+          {live.meta.relative && (
+            <Card title="Bagaimana IKP hari ini dihitung" sub="IKP adalah indeks relatif: 50 berarti tingkat ketidaktentuan normal, di atas 50 lebih bergejolak dari biasanya.">
+              <div className="grid gap-4 text-sm md:grid-cols-4">
+                {[
+                  { k: "Proporsi berita negatif hari ini", v: `${(live.meta.relative.pNeg * 100).toFixed(1)}%` },
+                  { k: "Proporsi normal (acuan)", v: `${(live.meta.relative.baselineMean * 100).toFixed(1)}% ± ${(live.meta.relative.baselineSd * 100).toFixed(1)}` },
+                  { k: "Simpangan dari normal (z)", v: `${live.meta.relative.zNeg >= 0 ? "+" : ""}${live.meta.relative.zNeg.toFixed(2)}` },
+                  { k: "Hari acuan", v: `${live.meta.relative.baselineDays} hari live` },
+                ].map((x) => (
+                  <div key={x.k} className="rounded-2xl bg-paper p-4 ring-1 ring-paper-line">
+                    <div className="text-xs text-ink-mute">{x.k}</div>
+                    <div className="mt-1 text-lg font-medium tabular-nums">{x.v}</div>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-4 text-xs leading-relaxed text-ink-mute">
+                IKP = 50 + 12 × (0,7·z<sub>negatif</sub> + 0,3·z<sub>volume</sub>), dibatasi 0–100 lalu dihaluskan (EWMA). Komponen volume baru dipakai setelah 14 hari data.
+                {live.meta.relative.priorWeight > 0.2 && (
+                  <> Karena data live masih sedikit, acuan normal masih bergantung pada asumsi awal (proporsi negatif 15% ± 6%) dengan bobot {Math.round(live.meta.relative.priorWeight * 100)}%. Bobot asumsi ini menyusut otomatis seiring bertambahnya hari pengumpulan, sehingga angka IKP minggu-minggu awal sebaiknya dibaca dengan hati-hati.</>
+                )}
+                {(() => {
+                  const cer = Object.values(live.meta.ceremonialSkipped ?? {}).reduce((a, b) => a + b, 0);
+                  const fr = live.meta.foreignToday ?? 0;
+                  return cer || fr ? <> Tidak dihitung pada pengumpulan terakhir: {cer ? `${cer} berita seremonial (peresmian, penghargaan, agenda wisata, dan sejenisnya)` : ""}{cer && fr ? " dan " : ""}{fr ? `${fr} berita luar negeri hari ini` : ""}.</> : null;
+                })()}
+              </p>
+            </Card>
+          )}
 
           <div className="rounded-3xl bg-paper p-5 text-xs leading-relaxed text-ink-mute ring-1 ring-paper-line">
             <span className="font-medium text-ink-soft">Cara membaca. </span>

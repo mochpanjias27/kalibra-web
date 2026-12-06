@@ -12,11 +12,14 @@ export interface IkpMeta {
   liveDays?: number;
   proxyDays?: number;
   ruleOverridesToday?: number;
+  foreignToday?: number;
+  ceremonialSkipped?: Record<string, number>;
+  relative?: { pNeg: number; baselineMean: number; baselineSd: number; zNeg: number; zVol: number; baselineDays: number; priorWeight: number } | null;
 }
 export type Label = "negative" | "neutral" | "positive";
 export interface Counts { pos: number; neu: number; neg: number }
 export interface LiveDay extends Counts { date: string; value: number; source: string; n?: number; bySource?: Record<string, Counts> }
-export interface LiveItem { id: string; date: string; headline: string; url: string; source: string; via: string; published: string | null; collected: string; label: Label; score: number | null; rule?: string | null; modelLabel?: Label | null }
+export interface LiveItem { id: string; date: string; headline: string; url: string; source: string; via: string; published: string | null; collected: string; label: Label; score: number | null; rule?: string | null; modelLabel?: Label | null; scope?: "dalam" | "luar" }
 export interface LiveRaw { days: LiveDay[]; items: LiveItem[]; terms: Record<Label, [string, number][]> | null }
 export type IkpState =
   | { status: "loading" | "fallback"; series: IkpPoint[]; meta: null; raw: null }

@@ -109,6 +109,15 @@ const BUKAN = /^(cara|cek|link|daftar|jadwal|syarat|berapa|apa itu|kapan|simak|r
 const isPolitikRaw = (t) => { const s = ` ${norm(t)} `; return POLITIK.some((k) => s.includes(` ${k} `) || s.includes(` ${k},`) || s.includes(`${k} `)); };
 export const isPolitik = (t) => !BUKAN.test(norm(t)) && isPolitikRaw(t);
 
+// Berita seremonial/advertorial: kegiatan rutin yang tidak membawa ketidakpastian. Tidak dihitung.
+const SEREMONIAL = /\b(raih|meraih|terima|menerima|beri|memberi|serahkan|menyerahkan) (penghargaan|anugerah|award|apresiasi)|\bpenghargaan\b|\banugerah\b|\bperesmian\b|\bresmikan\b|\bmeresmikan\b|\bluncurkan\b|\bmeluncurkan\b|\bpeluncuran\b|\bexpo\b|\bfestival\b|\bpameran\b|\bbazar\b|\bagenda wisata\b|\bhut ke-?\d+|\bhari jadi\b|\bhjk[a-z]*\b|\bwisuda|\bsosialisasi\b|\bbimtek\b|\bsilaturahmi\b|\bhalal bihalal\b|\btanam (\d[\d.]* )?bibit\b|\bmangrove\b|\bjalan sehat\b|\bfun run\b|\blomba\b|\bhadirkan\b|\bgandeng\b|\bteken mou\b|\bmou\b|\bkunjungan kerja\b|\bkunker\b|\bpelantikan pengurus\b|\bsyukuran\b/i;
+export const isSeremonial = (t) => SEREMONIAL.test(norm(t));
+
+// Berita luar negeri: disimpan di laporan tetapi tidak dihitung dalam IKP Indonesia.
+const ASING = /\b(as|amerika|trump|biden|gedung putih|pentagon|washington|china|tiongkok|beijing|xi jinping|rusia|putin|kremlin|ukraina|israel|gaza|palestina|iran|korea|korsel|korut|jepang|malaysia|singapura|thailand|filipina|vietnam|myanmar|australia|eropa|uni eropa|inggris|prancis|jerman|india|pakistan|turki|arab saudi|nato|taiwan|negara tetangga|tetangga ri)\b/i;
+const DOMESTIK = /\b(indonesia|ri|nkri|prabowo|gibran|dpr|dprd|mpr|kpk|polri|tni|kejagung|kejaksaan|mk|ma|kpu|bawaslu|menteri|menkeu|mendag|kementerian|pemprov|pemkab|pemkot|gubernur|bupati|wali kota|jakarta|rupiah|ihsg|bei|bi rate|bank indonesia|ojk|danantara|apbn|apbd|papua|jawa|sumatera|kalimantan|sulawesi|bali|ntt|ntb|maluku|aceh)\b/i;
+export const isAsing = (t) => { const s = norm(t); return /tetangga ri|negara tetangga/.test(s) || (ASING.test(s) && !DOMESTIK.test(s)); };
+
 const errMsg = (e) => [e?.message, e?.cause?.code || e?.cause?.message].filter(Boolean).join(": ");
 
 async function getOnce(url, json, timeout, fetchImpl) {
@@ -201,6 +210,7 @@ function parseRss(xml, source) {
   return items;
 }
 
+const SEREMONIAL_COUNT = {};
 export async function fetchRss(fetchImpl) {
   const out = [];
   const stats = {};
@@ -208,7 +218,10 @@ export async function fetchRss(fetchImpl) {
     const source = new URL(url).hostname.replace(/^www\.|^rss\.|^news\./, "");
     try {
       const xml = await get(url, { fetchImpl });
-      const items = parseRss(xml, source).filter((i) => isPolitik(i.title)).slice(0, 40);
+      const all = parseRss(xml, source).filter((i) => isPolitik(i.title));
+      const cer = all.filter((i) => isSeremonial(i.headline));
+      SEREMONIAL_COUNT[source] = (SEREMONIAL_COUNT[source] || 0) + cer.length;
+      const items = all.filter((i) => !isSeremonial(i.headline)).slice(0, 40);
       out.push(...items);
       stats[source] = (stats[source] || 0) + items.length;
     } catch (e) {
@@ -324,7 +337,35 @@ export function topTerms(items, k = 12) {
   return { negative: pick(out.negative), neutral: pick(out.neutral), positive: pick(out.positive) };
 }
 
-// ---------- IKP ----------
+// ---------- IKP relatif ----------
+// IKP = 50 + 12·(0,7·z_neg + 0,3·z_vol), dibatasi 0–100, lalu dihaluskan EWMA.
+// z dihitung terhadap acuan = hari-hari live sebelumnya (maks. 90 hari). Selama acuan masih
+// sedikit, acuan dicampur dengan nilai awal (prior) berbobot PRIOR_DAYS hari semu.
+export const PRIOR = { pNegMean: 0.15, pNegSd: 0.06 }; // asumsi awal; tergantikan data setelah beberapa minggu
+const PRIOR_DAYS = 7;
+const MIN_VOL_DAYS = 14;
+const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
+const sd = (a) => { const m = mean(a); return Math.sqrt(a.reduce((x, y) => x + (y - m) ** 2, 0) / Math.max(1, a.length - 1)); };
+
+export function relativeIkp(day, baseline) {
+  const n = day.pos + day.neu + day.neg;
+  if (!n) return null;
+  const pNeg = day.neg / n;
+  const obs = baseline.map((d) => d.neg / (d.pos + d.neu + d.neg));
+  const k = obs.length;
+  const mu = (k * (k ? mean(obs) : 0) + PRIOR_DAYS * PRIOR.pNegMean) / (k + PRIOR_DAYS);
+  const sig = k >= 3 ? Math.sqrt((k * sd(obs) ** 2 + PRIOR_DAYS * PRIOR.pNegSd ** 2) / (k + PRIOR_DAYS)) : PRIOR.pNegSd;
+  const zNeg = (pNeg - mu) / Math.max(sig, 0.02);
+  let zVol = 0;
+  if (k >= MIN_VOL_DAYS) {
+    const lv = baseline.map((d) => Math.log(1 + d.pos + d.neu + d.neg));
+    zVol = (Math.log(1 + (day.nFull ?? n)) - mean(lv)) / Math.max(sd(lv), 0.05);
+  }
+  const wNeg = k >= MIN_VOL_DAYS ? 0.7 : 1, wVol = 1 - wNeg;
+  return { value: clamp(50 + 12 * (wNeg * zNeg + wVol * zVol), 0, 100), pNeg, mu, sig, zNeg, zVol, baselineDays: k };
+}
+
+// ---------- IKP (lama, untuk referensi) ----------
 /** IKP mentah 0–100 dari komposisi sentimen dan volume relatif. */
 export function ikpFromCounts({ pos, neu, neg }, volZ) {
   const n = pos + neu + neg;
@@ -345,7 +386,7 @@ function proxyFromTimeline(tl) {
   const tones = tl.map((d) => d.tone), vols = tl.map((d) => d.vol);
   return tl.map((d) => ({
     date: d.date,
-    raw: Math.round(clamp(45 - 14 * zLast(tones, d.tone) + 8 * zLast(vols, d.vol), 2, 98) * 10) / 10, // tone lebih negatif → IKP naik
+    raw: Math.round(clamp(50 + 12 * (0.7 * -zLast(tones, d.tone) + 0.3 * zLast(vols, d.vol)), 2, 98) * 10) / 10, // skala sama dengan IKP relatif: tone lebih negatif → naik
     n: 0, pos: 0, neu: 0, neg: 0, source: "proksi-gdelt",
   }));
 }
@@ -386,7 +427,7 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
   let items = [];
   const sources = {};
   try {
-    const g = await fetchGdeltArticles(fetchImpl);
+    const g = (await fetchGdeltArticles(fetchImpl)).filter((i) => !isSeremonial(i.headline));
     items.push(...g); sources["gdelt"] = g.length;
   } catch (e) { notes.push(`GDELT gagal (${errMsg(e)})`); sources["gdelt"] = 0; }
   const rss = await fetchRss(fetchImpl);
@@ -394,14 +435,14 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
 
   // 3) Buang duplikat dan yang sudah dihitung hari ini.
   if (state.today?.date !== today) state.today = { date: today, seen: [] };
-  const SCHEMA = 4; // naikkan bila aturan penyaringan/penghitungan berubah
+  const SCHEMA = 5; // naikkan bila aturan penyaringan/penghitungan berubah
   if (!Array.isArray(state.items) || state.schema !== SCHEMA) {
     // Migrasi: hitung ulang hari ini dengan aturan terbaru agar laporan konsisten.
     state.items = (state.items || []).filter((x) => x.date !== today);
     state.schema = SCHEMA;
     state.today.seen = [];
     const t = state.days.find((d) => d.date === today);
-    if (t && t.source === "live") Object.assign(t, { n: 0, pos: 0, neu: 0, neg: 0, bySource: {} });
+    if (t && t.source === "live") Object.assign(t, { n: 0, pos: 0, neu: 0, neg: 0, foreign: 0, bySource: {} });
     notes.push(`migrasi skema ${SCHEMA}: berita hari ini dihitung ulang`);
   }
   const seen = new Set(state.today.seen);
@@ -422,7 +463,10 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
   if (entry.source !== "live") Object.assign(entry, { n: 0, pos: 0, neu: 0, neg: 0, source: "live" });
   entry.bySource ||= {};
   const key = (l) => (l === "negative" ? "neg" : l === "positive" ? "pos" : "neu");
+  const scope = fresh.map((it) => (isAsing(it.headline) ? "luar" : "dalam"));
+  entry.foreign = entry.foreign || 0;
   labels.forEach(({ label }, i) => {
+    if (scope[i] === "luar") { entry.foreign++; return; } // disimpan untuk laporan, tidak masuk IKP
     entry[key(label)]++; entry.n++;
     const src = (entry.bySource[fresh[i].source] ||= { pos: 0, neu: 0, neg: 0 });
     src[key(label)]++;
@@ -431,19 +475,26 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
   state.items.unshift(...fresh.map((it, i) => ({
     id: it.id, date: today, headline: it.headline.slice(0, 220), url: it.url, source: it.source, via: it.via,
     published: it.published, collected: runAt, label: labels[i].label, score: labels[i].score,
-    rule: labels[i].rule ?? null, modelLabel: labels[i].modelLabel ?? null,
+    rule: labels[i].rule ?? null, modelLabel: labels[i].modelLabel ?? null, scope: scope[i],
   })));
   state.items = state.items.slice(0, MAX_ITEMS);
-  state.terms = topTerms(state.items.filter((x) => x.date >= wibDate(new Date(now.getTime() - 2 * 864e5))));
+  state.terms = topTerms(state.items.filter((x) => x.scope !== "luar" && x.date >= wibDate(new Date(now.getTime() - 2 * 864e5))));
   fresh.forEach((it) => seen.add(it.id));
   state.today.seen = [...seen].slice(-5000);
 
   // 5) Hitung IKP harian dan haluskan.
   state.days.sort((a, b) => a.date.localeCompare(b.date));
-  const liveVols = state.days.filter((d) => d.source === "live" && d.date !== today).map((d) => d.n);
-  const r = ikpFromCounts(entry, zLast(liveVols, entry.n));
-  if (r !== null) entry.raw = Math.round(r * 10) / 10;
-  else if (state.days.length > 1) entry.raw = state.days[state.days.length - 2].raw;
+  // Volume hari berjalan belum lengkap: diperkirakan sebanding dengan bagian hari yang sudah lewat (WIB).
+  const wibNow = new Date(now.getTime() + 7 * 3600e3);
+  const frac = Math.max(0.25, (wibNow.getUTCHours() * 60 + wibNow.getUTCMinutes()) / 1440);
+  let rel = null;
+  for (const d of state.days) {
+    if (d.source !== "live" || !(d.pos + d.neu + d.neg)) continue;
+    const base = state.days.filter((b) => b.source === "live" && b.date < d.date && (b.pos + b.neu + b.neg) > 0).slice(-90);
+    const r = relativeIkp({ ...d, nFull: d.date === today ? Math.round(d.n / frac) : d.n }, base);
+    if (r) { d.raw = Math.round(r.value * 10) / 10; if (d.date === today) rel = r; }
+  }
+  if (!rel && state.days.length > 1 && entry.raw === 0) entry.raw = state.days[state.days.length - 2].raw;
   state.days = smooth(state.days.filter((d) => d.raw > 0 || d.n > 0)).slice(-MAX_DAYS);
 
   const last = state.days[state.days.length - 1];
@@ -459,7 +510,14 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
     sources,
     liveDays: state.days.filter((d) => d.source === "live").length,
     proxyDays: state.days.filter((d) => d.source === "proksi-gdelt").length,
-    formula: "IKP = 100·[0,55·min(1, p_neg/0,6) + 0,2·polarisasi + 0,25·σ(z_volume)], dihaluskan EWMA λ=0,3",
+    formula: "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
+    relative: rel && {
+      pNeg: Math.round(rel.pNeg * 1000) / 1000, baselineMean: Math.round(rel.mu * 1000) / 1000, baselineSd: Math.round(rel.sig * 1000) / 1000,
+      zNeg: Math.round(rel.zNeg * 100) / 100, zVol: Math.round(rel.zVol * 100) / 100, baselineDays: rel.baselineDays,
+      priorWeight: Math.round((PRIOR_DAYS / (rel.baselineDays + PRIOR_DAYS)) * 100) / 100, prior: PRIOR,
+    },
+    foreignToday: entry.foreign || 0,
+    ceremonialSkipped: SEREMONIAL_COUNT,
     notes,
   };
   await mkdir(dirname(OUT), { recursive: true });

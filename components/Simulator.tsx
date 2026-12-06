@@ -105,7 +105,8 @@ export default function Simulator() {
     return { up: d.filter((x) => x.d > 0.01).slice(0, 2), down: d.filter((x) => x.d < -0.01).slice(-2).reverse() };
   }, [assets, model]);
 
-  const level = ikpUsed < 30 ? "rendah" : ikpUsed < 55 ? "sedang" : ikpUsed < 75 ? "tinggi" : "sangat tinggi";
+  // Skala relatif: 50 = tingkat ketidaktentuan normal.
+  const level = ikpUsed < 40 ? "di bawah normal" : ikpUsed < 60 ? "normal" : ikpUsed < 75 ? "tinggi" : "sangat tinggi";
   const busy = dIkp !== ikpUsed || dSel !== selected || dProfile !== profile;
 
   return (
