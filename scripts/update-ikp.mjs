@@ -84,7 +84,12 @@ async function get(url, { json = false, timeout = 30000, fetchImpl = fetch } = {
   let last;
   for (const [i, u] of urls.entries()) {
     try { return await getOnce(u, json, timeout, fetchImpl); }
-    catch (e) { last = e; if (i < urls.length - 1) await sleep(process.env.IKP_FAST ? 0 : 3000 * (i + 1)); }
+    catch (e) {
+      last = e;
+      // 429 = dibatasi GDELT; tunggu lebih lama sebelum mencoba lagi
+      const wait = /429/.test(e.message) ? 20000 * (i + 1) : 3000 * (i + 1);
+      if (i < urls.length - 1) await sleep(process.env.IKP_FAST ? 0 : wait);
+    }
   }
   throw new Error(errMsg(last));
 }
@@ -102,7 +107,7 @@ export async function fetchGdeltArticles(fetchImpl) {
 /** Rangkaian harian tone dan volume GDELT untuk mengisi riwayat awal (proksi). */
 export async function fetchGdeltTimeline(fetchImpl, timespan = "3months") {
   const tone = await get(gdeltUrl("timelinetone", `timespan=${timespan}`), { json: true, fetchImpl });
-  await sleep(process.env.IKP_FAST ? 0 : 5500); // pedoman GDELT: ±1 permintaan per 5 detik
+  await sleep(process.env.IKP_FAST ? 0 : 12000); // pedoman GDELT ±1 permintaan/5 detik; diberi jarak lebih
   const vol = await get(gdeltUrl("timelinevolraw", `timespan=${timespan}`), { json: true, fetchImpl });
   const toDay = (s) => `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}`;
   const daily = new Map();
@@ -112,6 +117,8 @@ export async function fetchGdeltTimeline(fetchImpl, timespan = "3months") {
   for (const p of vol.timeline?.[0]?.data || []) {
     const d = toDay(p.date); const e = daily.get(d) || { tone: [], vol: 0 }; e.vol += p.value; daily.set(d, e);
   }
+  const nTone = tone.timeline?.[0]?.data?.length || 0, nVol = vol.timeline?.[0]?.data?.length || 0;
+  if (!nTone) throw new Error(`timeline kosong (tone ${nTone}, volume ${nVol}; kunci: ${Object.keys(tone).join(",") || "-"})`);
   return [...daily.entries()]
     .filter(([, e]) => e.tone.length)
     .map(([date, e]) => ({ date, tone: e.tone.reduce((a, b) => a + b, 0) / e.tone.length, vol: e.vol }))
@@ -253,8 +260,8 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
       const have = new Set(state.days.map((d) => d.date));
       const add = proxyFromTimeline(tl).filter((d) => !have.has(d.date) && d.date < today);
       state.days.push(...add);
-      notes.push(`riwayat awal: ${add.length} hari proksi GDELT`);
-      await sleep(process.env.IKP_FAST ? 0 : 5500);
+      notes.push(`riwayat awal: ${add.length} hari proksi GDELT (dari ${tl.length} hari timeline)`);
+      await sleep(process.env.IKP_FAST ? 0 : 12000);
     } catch (e) {
       notes.push(`riwayat GDELT gagal (${errMsg(e)})`);
     }
@@ -278,7 +285,10 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
   const fresh = [...uniq.values()];
 
   // 4) Klasifikasi sentimen.
-  const { labels, method, note } = await classify(fresh, fetchImpl);
+  const cls = await classify(fresh, fetchImpl);
+  const { labels, note } = cls;
+  // tanpa berita baru, metode tidak teruji pada run ini: pertahankan metode run sebelumnya
+  const method = fresh.length ? cls.method : (state.meta?.method || cls.method);
   if (note) notes.push(note);
   let entry = state.days.find((d) => d.date === today);
   if (!entry) { entry = { date: today, raw: 0, n: 0, pos: 0, neu: 0, neg: 0, source: "live" }; state.days.push(entry); }
