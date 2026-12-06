@@ -104,7 +104,7 @@ async function get(url, { json = false, timeout = 30000, fetchImpl = fetch } = {
 
 // ---------- Sumber 1: GDELT ----------
 // GDELT mencocokkan kata kunci pada terjemahan bahasa Inggris, jadi kata kuncinya berbahasa Inggris.
-const GDELT_Q = "(government OR president OR minister OR parliament OR policy OR corruption OR protest) sourcecountry:indonesia sourcelang:indonesian";
+const GDELT_Q = "(government OR president OR minister OR parliament OR policy OR corruption OR protest) sourcecountry:indonesia";
 const gdeltUrl = (mode, extra) =>
   `https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(GDELT_Q)}&mode=${mode}&format=json&${extra}`;
 
