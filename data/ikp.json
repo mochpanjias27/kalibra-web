@@ -2,68 +2,54 @@
  "days": [
   {
    "date": "2026-12-06",
-   "raw": 44.9,
-   "n": 117,
-   "pos": 8,
-   "neu": 88,
-   "neg": 21,
+   "raw": 54.7,
+   "n": 98,
+   "pos": 6,
+   "neu": 75,
+   "neg": 17,
    "source": "live",
-   "value": 44.9,
+   "value": 54.7,
    "bySource": {
-    "antaranews.com": {
-     "pos": 0,
-     "neu": 1,
-     "neg": 0
-    },
     "tempo.co": {
-     "pos": 3,
-     "neu": 14,
+     "pos": 1,
+     "neu": 8,
      "neg": 0
     },
     "cnbcindonesia.com": {
      "pos": 1,
-     "neu": 39,
-     "neg": 11
+     "neu": 36,
+     "neg": 8
     },
     "detik.com": {
      "pos": 4,
-     "neu": 19,
-     "neg": 10
+     "neu": 17,
+     "neg": 9
     },
     "republika.co.id": {
      "pos": 0,
-     "neu": 15,
+     "neu": 14,
      "neg": 0
     }
-   }
+   },
+   "foreign": 2
   }
  ],
  "today": {
   "date": "2026-12-06",
   "seen": [
-   "df6d1944f8444437",
-   "b08d70da13745f29",
-   "603c5b882be57240",
-   "067b78b73bd05b84",
-   "628ad9558aba62bb",
    "dedb1b62b8e0bd9e",
    "05f9415a8c861c00",
    "29427cabf1e11c6c",
    "029ba67f40eb25bf",
    "17f69a8c127502aa",
    "9b56bbc17d01b03e",
-   "b3940015850f4a2e",
    "39bf9d4ef802dd45",
-   "1a1620e60a63da5c",
-   "6619b97133c19413",
    "936e073a425023fa",
-   "8bcca6febbe6b50a",
    "090dcf0ffbcba149",
+   "17e2d29eec8621e4",
    "f535997b021499c9",
    "48197176d83f682d",
    "8154a499cb26e31a",
-   "b2c5f931e2d8b494",
-   "83de1714d8f88e38",
    "312071675ddf5899",
    "db0592524af781c3",
    "7c2adc5e4ad67121",
@@ -79,14 +65,11 @@
    "079edc6d5fb9386e",
    "186590dd7deda8b8",
    "66f01e2aa58e983b",
-   "26692fc82c4728c1",
    "9dac455a298d5619",
    "b35d550d2f9e599b",
    "043c43e6449c4d0f",
    "744743fb55505110",
-   "36fa73cf254ba928",
    "bf32a0c6884feb7e",
-   "b4b59dfeb55cdd2c",
    "90508e2e7b58e96f",
    "448a4513bc4f1efe",
    "92bc012bbdf11b3f",
@@ -110,10 +93,9 @@
    "9c5a7528870f8abb",
    "e31a546c4a196030",
    "bfd291681f9626f5",
-   "eff18df37b794ce0",
+   "500e9176038c1c76",
    "0514309d09804130",
    "3ec19113e00bcff3",
-   "5afd802ba6a2b41d",
    "1b4f50470e006dd2",
    "0956e6466a033e6f",
    "74615c4c54214a5d",
@@ -141,8 +123,6 @@
    "6d1e081ea2365501",
    "818a9a92a2c0179d",
    "b7cc16445a89e15b",
-   "e8f8455bd34cf646",
-   "b1b82034f538e636",
    "c100eb21b842521b",
    "cc7daebed9e5f23a",
    "660836fdb1c4bcc5",
@@ -153,7 +133,6 @@
    "9a59f02432a35d46",
    "e70fa566affe831b",
    "8a650517a422d3b7",
-   "290c25f8ad7c2655",
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
@@ -161,101 +140,52 @@
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-06T05:13:00.776Z",
-  "latest": 44.9,
+  "updatedAt": "2026-12-06T05:39:58.663Z",
+  "latest": 54.7,
   "latestDate": "2026-12-06",
-  "articlesToday": 117,
-  "newThisRun": 117,
-  "ruleOverridesThisRun": 21,
-  "ruleOverridesToday": 21,
+  "articlesToday": 98,
+  "newThisRun": 100,
+  "ruleOverridesThisRun": 16,
+  "ruleOverridesToday": 16,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
-   "antaranews.com": 1,
-   "tempo.co": 17,
-   "cnbcindonesia.com": 51,
-   "detik.com": 33,
-   "republika.co.id": 15
+   "antaranews.com": 0,
+   "tempo.co": 9,
+   "cnbcindonesia.com": 47,
+   "detik.com": 30,
+   "republika.co.id": 14
   },
   "liveDays": 1,
   "proxyDays": 0,
-  "formula": "IKP = 100·[0,55·min(1, p_neg/0,6) + 0,2·polarisasi + 0,25·σ(z_volume)], dihaluskan EWMA λ=0,3",
+  "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
+  "relative": {
+   "pNeg": 0.173,
+   "baselineMean": 0.15,
+   "baselineSd": 0.06,
+   "zNeg": 0.39,
+   "zVol": 0,
+   "baselineDays": 0,
+   "priorWeight": 1,
+   "prior": {
+    "pNegMean": 0.15,
+    "pNegSd": 0.06
+   }
+  },
+  "foreignToday": 2,
+  "ceremonialSkipped": {
+   "antaranews.com": 1,
+   "tempo.co": 7,
+   "cnbcindonesia.com": 4,
+   "detik.com": 3,
+   "republika.co.id": 1
+  },
   "notes": [
    "GDELT gagal (HTTP 429)",
-   "migrasi skema 4: berita hari ini dihitung ulang"
+   "migrasi skema 5: berita hari ini dihitung ulang"
   ]
  },
  "items": [
-  {
-   "id": "df6d1944f8444437",
-   "date": "2026-12-06",
-   "headline": "Prabowo resmikan 204 satuan baru TNI, ini rinciannya",
-   "url": "https://www.antaranews.com/berita/5772444/prabowo-resmikan-204-satuan-baru-tni-ini-rinciannya",
-   "source": "antaranews.com",
-   "via": "rss",
-   "published": "2026-10-05T14:14:55.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "b08d70da13745f29",
-   "date": "2026-12-06",
-   "headline": "Sultra Raih Tiga Penghargaan di Ajang Apresiasi Pemerintah Daerah Berprestasi 2026",
-   "url": "https://nasional.tempo.co/read/2124503/sultra-raih-tiga-penghargaan-di-ajang-apresiasi-pemerintah-daerah-berprestasi-2026",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-11-26T13:21:48.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "positive",
-   "score": null,
-   "rule": "penghargaan, apresiasi",
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "603c5b882be57240",
-   "date": "2026-12-06",
-   "headline": "Agung Nugroho Raih Penghargaan REI 2026",
-   "url": "https://nasional.tempo.co/read/2124472/agung-nugroho-raih-penghargaan-rei-2026",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-11-26T07:48:41.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "positive",
-   "score": null,
-   "rule": "raih penghargaan",
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "067b78b73bd05b84",
-   "date": "2026-12-06",
-   "headline": "Paripurna HJKB ke-216, Wali Kota Bandung Bakal Gunakan Bandros Menuju Gedung DPRD",
-   "url": "https://nasional.tempo.co/read/2124476/paripurna-hjkb-ke-216-wali-kota-bandung-bakal-gunakan-bandros-menuju-gedung-dprd",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-11-17T08:04:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "628ad9558aba62bb",
-   "date": "2026-12-06",
-   "headline": "MIND ID Gandeng KPK Perkuat Sistem Pelaporan Antikorupsi",
-   "url": "https://nasional.tempo.co/read/2123193/mind-id-gandeng-kpk-perkuat-sistem-pelaporan-antikorupsi",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-11-08T03:49:53.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral"
-  },
   {
    "id": "dedb1b62b8e0bd9e",
    "date": "2026-12-06",
@@ -264,11 +194,12 @@
    "source": "tempo.co",
    "via": "rss",
    "published": "2026-10-25T08:59:43.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.999,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "05f9415a8c861c00",
@@ -278,11 +209,12 @@
    "source": "tempo.co",
    "via": "rss",
    "published": "2026-10-25T07:53:17.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.996,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "29427cabf1e11c6c",
@@ -292,11 +224,12 @@
    "source": "tempo.co",
    "via": "rss",
    "published": "2026-10-11T02:58:09.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "positive",
    "score": 0.483,
    "rule": null,
-   "modelLabel": "positive"
+   "modelLabel": "positive",
+   "scope": "dalam"
   },
   {
    "id": "029ba67f40eb25bf",
@@ -306,11 +239,12 @@
    "source": "tempo.co",
    "via": "rss",
    "published": "2026-10-11T02:43:12.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "17f69a8c127502aa",
@@ -320,11 +254,12 @@
    "source": "tempo.co",
    "via": "rss",
    "published": "2026-09-27T02:59:14.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.982,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "9b56bbc17d01b03e",
@@ -334,25 +269,12 @@
    "source": "tempo.co",
    "via": "rss",
    "published": "2026-09-14T14:01:28.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "b3940015850f4a2e",
-   "date": "2026-12-06",
-   "headline": "Ketua Pansus RUU Daerah Kepulauan: Pertumbuhan Ekonomi Harus Jamin Keberlanjutan Ekosistem",
-   "url": "https://nasional.tempo.co/read/2119554/ketua-pansus-ruu-daerah-kepulauan-pertumbuhan-ekonomi-harus-jamin-keberlanjutan-ekosistem",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-09-14T13:38:23.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "39bf9d4ef802dd45",
@@ -362,39 +284,12 @@
    "source": "tempo.co",
    "via": "rss",
    "published": "2026-09-14T13:49:36.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.975,
    "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "1a1620e60a63da5c",
-   "date": "2026-12-06",
-   "headline": "Perkuat Ekosistem Pesisir, KKP Bersama Pemerintah Kota Padang Tanam 1.000 Bibit Mangrove",
-   "url": "https://bisnis.tempo.co/read/2119548/perkuat-ekosistem-pesisir-kkp-bersama-pemerintah-kota-padang-tanam-1-000-bibit-mangrove",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-09-13T11:56:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.576,
-   "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "6619b97133c19413",
-   "date": "2026-12-06",
-   "headline": "Jelang Danantara Housing Expo, BNI Hadirkan Area Properti di wondrX 2026",
-   "url": "https://bisnis.tempo.co/read/2118093/jelang-danantara-housing-expo-bni-hadirkan-area-properti-di-wondrx-2026",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-08-22T11:45:23.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.988,
-   "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "936e073a425023fa",
@@ -404,25 +299,12 @@
    "source": "tempo.co",
    "via": "rss",
    "published": "2026-08-14T12:12:08.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.966,
    "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "8bcca6febbe6b50a",
-   "date": "2026-12-06",
-   "headline": "Iftitah Sulaiman Dorong Kampus Hadirkan Inovasi di Kawasan Transmigrasi",
-   "url": "https://bisnis.tempo.co/read/2117316/iftitah-sulaiman-dorong-kampus-hadirkan-inovasi-di-kawasan-transmigrasi",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-08-12T05:58:07.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "090dcf0ffbcba149",
@@ -432,11 +314,27 @@
    "source": "tempo.co",
    "via": "rss",
    "published": "2026-08-01T08:07:27.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.991,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "17e2d29eec8621e4",
+   "date": "2026-12-06",
+   "headline": "Pengumuman! Bantuan Subsidi Upah 2026 Dipangkas Jadi Rp 600 Ribu",
+   "url": "https://www.cnbcindonesia.com/news/20261206115332-4-791455/pengumuman-bantuan-subsidi-upah-2026-dipangkas-jadi-rp-600-ribu",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T05:15:00.000Z",
+   "collected": "2026-12-06T05:39:58.663Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "f535997b021499c9",
@@ -446,11 +344,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-06T04:30:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "perang",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "luar"
   },
   {
    "id": "48197176d83f682d",
@@ -460,11 +359,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-06T02:30:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.948,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "8154a499cb26e31a",
@@ -474,39 +374,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-06T02:15:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.996,
    "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "b2c5f931e2d8b494",
-   "date": "2026-12-06",
-   "headline": "Menkeu Resmikan GKN Mamuju usai Rusak Parah Diguncang Gempa",
-   "url": "https://www.cnbcindonesia.com/news/20261205184958-4-791392/menkeu-resmikan-gkn-mamuju-usai-rusak-parah-diguncang-gempa",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-05T13:05:11.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "83de1714d8f88e38",
-   "date": "2026-12-06",
-   "headline": "Hijaukan Sumbing, Pemprov Jateng Ajak Warga Tanam 28.200 Bibit Pohon",
-   "url": "https://www.cnbcindonesia.com/news/20261205195014-4-791398/hijaukan-sumbing-pemprov-jateng-ajak-warga-tanam-28200-bibit-pohon",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-05T12:56:09.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.773,
-   "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "312071675ddf5899",
@@ -516,11 +389,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-05T08:21:57.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "ditangkap, pelanggaran",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "db0592524af781c3",
@@ -530,11 +404,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-05T07:30:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.996,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "7c2adc5e4ad67121",
@@ -544,11 +419,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-05T06:15:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "skandal",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "luar"
   },
   {
    "id": "e3e230bcc4f37d03",
@@ -558,11 +434,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-05T06:00:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "0ba5a323497d4083",
@@ -572,11 +449,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-05T04:30:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "penangkapan",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "149e36b55b9314df",
@@ -586,11 +464,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-05T02:15:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "perang",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "c45e37ca3006052f",
@@ -600,11 +479,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-05T00:00:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.739,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "15232e96b706a714",
@@ -614,11 +494,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T15:27:31.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "pembunuhan",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "64412a3bf08f4a74",
@@ -628,11 +509,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T14:47:22.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.995,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "95f839cf1051b36d",
@@ -642,11 +524,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T14:40:05.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.993,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "01819a3351ca9486",
@@ -656,11 +539,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T13:30:20.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.926,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "d849f4d87122a3f2",
@@ -670,11 +554,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T12:25:05.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.986,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "079edc6d5fb9386e",
@@ -684,11 +569,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T12:24:10.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "186590dd7deda8b8",
@@ -698,11 +584,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T11:50:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "mogok",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "66f01e2aa58e983b",
@@ -712,25 +599,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T10:40:40.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "positive",
    "score": 0.989,
    "rule": null,
-   "modelLabel": "positive"
-  },
-  {
-   "id": "26692fc82c4728c1",
-   "date": "2026-12-06",
-   "headline": "Detik-Detik Sidang Pemakzulan Wapres Tetangga RI, Bisa Batal Nyapres",
-   "url": "https://www.cnbcindonesia.com/news/20261204115745-7-791133/detik-detik-sidang-pemakzulan-wapres-tetangga-ri-bisa-batal-nyapres",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-04T10:00:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "negative",
-   "score": null,
-   "rule": "pemakzulan",
-   "modelLabel": "neutral"
+   "modelLabel": "positive",
+   "scope": "dalam"
   },
   {
    "id": "9dac455a298d5619",
@@ -740,11 +614,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-05T13:12:26.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.95,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "b35d550d2f9e599b",
@@ -754,11 +629,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T10:55:39.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.996,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "043c43e6449c4d0f",
@@ -768,11 +644,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T09:31:09.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": 0.531,
    "rule": null,
-   "modelLabel": "negative"
+   "modelLabel": "negative",
+   "scope": "dalam"
   },
   {
    "id": "744743fb55505110",
@@ -782,25 +659,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T03:21:11.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.968,
    "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "36fa73cf254ba928",
-   "date": "2026-12-06",
-   "headline": "Danantara Gandeng Perusahaan Investasi AS, Bidik Proyek Infrastruktur",
-   "url": "https://www.cnbcindonesia.com/market/20261204072953-17-791030/danantara-gandeng-perusahaan-investasi-as-bidik-proyek-infrastruktur",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-04T02:35:02.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.988,
-   "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "bf32a0c6884feb7e",
@@ -810,25 +674,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T02:20:48.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.776,
    "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "b4b59dfeb55cdd2c",
-   "date": "2026-12-06",
-   "headline": "Gerak Pelaku Scam Makin Sempit, OJK Gandeng 16 Negara",
-   "url": "https://www.cnbcindonesia.com/market/20261204071128-17-791026/gerak-pelaku-scam-makin-sempit-ojk-gandeng-16-negara",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-04T02:10:23.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.943,
-   "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "90508e2e7b58e96f",
@@ -838,11 +689,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T01:13:52.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.988,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "448a4513bc4f1efe",
@@ -852,11 +704,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T01:10:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "negative"
+   "modelLabel": "negative",
+   "scope": "dalam"
   },
   {
    "id": "92bc012bbdf11b3f",
@@ -866,11 +719,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-04T00:47:43.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.981,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "0dec27a67b61269f",
@@ -880,11 +734,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T10:58:32.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.991,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "b84ca370f9156a7f",
@@ -894,11 +749,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T09:08:47.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.98,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "bbed203935b0b646",
@@ -908,11 +764,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T08:37:18.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.994,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "7e199519be9479fa",
@@ -922,11 +779,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T08:25:30.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "tersangka",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "0908ad6368603530",
@@ -936,11 +794,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T07:27:26.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.996,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "7f55eefe3facda94",
@@ -950,11 +809,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T07:23:37.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.99,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "1be8cf388a04f9c0",
@@ -964,11 +824,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T07:05:35.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.997,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "babd85d12f494b8a",
@@ -978,11 +839,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T06:31:21.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "db25c5da8307ce11",
@@ -992,11 +854,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T06:25:38.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.997,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "b10ee64f55ff354c",
@@ -1006,11 +869,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T06:05:42.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "51688ad60c6bc2a6",
@@ -1020,11 +884,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T05:45:58.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.989,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "e14940d2dbb98993",
@@ -1034,11 +899,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T05:22:34.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.997,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "ef46da9bdd396210",
@@ -1048,11 +914,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T04:53:56.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.982,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "6cfd4a4fc72d0593",
@@ -1062,11 +929,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T04:09:02.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.993,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "34556b66aa0bb915",
@@ -1076,11 +944,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T03:58:08.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.978,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "b9697d02e92f93e0",
@@ -1090,11 +959,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T03:42:14.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.989,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "bbaa8204a9ff6976",
@@ -1104,11 +974,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T03:28:37.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.641,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "9c5a7528870f8abb",
@@ -1118,11 +989,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T03:10:08.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.986,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "e31a546c4a196030",
@@ -1132,11 +1004,12 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T03:05:31.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.987,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "bfd291681f9626f5",
@@ -1146,25 +1019,27 @@
    "source": "cnbcindonesia.com",
    "via": "rss",
    "published": "2026-12-03T02:41:59.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.902,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
-   "id": "eff18df37b794ce0",
+   "id": "500e9176038c1c76",
    "date": "2026-12-06",
-   "headline": "Prabowo Beri Penghargaan ke 10 Wisudawan Terbaik UKRI, Ada yang Raih IPK 3,99",
-   "url": "https://news.detik.com/berita/d-8785464/prabowo-beri-penghargaan-ke-10-wisudawan-terbaik-ukri-ada-yang-raih-ipk-3-99",
+   "headline": "Prabowo: 2 Tahun Saya Pimpin Pemerintahan, Prestasi Kita Bukan Abal-abal",
+   "url": "https://news.detik.com/berita/d-8785531/prabowo-2-tahun-saya-pimpin-pemerintahan-prestasi-kita-bukan-abal-abal",
    "source": "detik.com",
    "via": "rss",
-   "published": "2026-12-06T04:47:42.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "published": "2026-12-06T05:29:43.000Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "positive",
-   "score": null,
-   "rule": "penghargaan",
-   "modelLabel": "neutral"
+   "score": 0.851,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
   },
   {
    "id": "0514309d09804130",
@@ -1174,11 +1049,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T04:34:15.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "3ec19113e00bcff3",
@@ -1188,25 +1064,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T04:32:25.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "tewas",
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "5afd802ba6a2b41d",
-   "date": "2026-12-06",
-   "headline": "Prabowo Hadiri Sidang Senat Terbuka Wisuda Sarjana UKRI",
-   "url": "https://news.detik.com/berita/d-8785398/prabowo-hadiri-sidang-senat-terbuka-wisuda-sarjana-ukri",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-06T04:05:54.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "1b4f50470e006dd2",
@@ -1216,11 +1079,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T03:48:54.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.976,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "0956e6466a033e6f",
@@ -1230,11 +1094,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T03:38:26.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.948,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "74615c4c54214a5d",
@@ -1244,11 +1109,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T03:00:23.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "ambruk",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "a7cb720c410c2e8f",
@@ -1258,11 +1124,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T02:41:35.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "skandal",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "7730838e3c75526c",
@@ -1272,11 +1139,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T02:34:56.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.962,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "0572ad70c94ab8cc",
@@ -1286,11 +1154,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T01:51:50.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.948,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "ca3b13112e81bc40",
@@ -1300,11 +1169,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T01:33:40.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "tersangka, kerusuhan",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "bfae71027dfb9dd6",
@@ -1314,11 +1184,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-06T00:43:10.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "710fd526184503cc",
@@ -1328,11 +1199,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T23:30:54.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "kerusuhan",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "1c471ed8c527de81",
@@ -1342,11 +1214,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T16:59:13.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.992,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "b6e0ce9c993ffd03",
@@ -1356,11 +1229,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T15:28:08.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.999,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "bb8852460caf5e2f",
@@ -1370,11 +1244,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T14:14:43.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "positive",
    "score": null,
    "rule": "sepakat",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "d8324b1474179f82",
@@ -1384,11 +1259,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T13:57:53.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.93,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "b8abdce63329a035",
@@ -1398,11 +1274,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T13:03:13.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": 0.943,
    "rule": null,
-   "modelLabel": "negative"
+   "modelLabel": "negative",
+   "scope": "dalam"
   },
   {
    "id": "67915de6887e2739",
@@ -1412,11 +1289,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T12:19:49.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.997,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "c6885278034bfb95",
@@ -1426,11 +1304,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T12:02:34.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.992,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "a0daba55a5aa158b",
@@ -1440,11 +1319,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T10:33:31.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.758,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "6bb2ce6068a5c7db",
@@ -1454,11 +1334,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T10:21:07.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "positive",
    "score": 0.981,
    "rule": null,
-   "modelLabel": "positive"
+   "modelLabel": "positive",
+   "scope": "dalam"
   },
   {
    "id": "af831a3f9dd73727",
@@ -1468,11 +1349,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T10:07:27.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "tewas",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "9a8673bf7704b42d",
@@ -1482,11 +1364,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T09:26:52.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "b561b0771f79689b",
@@ -1496,11 +1379,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T09:07:24.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.979,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "f8f8623994022364",
@@ -1510,11 +1394,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T08:11:41.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": 0.719,
    "rule": null,
-   "modelLabel": "negative"
+   "modelLabel": "negative",
+   "scope": "dalam"
   },
   {
    "id": "a70718f6f0575f84",
@@ -1524,11 +1409,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T07:44:32.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.996,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "2306148c9cd38795",
@@ -1538,11 +1424,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T07:32:30.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.951,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "6d1e081ea2365501",
@@ -1552,11 +1439,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T06:09:53.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "negative",
    "score": null,
    "rule": "tersangka, kerusuhan, ditahan",
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "818a9a92a2c0179d",
@@ -1566,11 +1454,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T06:03:38.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.998,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "b7cc16445a89e15b",
@@ -1580,39 +1469,12 @@
    "source": "detik.com",
    "via": "rss",
    "published": "2026-12-05T06:00:11.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "positive",
    "score": 0.92,
    "rule": null,
-   "modelLabel": "positive"
-  },
-  {
-   "id": "e8f8455bd34cf646",
-   "date": "2026-12-06",
-   "headline": "Insiden Tragis Tabrakan Kereta gara-gara Terlalu Cepat",
-   "url": "https://news.detik.com/berita/d-8784337/insiden-tragis-tabrakan-kereta-gara-gara-terlalu-cepat",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-05T05:37:15.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.65,
-   "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "b1b82034f538e636",
-   "date": "2026-12-06",
-   "headline": "Polisi Sita Parang hingga Bukti Chat 3 Tersangka Kerusuhan di Kendari",
-   "url": "https://news.detik.com/berita/d-8784322/polisi-sita-parang-hingga-bukti-chat-3-tersangka-kerusuhan-di-kendari",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-05T05:20:39.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "negative",
-   "score": null,
-   "rule": "tersangka, kerusuhan",
-   "modelLabel": "neutral"
+   "modelLabel": "positive",
+   "scope": "dalam"
   },
   {
    "id": "c100eb21b842521b",
@@ -1622,11 +1484,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T10:35:11.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.962,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "cc7daebed9e5f23a",
@@ -1636,11 +1499,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T10:32:25.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.98,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "660836fdb1c4bcc5",
@@ -1650,11 +1514,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T10:29:09.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.57,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "e09ab36e5e4678b7",
@@ -1664,11 +1529,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T09:37:49.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.993,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "8ce12201470fef2e",
@@ -1678,11 +1544,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T08:22:39.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.994,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "531c8545e67579ac",
@@ -1692,11 +1559,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T07:21:21.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.948,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "31dc269dd812d160",
@@ -1706,11 +1574,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T07:06:11.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.986,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "9a59f02432a35d46",
@@ -1720,11 +1589,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T06:51:47.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.996,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "e70fa566affe831b",
@@ -1734,11 +1604,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T06:29:54.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.89,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "8a650517a422d3b7",
@@ -1748,25 +1619,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-29T05:39:06.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.991,
    "rule": null,
-   "modelLabel": "neutral"
-  },
-  {
-   "id": "290c25f8ad7c2655",
-   "date": "2026-12-06",
-   "headline": "Fraksi PAN: Sosialisasi Tapera Perlu Ditingkatkan dan Kebijakan Harus Adil",
-   "url": "https://news.republika.co.id/berita/se8cpc349/fraksi-pan-sosialisasi-tapera-perlu-ditingkatkan-dan-kebijakan-harus-adil",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T04:34:24.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
-   "label": "neutral",
-   "score": 0.692,
-   "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "e40c526cd4da54fb",
@@ -1776,11 +1634,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-28T23:14:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.994,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "1e91f0bb74358be6",
@@ -1790,11 +1649,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-28T16:44:07.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.994,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "9ef47c8fe4a7ea41",
@@ -1804,11 +1664,12 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-28T15:25:37.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.994,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   },
   {
    "id": "691a11e76c4c4bfa",
@@ -1818,41 +1679,26 @@
    "source": "republika.co.id",
    "via": "rss",
    "published": "2024-05-28T15:09:00.000Z",
-   "collected": "2026-12-06T05:13:00.776Z",
+   "collected": "2026-12-06T05:39:58.663Z",
    "label": "neutral",
    "score": 0.995,
    "rule": null,
-   "modelLabel": "neutral"
+   "modelLabel": "neutral",
+   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "tersangka",
-    4
-   ],
-   [
-    "kerusuhan",
-    4
-   ],
-   [
-    "kendari",
     3
    ],
    [
-    "polisi",
+    "kerusuhan",
     3
    ],
    [
     "mahasiswi diperkosa",
-    2
-   ],
-   [
-    "tersangka kerusuhan",
-    2
-   ],
-   [
-    "kerusuhan kendari",
     2
    ],
    [
@@ -1868,46 +1714,50 @@
     2
    ],
    [
-    "skandal",
+    "kendari",
     2
    ],
    [
-    "perang",
+    "diduga",
+    2
+   ],
+   [
+    "polisi",
+    2
+   ],
+   [
+    "kasus",
+    2
+   ],
+   [
+    "tewas",
+    2
+   ],
+   [
+    "ojk",
     2
    ]
   ],
   "neutral": [
    [
     "danantara",
-    9
-   ],
-   [
-    "prabowo",
-    8
-   ],
-   [
-    "ojk",
-    8
+    7
    ],
    [
     "pilkada",
     7
    ],
    [
-    "aceh",
+    "ojk",
+    7
+   ],
+   [
+    "prabowo",
     6
    ],
    [
-    "kota",
-    5
-   ],
-   [
-    "perkuat",
-    4
-   ],
-   [
-    "ekonomi",
-    4
+    "aceh",
+    6
    ],
    [
     "bogor",
@@ -1924,27 +1774,27 @@
    [
     "polri",
     4
+   ],
+   [
+    "asia",
+    4
+   ],
+   [
+    "indonesia",
+    3
+   ],
+   [
+    "investor",
+    3
    ]
   ],
   "positive": [
-   [
-    "penghargaan",
-    3
-   ],
-   [
-    "raih",
-    3
-   ],
-   [
-    "pemerintah",
-    2
-   ],
    [
     "prabowo",
     2
    ]
   ]
  },
- "schema": 4,
+ "schema": 5,
  "gdeltBackfillAt": "2026-12-06T04:52:08.327Z"
 }
