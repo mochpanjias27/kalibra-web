@@ -8,7 +8,9 @@
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
-import { dirname } from "node:path";
+import { dirname, join } from "node:path";
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 
 const OUT = process.env.IKP_OUT || "data/ikp.json";
 const HF_TOKEN = (process.env.HF_TOKEN || "").trim().replace(/^["']|["']$/g, "");
@@ -16,6 +18,8 @@ const HF_MODEL = process.env.HF_MODEL || "w11wo/indonesian-roberta-base-sentimen
 const HF_URLS = process.env.HF_URL
   ? [process.env.HF_URL]
   : [`https://router.huggingface.co/hf-inference/models/${HF_MODEL}`];
+const LOCAL_MODEL = process.env.LOCAL_MODEL === "1"; // model dijalankan di runner (scripts/classify.py)
+const PYTHON = process.env.PYTHON || "python3";
 const MAX_DAYS = 400;
 const MAX_ITEMS = 600; // judul terbaru yang disimpan untuk laporan
 const EWMA_LAMBDA = 0.3;
@@ -205,11 +209,33 @@ async function hfBatch(texts, fetchImpl = fetch, url = HF_URLS[0]) {
   });
 }
 
+const mapLabel = (raw) => {
+  const l = String(raw || "").toLowerCase();
+  return l.startsWith("neg") || l === "label_2" ? "negative" : l.startsWith("pos") || l === "label_0" ? "positive" : "neutral";
+};
+
+/** Jalankan model di mesin ini lewat Python (transformers, CPU). */
+function localClassify(texts) {
+  const script = join(dirname(fileURLToPath(import.meta.url)), "classify.py");
+  const r = spawnSync(PYTHON, [script], { input: JSON.stringify(texts), encoding: "utf8", maxBuffer: 64 * 1024 * 1024, env: { ...process.env, HF_MODEL } });
+  if (r.status !== 0) throw new Error((r.stderr || r.error?.message || `kode ${r.status}`).trim().split("\n").slice(-1)[0].slice(0, 200));
+  const out = JSON.parse(r.stdout);
+  if (out.length !== texts.length) throw new Error(`jumlah keluaran ${out.length} ≠ ${texts.length}`);
+  return out.map((o) => ({ label: mapLabel(o.label), score: Math.round(o.score * 1000) / 1000 }));
+}
+
 export async function classify(items, fetchImpl) {
-  if (!items.length) return { labels: [], method: HF_TOKEN ? `hf:${HF_MODEL}` : "leksikon", note: null };
+  if (!items.length) return { labels: [], method: LOCAL_MODEL ? `lokal:${HF_MODEL}` : HF_TOKEN ? `hf:${HF_MODEL}` : "leksikon", note: null };
   const lex = () => items.map((x) => ({ label: lexicon(x.title), score: null }));
-  if (!HF_TOKEN) return { labels: lex(), method: "leksikon", note: "HF_TOKEN belum diatur" };
   const errs = [];
+  if (LOCAL_MODEL) {
+    try {
+      return { labels: localClassify(items.map((x) => x.title)), method: `lokal:${HF_MODEL}`, note: null };
+    } catch (e) {
+      errs.push(`model lokal: ${errMsg(e)}`);
+    }
+  }
+  if (!HF_TOKEN) return { labels: lex(), method: "leksikon", note: errs.length ? errs.join(" | ") : "HF_TOKEN belum diatur" };
   for (const url of HF_URLS) {
     try {
       const labels = [];
@@ -302,7 +328,9 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
   const notes = [];
 
   // 1) Isi riwayat awal dari GDELT bila riwayat masih pendek.
-  if (state.days.length < 30) {
+  const lastTry = state.gdeltBackfillAt ? new Date(state.gdeltBackfillAt).getTime() : 0;
+  if (state.days.length < 30 && now.getTime() - lastTry > 6 * 3600e3) {
+    state.gdeltBackfillAt = now.toISOString(); // dibatasi tiap 6 jam agar tidak memicu 429 GDELT
     try {
       const tl = await fetchGdeltTimeline(fetchImpl);
       const have = new Set(state.days.map((d) => d.date));
@@ -327,7 +355,7 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
 
   // 3) Buang duplikat dan yang sudah dihitung hari ini.
   if (state.today?.date !== today) state.today = { date: today, seen: [] };
-  const SCHEMA = 2; // naikkan bila aturan penyaringan/penghitungan berubah
+  const SCHEMA = 3; // naikkan bila aturan penyaringan/penghitungan berubah
   if (!Array.isArray(state.items) || state.schema !== SCHEMA) {
     // Migrasi: hitung ulang hari ini dengan aturan terbaru agar laporan konsisten.
     state.items = (state.items || []).filter((x) => x.date !== today);

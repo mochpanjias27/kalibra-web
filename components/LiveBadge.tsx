@@ -25,7 +25,7 @@ export function LiveNote({ state }: { state: IkpState }) {
   const src = Object.entries(m.sources || {}).filter(([, n]) => n > 0).map(([s]) => s).join(", ");
   return (
     <>
-      Sumber: {src || "GDELT dan RSS berita"} · sentimen {m.method?.startsWith("hf:") ? "model IndoRoBERTa (Hugging Face)" : "leksikon cadangan"}
+      Sumber: {src || "GDELT dan RSS berita"} · sentimen {/^(hf|lokal):/.test(m.method ?? "") ? "model IndoRoBERTa" : "leksikon cadangan"}
       {m.proxyDays ? ` · ${m.proxyDays} hari awal berupa proksi tone GDELT` : ""}. Hanya angka agregat yang disimpan.
     </>
   );

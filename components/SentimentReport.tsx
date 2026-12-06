@@ -87,7 +87,7 @@ export default function SentimentReport() {
     return c;
   }, [items, src]);
 
-  const usesModel = live.status === "live" && live.meta.method?.startsWith("hf:");
+  const usesModel = live.status === "live" && /^(hf|lokal):/.test(live.meta.method ?? "");
 
   return (
     <section className="mx-auto max-w-[1240px] px-5 pb-20 pt-8 md:px-8">
@@ -232,7 +232,7 @@ export default function SentimentReport() {
 
           <div className="rounded-3xl bg-paper p-5 text-xs leading-relaxed text-ink-mute ring-1 ring-paper-line">
             <span className="font-medium text-ink-soft">Cara membaca. </span>
-            Label diberikan otomatis oleh {usesModel ? "model IndoRoBERTa (w11wo/indonesian-roberta-base-sentiment-classifier) di Hugging Face; persentase menunjukkan keyakinan model" : "leksikon kata sederhana (model belum aktif)"}.
+            Label diberikan otomatis oleh {usesModel ? "model IndoRoBERTa (w11wo/indonesian-roberta-base-sentiment-classifier) yang dijalankan di server pengumpul; persentase menunjukkan keyakinan model" : "leksikon kata sederhana (model belum aktif)"}.
             Klasifikasi otomatis bisa keliru, terutama untuk sindiran atau judul yang ambigu. Sentimen mengukur nada pemberitaan, bukan kebenaran isi atau penilaian terhadap tokoh dan partai.
             Judul ditampilkan apa adanya dari media sumber. Pembaruan terakhir: {fmtUpdated(live.meta.updatedAt)}.
             {todayItems.length < ts.n ? ` Daftar judul memuat ${items.length} berita terbaru; komposisi harian dihitung dari semua berita hari itu.` : ""}
