@@ -2,28 +2,28 @@
  "days": [
   {
    "date": "2026-12-06",
-   "raw": 54.5,
-   "n": 139,
-   "pos": 8,
-   "neu": 107,
-   "neg": 24,
+   "raw": 60,
+   "n": 165,
+   "pos": 12,
+   "neu": 120,
+   "neg": 33,
    "source": "live",
-   "value": 54.5,
+   "value": 60,
    "bySource": {
     "tempo.co": {
-     "pos": 1,
-     "neu": 8,
+     "pos": 2,
+     "neu": 9,
      "neg": 0
     },
     "cnbcindonesia.com": {
-     "pos": 1,
-     "neu": 38,
-     "neg": 8
+     "pos": 2,
+     "neu": 41,
+     "neg": 11
     },
     "detik.com": {
-     "pos": 4,
-     "neu": 18,
-     "neg": 9
+     "pos": 6,
+     "neu": 27,
+     "neg": 15
     },
     "republika.co.id": {
      "pos": 0,
@@ -276,34 +276,60 @@
    "3505bce44c3694c3",
    "83f50b6369804650",
    "735b51e60cab31f5",
-   "327cdcd66aec598e"
+   "327cdcd66aec598e",
+   "b77934ec5d1df14d",
+   "2e4088c309531883",
+   "11d351302d3305a3",
+   "c97f01bd1f0ff750",
+   "fbdca5236c929162",
+   "177194bd2780c60f",
+   "ac05b742eb98d1d2",
+   "2aee77e7b4e42a70",
+   "169ec1603a616ee3",
+   "f3525e27f365b0ec",
+   "f69e059c7658dfb2",
+   "fc93d33badec5c2b",
+   "d1f76f0b86524db4",
+   "57a068676c17517f",
+   "ac0c58b51c1f24b0",
+   "e017bd4267d3c2dd",
+   "480dde9e94b88d6b",
+   "3f817d692c891bb1",
+   "1db3ca4f101ba733",
+   "505a5f0fee49b297",
+   "b1b7accb4fbfe1f2",
+   "8c873410c3029ef5",
+   "1c5b81368e4a2882",
+   "4d721907d9433d9d",
+   "cc1b4094cfe519ea",
+   "8339c23ee0571c7c"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-06T06:28:13.797Z",
-  "latest": 54.5,
+  "updatedAt": "2026-12-06T12:57:22.518Z",
+  "latest": 60,
   "latestDate": "2026-12-06",
-  "articlesToday": 139,
-  "newThisRun": 50,
+  "articlesToday": 165,
+  "newThisRun": 26,
   "ruleOverridesThisRun": 8,
-  "ruleOverridesToday": 24,
+  "ruleOverridesToday": 32,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 47,
+   "gdelt": 0,
    "antaranews.com": 0,
-   "tempo.co": 9,
-   "cnbcindonesia.com": 48,
-   "detik.com": 30,
+   "tempo.co": 10,
+   "cnbcindonesia.com": 52,
+   "detik.com": 37,
    "republika.co.id": 14
   },
   "liveDays": 1,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.173,
+   "pNeg": 0.2,
    "baselineMean": 0.15,
    "baselineSd": 0.06,
-   "zNeg": 0.38,
+   "zNeg": 0.83,
    "zVol": 0,
    "baselineDays": 0,
    "priorWeight": 1,
@@ -320,9 +346,402 @@
    "detik.com": 3,
    "republika.co.id": 1
   },
-  "notes": []
+  "notes": [
+   "riwayat GDELT gagal (HTTP 429)",
+   "GDELT gagal (HTTP 429)"
+  ]
  },
  "items": [
+  {
+   "id": "b77934ec5d1df14d",
+   "date": "2026-12-06",
+   "headline": "Pemkot Bogor dan Forkopimda Deklarasikan Komitmen Bersama Jaga Kondusivitas Kota",
+   "url": "https://nasional.tempo.co/read/2125096/pemkot-bogor-dan-forkopimda-deklarasikan-komitmen-bersama-jaga-kondusivitas-kota",
+   "source": "tempo.co",
+   "via": "rss",
+   "published": "2026-12-05T07:54:00.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "positive",
+   "score": 0.578,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "2e4088c309531883",
+   "date": "2026-12-06",
+   "headline": "Dedie-Jenal Dorong Kolaborasi Bapenda dan Aparatur Wilayah untuk Optimalkan PAD Kota Bogor 2027",
+   "url": "https://nasional.tempo.co/read/2125095/dedie-jenal-dorong-kolaborasi-bapenda-dan-aparatur-wilayah-untuk-optimalkan-pad-kota-bogor-2027",
+   "source": "tempo.co",
+   "via": "rss",
+   "published": "2026-12-05T07:53:00.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.992,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "11d351302d3305a3",
+   "date": "2026-12-06",
+   "headline": "Video: Ajak Milenial Jadi Petani, Bupati Karawang Tebar Insentif",
+   "url": "https://www.cnbcindonesia.com/news/20261201184302-8-790234/video-ajak-milenial-jadi-petani-bupati-karawang-tebar-insentif",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T09:00:23.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.854,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "c97f01bd1f0ff750",
+   "date": "2026-12-06",
+   "headline": "BSU Akan Cair Rp 600 Ribu, Pemerintah Ungkap Efeknya ke Pekerja",
+   "url": "https://www.cnbcindonesia.com/news/20261206145813-4-791481/bsu-akan-cair-rp-600-ribu-pemerintah-ungkap-efeknya-ke-pekerja",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T08:09:43.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "negative",
+   "score": 0.843,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "fbdca5236c929162",
+   "date": "2026-12-06",
+   "headline": "Prabowo: Kalau Korupsi Merajalela Negara Pasti Hancur!",
+   "url": "https://www.cnbcindonesia.com/news/20261206141925-4-791479/prabowo-kalau-korupsi-merajalela-negara-pasti-hancur",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T07:23:25.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "negative",
+   "score": 0.933,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "177194bd2780c60f",
+   "date": "2026-12-06",
+   "headline": "Bantuan Subsidi Upah Cuma Rp600.000, Ini Penjelasan Lengkap Pemerintah",
+   "url": "https://www.cnbcindonesia.com/news/20261206140453-4-791476/bantuan-subsidi-upah-cuma-rp600000-ini-penjelasan-lengkap-pemerintah",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T07:10:13.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.965,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ac05b742eb98d1d2",
+   "date": "2026-12-06",
+   "headline": "Belajar Sejarah! Prabowo Ungkap RI Keturunan Peradaban Imperium Hebat",
+   "url": "https://www.cnbcindonesia.com/news/20261206131519-4-791473/belajar-sejarah-prabowo-ungkap-ri-keturunan-peradaban-imperium-hebat",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T06:30:00.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "positive",
+   "score": 0.993,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "2aee77e7b4e42a70",
+   "date": "2026-12-06",
+   "headline": "OJK Jatuhkan Sanksi ke 6 Perusahaan dalam Kasus Pasar Modal",
+   "url": "https://www.cnbcindonesia.com/market/20261206121958-17-791462/ojk-jatuhkan-sanksi-ke-6-perusahaan-dalam-kasus-pasar-modal",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T06:45:00.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "negative",
+   "score": null,
+   "rule": "sanksi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "169ec1603a616ee3",
+   "date": "2026-12-06",
+   "headline": "Potensi Investasi di New Asia Forum Buat Perusahaan Semen RI Bergeliat",
+   "url": "https://www.cnbcindonesia.com/market/20261206141401-17-791478/potensi-investasi-di-new-asia-forum-buat-perusahaan-semen-ri-bergeliat",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T03:16:51.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.945,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f3525e27f365b0ec",
+   "date": "2026-12-06",
+   "headline": "Polisi Ungkap Kemungkinan Tersangka Baru Terkait Hoax Picu Ricuh di Papua",
+   "url": "https://news.detik.com/berita/d-8786048/polisi-ungkap-kemungkinan-tersangka-baru-terkait-hoax-picu-ricuh-di-papua",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T12:18:20.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka, ricuh",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f69e059c7658dfb2",
+   "date": "2026-12-06",
+   "headline": "Pemilik Medsos Olla Kambuway Jadi Tersangka Sebar Hoax Picu Ricuh di Papua!",
+   "url": "https://news.detik.com/berita/d-8786015/pemilik-medsos-olla-kambuway-jadi-tersangka-sebar-hoax-picu-ricuh-di-papua",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T11:55:51.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "negative",
+   "score": 0.871,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "fc93d33badec5c2b",
+   "date": "2026-12-06",
+   "headline": "Kapolri Pastikan Bantuan untuk Korban Kerusuhan Papua, Dapur Lapangan Dibuka",
+   "url": "https://news.detik.com/berita/d-8785995/kapolri-pastikan-bantuan-untuk-korban-kerusuhan-papua-dapur-lapangan-dibuka",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T11:43:27.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "negative",
+   "score": null,
+   "rule": "kerusuhan",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "d1f76f0b86524db4",
+   "date": "2026-12-06",
+   "headline": "Kapolri: Papua Aman dan Kondusif, Sebagian Pengungsi Sudah Kembali ke Rumah",
+   "url": "https://news.detik.com/berita/d-8785991/kapolri-papua-aman-dan-kondusif-sebagian-pengungsi-sudah-kembali-ke-rumah",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T11:39:29.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "57a068676c17517f",
+   "date": "2026-12-06",
+   "headline": "Kapolri: 5 Orang Ditangkap dan Jadi Tersangka Penyebar Hoaks soal Papua",
+   "url": "https://news.detik.com/berita/d-8785925/kapolri-5-orang-ditangkap-dan-jadi-tersangka-penyebar-hoaks-soal-papua",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T10:53:44.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "negative",
+   "score": null,
+   "rule": "ditangkap, tersangka",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ac0c58b51c1f24b0",
+   "date": "2026-12-06",
+   "headline": "Syahganda Respons Bantahan Jokowi Terkait Kasus Dugaan Makar",
+   "url": "https://news.detik.com/berita/d-8785901/syahganda-respons-bantahan-jokowi-terkait-kasus-dugaan-makar",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T10:23:20.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "e017bd4267d3c2dd",
+   "date": "2026-12-06",
+   "headline": "Sugiono Diangkat Jadi Anggota ICMI, Bicara Tingkatkan Kualitas SDM RI",
+   "url": "https://news.detik.com/berita/d-8785895/sugiono-diangkat-jadi-anggota-icmi-bicara-tingkatkan-kualitas-sdm-ri",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T10:17:29.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.981,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "480dde9e94b88d6b",
+   "date": "2026-12-06",
+   "headline": "Gubernur Banten Bakal Fasilitasi Pemulangan Warganya dari Papua",
+   "url": "https://news.detik.com/berita/d-8785880/gubernur-banten-bakal-fasilitasi-pemulangan-warganya-dari-papua",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T10:04:50.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "3f817d692c891bb1",
+   "date": "2026-12-06",
+   "headline": "RI Kekurangan 140 Ribu Dokter, Prabowo Akan Buka 10 Fakultas Kedokteran Baru",
+   "url": "https://news.detik.com/berita/d-8785876/ri-kekurangan-140-ribu-dokter-prabowo-akan-buka-10-fakultas-kedokteran-baru",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T10:01:52.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.911,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "1db3ca4f101ba733",
+   "date": "2026-12-06",
+   "headline": "Pramono Harap Rallycross Rutin Digelar di Jakarta: Balapannya Asyik Banget",
+   "url": "https://news.detik.com/berita/d-8785872/pramono-harap-rallycross-rutin-digelar-di-jakarta-balapannya-asyik-banget",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T09:58:08.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.994,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "505a5f0fee49b297",
+   "date": "2026-12-06",
+   "headline": "Penyandang Disabilitas Banyuwangi Unjuk Bakat, dari Balap hingga Tata Rias",
+   "url": "https://news.detik.com/berita/d-8785861/penyandang-disabilitas-banyuwangi-unjuk-bakat-dari-balap-hingga-tata-rias",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T09:45:16.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.757,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "b1b7accb4fbfe1f2",
+   "date": "2026-12-06",
+   "headline": "Prabowo Apresiasi Dasco: UKRI Lahir dari Cita-cita Besar",
+   "url": "https://news.detik.com/berita/d-8785812/prabowo-apresiasi-dasco-ukri-lahir-dari-cita-cita-besar",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T09:05:48.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "positive",
+   "score": null,
+   "rule": "apresiasi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8c873410c3029ef5",
+   "date": "2026-12-06",
+   "headline": "Peta Dukungan Cawapres 5 Hari Jelang Pemilihan di MPR",
+   "url": "https://news.detik.com/berita/d-8785765/peta-dukungan-cawapres-5-hari-jelang-pemilihan-di-mpr",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T08:44:12.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "1c5b81368e4a2882",
+   "date": "2026-12-06",
+   "headline": "Prabowo Bicara Tantangan Hadapi Mafia: Mereka Bikin Hoax dan Bayar Kerusuhan",
+   "url": "https://news.detik.com/berita/d-8785754/prabowo-bicara-tantangan-hadapi-mafia-mereka-bikin-hoax-dan-bayar-kerusuhan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T08:33:30.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "negative",
+   "score": null,
+   "rule": "kerusuhan",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "4d721907d9433d9d",
+   "date": "2026-12-06",
+   "headline": "Polri Amankan Senpi Oknum Brimob Diduga Terkait Warga Tewas di Aceh",
+   "url": "https://news.detik.com/berita/d-8785666/polri-amankan-senpi-oknum-brimob-diduga-terkait-warga-tewas-di-aceh",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T07:43:57.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tewas",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "cc1b4094cfe519ea",
+   "date": "2026-12-06",
+   "headline": "Prabowo: Kita Berhasil Ciptakan Lebih dari 5 Juta Lapangan Kerja dalam 2 Tahun",
+   "url": "https://news.detik.com/berita/d-8785581/prabowo-kita-berhasil-ciptakan-lebih-dari-5-juta-lapangan-kerja-dalam-2-tahun",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T06:39:32.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "positive",
+   "score": null,
+   "rule": "berhasil",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8339c23ee0571c7c",
+   "date": "2026-12-06",
+   "headline": "Masukan Warga Perkuat Rencana Pengendalian Banjir Dua Sungai di Padang",
+   "url": "https://news.detik.com/berita/d-8785579/masukan-warga-perkuat-rencana-pengendalian-banjir-dua-sungai-di-padang",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T06:37:17.000Z",
+   "collected": "2026-12-06T12:57:22.518Z",
+   "label": "neutral",
+   "score": 0.99,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "58dd7afc2a7948b0",
    "date": "2026-12-06",
@@ -2577,58 +2996,58 @@
  "terms": {
   "negative": [
    [
-    "kasus",
-    4
-   ],
-   [
     "tersangka",
-    3
+    6
    ],
    [
     "kerusuhan",
-    3
+    5
+   ],
+   [
+    "kasus",
+    5
+   ],
+   [
+    "papua",
+    5
+   ],
+   [
+    "hoax",
+    4
    ],
    [
     "ditahan",
     3
    ],
    [
-    "mahasiswi diperkosa",
-    2
+    "polisi",
+    3
    ],
    [
-    "diperkosa bupati",
-    2
+    "diduga",
+    3
    ],
    [
-    "bupati kupang",
-    2
+    "bikin",
+    3
    ],
    [
-    "janji kerja",
-    2
+    "tewas",
+    3
    ],
    [
-    "penyadapan",
-    2
+    "picu",
+    3
    ],
    [
-    "pembunuhan",
-    2
-   ],
-   [
-    "kendari",
-    2
-   ],
-   [
-    "jokowi",
-    2
+    "ojk",
+    3
    ]
   ],
   "neutral": [
    [
     "prabowo",
-    11
+    12
    ],
    [
     "aceh",
@@ -2655,33 +3074,45 @@
     5
    ],
    [
+    "bogor",
+    5
+   ],
+   [
+    "kasus",
+    5
+   ],
+   [
+    "asia",
+    5
+   ],
+   [
     "indonesia",
     4
    ],
    [
-    "terbaru",
-    4
-   ],
-   [
-    "negara",
-    4
-   ],
-   [
-    "bogor",
-    4
-   ],
-   [
-    "kasus",
+    "perkuat",
     4
    ]
   ],
   "positive": [
    [
     "prabowo",
+    5
+   ],
+   [
+    "kerja",
+    2
+   ],
+   [
+    "kota",
+    2
+   ],
+   [
+    "kita",
     2
    ]
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-06T04:52:08.327Z"
+ "gdeltBackfillAt": "2026-12-06T12:57:22.518Z"
 }
