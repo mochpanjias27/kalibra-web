@@ -142,12 +142,12 @@
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-06T04:01:44.775Z",
+  "updatedAt": "2026-12-06T04:06:25.920Z",
   "latest": 50.8,
   "latestDate": "2026-12-06",
   "articlesToday": 125,
-  "newThisRun": 125,
-  "method": "leksikon",
+  "newThisRun": 0,
+  "method": "hf:w11wo/indonesian-roberta-base-sentiment-classifier",
   "sources": {
    "gdelt": 0,
    "antaranews.com": 5,
@@ -158,10 +158,10 @@
   },
   "liveDays": 1,
   "proxyDays": 0,
-  "formula": "IKP = 100·[0,55·(p_neg/0,6) + 0,2·polarisasi + 0,25·σ(z_volume)], dihaluskan EWMA λ=0,3",
+  "formula": "IKP = 100·[0,55·min(1, p_neg/0,6) + 0,2·polarisasi + 0,25·σ(z_volume)], dihaluskan EWMA λ=0,3",
   "notes": [
-   "riwayat GDELT gagal (fetch failed)",
-   "GDELT gagal (fetch failed)"
+   "riwayat awal: 0 hari proksi GDELT",
+   "GDELT gagal (HTTP 429)"
   ]
  }
 }
