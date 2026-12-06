@@ -41,11 +41,14 @@ jobs:
           PYTHON: python
           HF_TOKEN: ${{ secrets.HF_TOKEN }}   # dipakai untuk mengunduh model (bukan kredit inferensi)
         run: node scripts/update-ikp.mjs
+      - name: Ambil data pasar (IHSG, LQ45, USD/IDR, emas)
+        continue-on-error: true
+        run: node scripts/update-market.mjs
       - name: Simpan data
         run: |
           git config user.name "kalibra-ikp-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ikp.json
+          git add data/ikp.json data/market.json 2>/dev/null || git add data/ikp.json
           if git diff --cached --quiet; then echo "Tidak ada perubahan"; exit 0; fi
           git commit -m "data: perbarui IKP $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done

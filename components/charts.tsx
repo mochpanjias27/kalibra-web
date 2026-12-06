@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 /** Lebar kontainer agar teks grafik tidak mengecil di kolom sempit. */
-function useWidth(fallback = 900) {
+export function useWidth(fallback = 900) {
   const ref = useRef<HTMLDivElement>(null);
   const [w, setW] = useState(fallback);
   useEffect(() => {

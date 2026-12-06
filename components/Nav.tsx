@@ -35,7 +35,8 @@ const LINKS = [
   { href: "/#cara-kerja", label: "Cara Kerja" },
   { href: "/#peristiwa", label: "Peristiwa" },
   { href: "/#metodologi", label: "Metodologi" },
-  { href: "/sentimen", label: "Laporan Sentimen" },
+  { href: "/sentimen", label: "Sentimen" },
+  { href: "/pasar", label: "Pasar" },
   { href: "/simulasi", label: "Simulasi" },
 ];
 

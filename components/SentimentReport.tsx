@@ -99,7 +99,10 @@ export default function SentimentReport() {
           <h1 className="text-[36px] leading-[1.08] tracking-[-0.02em] md:text-[48px]">Apa yang sedang diberitakan, dan bagaimana nadanya</h1>
         </div>
         <div className="space-y-3">
-          <LiveBadge state={live} />
+          <div className="flex flex-wrap items-center gap-2">
+            <LiveBadge state={live} />
+            <a href="/pasar" className="inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs ring-1 ring-paper-line transition hover:bg-white">Bandingkan dengan pasar →</a>
+          </div>
           <p className="text-[15px] leading-relaxed text-ink-mute">
             Judul berita politik dan kebijakan dari media nasional dikumpulkan tiap 30 menit, lalu diberi label sentimen secara otomatis.
             Inilah bahan mentah Indeks Ketidaktentuan Politik (IKP).
