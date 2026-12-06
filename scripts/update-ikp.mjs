@@ -11,11 +11,11 @@ import { createHash } from "node:crypto";
 import { dirname } from "node:path";
 
 const OUT = process.env.IKP_OUT || "data/ikp.json";
-const HF_TOKEN = process.env.HF_TOKEN || "";
+const HF_TOKEN = (process.env.HF_TOKEN || "").trim().replace(/^["']|["']$/g, "");
 const HF_MODEL = process.env.HF_MODEL || "w11wo/indonesian-roberta-base-sentiment-classifier";
 const HF_URLS = process.env.HF_URL
   ? [process.env.HF_URL]
-  : [`https://router.huggingface.co/hf-inference/models/${HF_MODEL}`, `https://api-inference.huggingface.co/models/${HF_MODEL}`];
+  : [`https://router.huggingface.co/hf-inference/models/${HF_MODEL}`];
 const MAX_DAYS = 400;
 const MAX_ITEMS = 600; // judul terbaru yang disimpan untuk laporan
 const EWMA_LAMBDA = 0.3;
@@ -61,7 +61,10 @@ const hash = (s) => createHash("sha1").update(s).digest("hex").slice(0, 16);
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 const sigmoid = (z) => 1 / (1 + Math.exp(-z));
 const norm = (s) => s.toLowerCase().replace(/\s+/g, " ").trim();
-const isPolitik = (t) => { const s = ` ${norm(t)} `; return POLITIK.some((k) => s.includes(` ${k} `) || s.includes(` ${k},`) || s.includes(`${k} `)); };
+// Artikel layanan/gaya hidup yang kebetulan memuat kata kunci politik.
+const BUKAN = /^(cara|cek|link|daftar|jadwal|syarat|berapa|apa itu|kapan|simak|resep|tips|ini dia|lirik|prediksi skor)\b|marathon|maraton|wisata|kuliner|zodiak|sepak bola|liga |hiburan|selebritas|artis/i;
+const isPolitikRaw = (t) => { const s = ` ${norm(t)} `; return POLITIK.some((k) => s.includes(` ${k} `) || s.includes(` ${k},`) || s.includes(`${k} `)); };
+export const isPolitik = (t) => !BUKAN.test(norm(t)) && isPolitikRaw(t);
 
 const errMsg = (e) => [e?.message, e?.cause?.code || e?.cause?.message].filter(Boolean).join(": ");
 
@@ -96,7 +99,8 @@ async function get(url, { json = false, timeout = 30000, fetchImpl = fetch } = {
 }
 
 // ---------- Sumber 1: GDELT ----------
-const GDELT_Q = "(pemerintah OR presiden OR menteri OR DPR OR kebijakan OR partai OR korupsi) sourcecountry:indonesia sourcelang:indonesian";
+// GDELT mencocokkan kata kunci pada terjemahan bahasa Inggris, jadi kata kuncinya berbahasa Inggris.
+const GDELT_Q = "(government OR president OR minister OR parliament OR policy OR corruption OR protest) sourcecountry:indonesia sourcelang:indonesian";
 const gdeltUrl = (mode, extra) =>
   `https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(GDELT_Q)}&mode=${mode}&format=json&${extra}`;
 
@@ -226,7 +230,9 @@ const STOP = new Set(`yang dan di ke dari untuk dengan pada dalam ini itu akan t
 bisa ada telah sudah masih saat agar bagi para kata usai jadi jika hingga serta namun soal soal baru buat terus antara
 tak tapi pun lagi hari kini sejak setelah kepada tentang menjadi dapat harus tersebut bakal minta sebut ungkap ujar
 begini begitu mana apa siapa kenapa mengapa bagaimana bila belum hanya sangat banyak beberapa semua tiap per vs
-the of to in for on and is are video foto berita terkini update simak cek begini daftar resmi bilang buka`.split(/\s+/));
+the of to in for on and is are video foto berita terkini update simak cek begini daftar resmi bilang buka
+eks terkait mau warga dorong pastikan minta beri kasih jelang usai sebut nilai respons tanggapi soroti
+ungkap tegaskan klaim imbau sampaikan kembali tahun bulan pekan kali sejumlah pihak ribu juta miliar triliun`.split(/\s+/));
 
 export function topTerms(items, k = 12) {
   const out = { negative: {}, neutral: {}, positive: {} };
@@ -321,13 +327,15 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
 
   // 3) Buang duplikat dan yang sudah dihitung hari ini.
   if (state.today?.date !== today) state.today = { date: today, seen: [] };
-  if (!Array.isArray(state.items)) {
-    // Migrasi: versi lama tidak menyimpan judul. Hitung ulang hari ini agar laporan lengkap.
-    state.items = [];
+  const SCHEMA = 2; // naikkan bila aturan penyaringan/penghitungan berubah
+  if (!Array.isArray(state.items) || state.schema !== SCHEMA) {
+    // Migrasi: hitung ulang hari ini dengan aturan terbaru agar laporan konsisten.
+    state.items = (state.items || []).filter((x) => x.date !== today);
+    state.schema = SCHEMA;
     state.today.seen = [];
     const t = state.days.find((d) => d.date === today);
-    if (t && t.source === "live") Object.assign(t, { n: 0, pos: 0, neu: 0, neg: 0 });
-    notes.push("migrasi: hari ini dihitung ulang dengan penyimpanan judul");
+    if (t && t.source === "live") Object.assign(t, { n: 0, pos: 0, neu: 0, neg: 0, bySource: {} });
+    notes.push(`migrasi skema ${SCHEMA}: berita hari ini dihitung ulang`);
   }
   const seen = new Set(state.today.seen);
   const uniq = new Map();
