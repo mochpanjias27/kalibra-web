@@ -2,7 +2,9 @@
 import { motion } from "framer-motion";
 import { useMemo } from "react";
 import { EVENTS } from "@/lib/data";
-import { buildIkp, nsfdProject } from "@/lib/model";
+import { nsfdProject } from "@/lib/model";
+import { useLiveIkp } from "@/lib/useLiveIkp";
+import { LiveBadge, LiveNote } from "./LiveBadge";
 import { IkpChart } from "./charts";
 import { EASE, PillButton, Reveal } from "./ui";
 
@@ -39,7 +41,8 @@ export function HowItWorks() {
 }
 
 export function EventsSection() {
-  const ikp = useMemo(() => buildIkp(), []);
+  const live = useLiveIkp();
+  const ikp = live.series;
   const proj = useMemo(() => nsfdProject(ikp[ikp.length - 1].value, 20), [ikp]);
   return (
     <section id="peristiwa" className="scroll-mt-24 bg-white py-20">
@@ -62,8 +65,9 @@ export function EventsSection() {
                   <span className="flex items-center gap-1"><span className="h-0.5 w-4 border-t-2 border-dashed border-leaf-600" />Proyeksi NSFD</span>
                 </span>
               </div>
-              <IkpChart data={ikp} projection={proj} height={240} />
-              <p className="mt-2 text-[11px] text-ink-faint">Ilustrasi: IKP sintetis untuk prototipe; tanggal peristiwa sesuai pemberitaan.</p>
+              <div className="mb-3"><LiveBadge state={live} /></div>
+              <IkpChart key={live.status} data={ikp} projection={proj} height={240} />
+              <p className="mt-2 text-[11px] text-ink-faint"><LiveNote state={live} /></p>
             </div>
           </Reveal>
         </div>

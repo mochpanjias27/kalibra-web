@@ -161,7 +161,7 @@ export function FanChart({ bands, target, height = 260 }: { bands: { t: number; 
       ))}
       <motion.path key={"o" + bands.length} d={band("p5", "p95")} fill="#a9c98c" fillOpacity="0.28" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8 }} />
       <motion.path key={"i" + bands.length} d={band("p25", "p75")} fill="#6c9a43" fillOpacity="0.32" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8, delay: 0.15 }} />
-      <motion.path d={med} fill="none" stroke="#3f5f2a" strokeWidth="2.2" initial={{ pathLength: 0 } as any} animate={{ pathLength: 1, d: med } as any} transition={{ duration: 1, ease: EASE }} />
+      <motion.path d={med} fill="none" stroke="#3f5f2a" strokeWidth="2.2" initial={{ pathLength: 0 } as any} animate={{ pathLength: 1 } as any} transition={{ duration: 1, ease: EASE }} />
       <line x1={padL} x2={W - padR} y1={y(target)} y2={y(target)} stroke="#e8893a" strokeWidth="1.5" strokeDasharray="6 4" />
       <text x={W - padR} y={y(target) - 6} fontSize="11" textAnchor="end" fill="#c96f2d">Target {rupiahShort(target)}</text>
       <text x={padL} y={H - 8} fontSize="11" fill="#a3a3a3">Bulan 0</text>

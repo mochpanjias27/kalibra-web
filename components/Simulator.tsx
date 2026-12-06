@@ -2,8 +2,10 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useCallback, useDeferredValue, useMemo, useState } from "react";
 import { ASSETS, PROFILES, type RiskProfile } from "@/lib/data";
-import { buildIkp, epsFromIkp, nsfdProject, optimize, projectWealth, scenarios } from "@/lib/model";
+import { epsFromIkp, nsfdProject, optimize, projectWealth, scenarios } from "@/lib/model";
 import { AllocationBars, FanChart, IkpChart } from "./charts";
+import { useLiveIkp } from "@/lib/useLiveIkp";
+import { LiveBadge, LiveNote } from "./LiveBadge";
 import { Counter, EASE, pct, rupiah, rupiahShort } from "./ui";
 
 function Field({ label, hint, children }: { label: string; hint?: string; children: React.ReactNode }) {
@@ -65,7 +67,8 @@ export default function Simulator() {
   const [calibrate, setCalibrate] = useState(true);
   const [override, setOverride] = useState<number | null>(null);
 
-  const ikp = useMemo(() => buildIkp(), []);
+  const live = useLiveIkp();
+  const ikp = live.series;
   const ikpNow = ikp[ikp.length - 1].value;
   const ikpUsed = override ?? ikpNow;
 
@@ -156,7 +159,7 @@ export default function Simulator() {
                 <motion.span layout transition={{ type: "spring", stiffness: 500, damping: 32 }} className={`absolute top-1 h-5 w-5 rounded-full bg-white ${calibrate ? "right-1" : "left-1"}`} />
               </button>
             </div>
-            <Field label="Skenario IKP" hint={override === null ? "terkini" : "skenario"}>
+            <Field label="Skenario IKP" hint={override === null ? (live.status === "live" ? "live" : "terkini") : "skenario"}>
               <input type="range" min={0} max={100} value={Math.round(ikpUsed)} onChange={(e) => setOverride(+e.target.value)} className="w-full" />
             </Field>
             <div className="flex items-center justify-between text-xs">
@@ -221,14 +224,15 @@ export default function Simulator() {
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE, delay: 0.36 }} className="rounded-4xl bg-white p-6 ring-1 ring-paper-line">
               <h2 className="text-xl font-medium tracking-tight">Ketidaktentuan politik</h2>
               <p className="mb-3 text-sm text-ink-mute">IKP harian dan proyeksi 20 hari (model S–P–N–R, skema NSFD).</p>
-              <IkpChart data={ikp} projection={nsfdProject(ikpNow, 20)} height={300} />
-              <p className="mt-2 text-[11px] text-ink-faint">Ilustrasi sintetis. Proyeksi 5 hari dipakai untuk radius: IKP̂ = {ikpHat.toFixed(1)}.</p>
+              <div className="mb-3"><LiveBadge state={live} /></div>
+              <IkpChart key={live.status} data={ikp} projection={nsfdProject(ikpNow, 20)} height={300} />
+              <p className="mt-2 text-[11px] text-ink-faint"><LiveNote state={live} /> Proyeksi 5 hari dipakai untuk radius: IKP̂ = {ikpHat.toFixed(1)}.</p>
             </motion.div>
           </div>
 
           <p className="text-xs leading-relaxed text-ink-faint">
-            Prototipe edukasi dan simulasi, bukan nasihat investasi. Parameter aset, skenario, dan IKP bersifat ilustratif;
-            versi riset memakai data BEI, DJPPR, Bank Indonesia, dan IKP dari IndoBERT. Total dana awal {rupiah(initial)}.
+            Prototipe edukasi dan simulasi, bukan nasihat investasi. Parameter aset dan skenario bersifat ilustratif{live.status === "live" ? "; IKP dihitung otomatis dari berita publik" : "; IKP ilustratif"}.
+            Versi riset memakai data BEI, DJPPR, Bank Indonesia, dan IKP dari IndoBERT. Total dana awal {rupiah(initial)}.
           </p>
         </div>
       </div>

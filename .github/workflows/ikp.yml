@@ -1,0 +1,35 @@
+name: Perbarui IKP
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # tiap 30 menit (GitHub bisa menunda beberapa menit saat sibuk)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ikp
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Kumpulkan berita dan hitung IKP
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: node scripts/update-ikp.mjs
+      - name: Simpan data
+        run: |
+          git config user.name "kalibra-ikp-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ikp.json
+          if git diff --cached --quiet; then echo "Tidak ada perubahan"; exit 0; fi
+          git commit -m "data: perbarui IKP $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done

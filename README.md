@@ -4,8 +4,8 @@ Prototipe web untuk riset RKDN A.2 EQUITY-WCU (Unpad · Undip · UB):
 optimisasi portofolio robust CVaR (bola Wasserstein) dengan radius ketidaktentuan
 yang dikalibrasi oleh Indeks Ketidaktentuan Politik (IKP).
 
-> Prototipe edukasi dan simulasi, **bukan nasihat investasi**. Parameter aset, skenario,
-> dan IKP pada versi ini **sintetis/ilustratif**.
+> Prototipe edukasi dan simulasi, **bukan nasihat investasi**. Parameter aset dan skenario
+> masih **ilustratif**. IKP dihitung dari berita publik bila pengumpul data aktif, dan memakai seri ilustratif bila belum.
 
 ## Isi
 - `/` — landing page dengan motion (reveal per kata, coretan animasi, kartu akordeon berputar, gradien bergerak).
@@ -16,6 +16,42 @@ yang dikalibrasi oleh Indeks Ketidaktentuan Politik (IKP).
   - LP robust CVaR (javascript-lp-solver);
   - proyeksi kekayaan Monte Carlo.
 - `lib/data.ts` — parameter aset ilustratif, profil risiko, peristiwa politik (Tabel 1.1 proposal).
+
+## IKP live (Tahap 1)
+
+Indeks Ketidaktentuan Politik dihitung otomatis dari berita publik setiap 30 menit.
+
+```
+GitHub Actions (tiap 30 menit)
+  └─ scripts/update-ikp.mjs
+       ├─ GDELT DOC 2.0: berita berbahasa Indonesia dari media Indonesia
+       ├─ RSS: Antara, Tempo, CNBC Indonesia, Detik, Republika (disaring kata kunci politik)
+       ├─ sentimen: model Hugging Face (bila HF_TOKEN ada), selain itu leksikon cadangan
+       └─ menulis data/ikp.json, lalu commit ke repo
+Web (Vercel)
+  └─ /api/ikp membaca data/ikp.json dari GitHub (cache 10 menit)
+       └─ simulator dan landing memakai IKP live; bila gagal, kembali ke data ilustratif
+```
+
+Rumus: IKP = 100·[0,55·min(1, p_neg/0,6) + 0,2·polarisasi + 0,25·σ(z_volume)], dihaluskan EWMA λ = 0,3.
+- polarisasi = 4·pos·neg/(pos+neg)²;
+- z_volume = volume berita hari ini dibandingkan hari-hari sebelumnya.
+
+Pada jalan pertama, 90 hari terakhir diisi **proksi** dari tone dan volume GDELT, supaya grafik dan proyeksi NSFD langsung punya riwayat. Hari-hari itu ditandai `source: "proksi-gdelt"`, dan hari-hari berikutnya ditandai `source: "live"`.
+
+Yang disimpan hanya angka agregat per hari: jumlah berita positif, netral, dan negatif. Judul, nama akun, dan isi berita tidak disimpan.
+
+### Aktivasi (sekali saja)
+1. **Izin tulis Actions:** buka Settings → Actions → General → Workflow permissions, lalu pilih **Read and write permissions**.
+2. **Token Hugging Face (disarankan):** buat token *read* di huggingface.co/settings/tokens. Simpan di Settings → Secrets and variables → Actions → **New repository secret** dengan nama `HF_TOKEN`. Tanpa token, sentimen memakai leksikon cadangan yang lebih kasar.
+3. **Jalankan pertama kali:** buka tab Actions → **Perbarui IKP** → **Run workflow**. Setelah itu workflow berjalan otomatis tiap 30 menit.
+4. **Repositori privat:** tambahkan environment variable `GITHUB_TOKEN` di Vercel, berupa fine-grained token dengan akses baca *Contents* repo ini. Repositori publik tidak memerlukannya.
+
+`vercel.json` mengatur agar commit yang hanya mengubah `data/` tidak memicu build ulang di Vercel.
+
+Variabel opsional:
+- `HF_MODEL`: default `w11wo/indonesian-roberta-base-sentiment-classifier`.
+- `IKP_DATA_URL`, `IKP_REPO`, `IKP_BRANCH`.
 
 ## Menjalankan lokal
 ```bash
@@ -41,6 +77,7 @@ Cara lain tanpa GitHub: `npm i -g vercel` lalu jalankan `vercel` di folder ini.
 ## Catatan model
 - Radius: ε = ε₀(1 + γ·IKP̂/100), dengan ε₀ = 0,002 dan γ = 2; IKP̂ adalah proyeksi NSFD 5 hari.
 - Metrik Wasserstein ℓ1, sehingga norma dual ℓ∞ = bobot maksimum. Suku robust (ε/α)·max wᵢ ditulis linear lewat variabel m ≥ wᵢ.
-- Langkah berikutnya untuk versi riset:
-  - ganti `lib/data.ts` dengan data BEI, DJPPR dan Bank Indonesia;
-  - ganti `buildIkp()` dengan IKP hasil IndoBERT, misalnya disajikan lewat API Route atau file JSON.
+- Tahap 2:
+  - tambah media sosial (X, YouTube) dengan filter bot;
+  - ganti model dengan IndoBERT hasil fine-tuning tim riset;
+  - ganti `lib/data.ts` dengan data pasar BEI, DJPPR, dan Bank Indonesia.

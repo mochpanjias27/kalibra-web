@@ -1,0 +1,44 @@
+"use client";
+import { useEffect, useMemo, useState } from "react";
+import { EVENTS } from "./data";
+import { buildIkp, type IkpPoint } from "./model";
+
+export interface IkpMeta {
+  updatedAt?: string;
+  latest?: number;
+  articlesToday?: number;
+  method?: string;
+  sources?: Record<string, number>;
+  liveDays?: number;
+  proxyDays?: number;
+}
+export type IkpState =
+  | { status: "loading" | "fallback"; series: IkpPoint[]; meta: null }
+  | { status: "live"; series: IkpPoint[]; meta: IkpMeta };
+
+/** IKP terkini dari /api/ikp; bila belum tersedia, memakai seri ilustratif. */
+export function useLiveIkp(): IkpState {
+  const synthetic = useMemo(() => buildIkp(), []);
+  const [state, setState] = useState<IkpState>({ status: "loading", series: synthetic, meta: null });
+  useEffect(() => {
+    let alive = true;
+    const ev = new Map(EVENTS.map((e) => [e.date, e.title]));
+    fetch("/api/ikp")
+      .then((r) => r.json())
+      .then((j) => {
+        if (!alive) return;
+        if (j?.ok && j.days.length >= 2) {
+          const series: IkpPoint[] = j.days.map((d: { date: string; value: number }) => ({ date: d.date, value: d.value, event: ev.get(d.date) }));
+          setState({ status: "live", series, meta: j.meta });
+        } else setState({ status: "fallback", series: synthetic, meta: null });
+      })
+      .catch(() => alive && setState({ status: "fallback", series: synthetic, meta: null }));
+    return () => { alive = false; };
+  }, [synthetic]);
+  return state;
+}
+
+export function fmtUpdated(iso?: string) {
+  if (!iso) return "";
+  return new Date(iso).toLocaleString("id-ID", { timeZone: "Asia/Jakarta", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) + " WIB";
+}

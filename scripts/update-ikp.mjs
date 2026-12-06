@@ -1,0 +1,300 @@
+#!/usr/bin/env node
+// Pengumpul Indeks Ketidaktentuan Politik (IKP) — Tahap 1.
+// Sumber: GDELT DOC 2.0 (berita berbahasa Indonesia) + RSS portal berita nasional.
+// Sentimen: model bahasa Indonesia di Hugging Face (jika HF_TOKEN tersedia), selain itu leksikon sederhana.
+// Keluaran: data/ikp.json — hanya angka agregat (tanpa judul, nama akun, atau isi unggahan).
+//
+// Jalankan: node scripts/update-ikp.mjs   (Node 18+; tanpa dependensi)
+
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { dirname } from "node:path";
+
+const OUT = process.env.IKP_OUT || "data/ikp.json";
+const HF_TOKEN = process.env.HF_TOKEN || "";
+const HF_MODEL = process.env.HF_MODEL || "w11wo/indonesian-roberta-base-sentiment-classifier";
+const HF_URL = process.env.HF_URL || `https://router.huggingface.co/hf-inference/models/${HF_MODEL}`;
+const MAX_DAYS = 400;
+const EWMA_LAMBDA = 0.3;
+const UA = "kalibra-ikp/1.0 (riset akademik Unpad; kontak via GitHub)";
+
+const RSS_FEEDS = [
+  "https://www.antaranews.com/rss/politik.xml",
+  "https://www.antaranews.com/rss/ekonomi.xml",
+  "https://rss.tempo.co/nasional",
+  "https://rss.tempo.co/bisnis",
+  "https://www.cnbcindonesia.com/news/rss",
+  "https://www.cnbcindonesia.com/market/rss",
+  "https://news.detik.com/berita/rss",
+  "https://www.republika.co.id/rss/news/politik",
+];
+
+// Kata kunci relevansi politik-kebijakan (dipakai untuk menyaring RSS umum).
+const POLITIK = [
+  "presiden", "wapres", "wakil presiden", "menteri", "kabinet", "dpr", "mpr", "dpd", "parlemen", "partai",
+  "pemilu", "pilkada", "kpu", "bawaslu", "politik", "pemerintah", "istana", "kebijakan", "regulasi", "undang-undang",
+  "ruu", "perppu", "perpres", "apbn", "anggaran", "pajak", "subsidi", "bansos", "mbg", "makan bergizi", "danantara",
+  "himbara", "kpk", "kejaksaan", "kejagung", "polri", "kapolri", "tni", "mahkamah", "mk", "demo", "unjuk rasa",
+  "reshuffle", "korupsi", "tersangka", "gubernur", "bupati", "wali kota", "ojk", "bank indonesia", "bi rate",
+];
+
+// Leksikon cadangan (dipakai bila model HF tidak tersedia). Sengaja konservatif.
+const NEG = [
+  "krisis", "anjlok", "ambruk", "merosot", "melemah", "jatuh", "turun tajam", "gejolak", "ricuh", "rusuh", "demo",
+  "unjuk rasa", "bentrok", "protes", "kecam", "kritik", "tolak", "menolak", "polemik", "kontroversi", "skandal",
+  "korupsi", "suap", "tersangka", "ditangkap", "ditahan", "dicopot", "mundur", "mengundurkan diri", "pemakzulan",
+  "keracunan", "gagal", "defisit", "inflasi", "phk", "boikot", "ancam", "ancaman", "darurat", "kisruh", "gaduh",
+  "khawatir", "cemas", "panik", "ketidakpastian", "risiko", "tekanan", "rugi", "kerugian", "lengser", "mogok",
+];
+const POS = [
+  "menguat", "naik", "melonjak", "rebound", "surplus", "tumbuh", "pertumbuhan", "stabil", "kondusif", "optimis",
+  "optimisme", "sepakat", "kesepakatan", "dukung", "mendukung", "apresiasi", "berhasil", "sukses", "capai", "rekor",
+  "membaik", "pulih", "pemulihan", "investasi masuk", "kepercayaan", "transparan", "tegas", "solusi", "damai",
+];
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const wibDate = (d = new Date()) => new Date(d.getTime() + 7 * 3600e3).toISOString().slice(0, 10);
+const hash = (s) => createHash("sha1").update(s).digest("hex").slice(0, 16);
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const sigmoid = (z) => 1 / (1 + Math.exp(-z));
+const norm = (s) => s.toLowerCase().replace(/\s+/g, " ").trim();
+const isPolitik = (t) => { const s = ` ${norm(t)} `; return POLITIK.some((k) => s.includes(` ${k} `) || s.includes(` ${k},`) || s.includes(`${k} `)); };
+
+async function get(url, { json = false, timeout = 20000, fetchImpl = fetch } = {}) {
+  const ctl = new AbortController();
+  const t = setTimeout(() => ctl.abort(), timeout);
+  try {
+    const r = await fetchImpl(url, { headers: { "user-agent": UA }, signal: ctl.signal });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return json ? await r.json() : await r.text();
+  } finally {
+    clearTimeout(t);
+  }
+}
+
+// ---------- Sumber 1: GDELT ----------
+const GDELT_Q = "(pemerintah OR presiden OR menteri OR DPR OR kebijakan OR partai OR korupsi) sourcecountry:indonesia sourcelang:indonesian";
+const gdeltUrl = (mode, extra) =>
+  `https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(GDELT_Q)}&mode=${mode}&format=json&${extra}`;
+
+export async function fetchGdeltArticles(fetchImpl) {
+  const j = await get(gdeltUrl("artlist", "maxrecords=250&timespan=1d&sort=datedesc"), { json: true, fetchImpl });
+  return (j.articles || []).map((a) => ({ id: hash(a.url || a.title), title: a.title || "", source: a.domain || "gdelt" }));
+}
+
+/** Rangkaian harian tone dan volume GDELT untuk mengisi riwayat awal (proksi). */
+export async function fetchGdeltTimeline(fetchImpl, timespan = "3months") {
+  const tone = await get(gdeltUrl("timelinetone", `timespan=${timespan}`), { json: true, fetchImpl });
+  await sleep(process.env.IKP_FAST ? 0 : 5500); // pedoman GDELT: ±1 permintaan per 5 detik
+  const vol = await get(gdeltUrl("timelinevolraw", `timespan=${timespan}`), { json: true, fetchImpl });
+  const toDay = (s) => `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}`;
+  const daily = new Map();
+  for (const p of tone.timeline?.[0]?.data || []) {
+    const d = toDay(p.date); const e = daily.get(d) || { tone: [], vol: 0 }; e.tone.push(p.value); daily.set(d, e);
+  }
+  for (const p of vol.timeline?.[0]?.data || []) {
+    const d = toDay(p.date); const e = daily.get(d) || { tone: [], vol: 0 }; e.vol += p.value; daily.set(d, e);
+  }
+  return [...daily.entries()]
+    .filter(([, e]) => e.tone.length)
+    .map(([date, e]) => ({ date, tone: e.tone.reduce((a, b) => a + b, 0) / e.tone.length, vol: e.vol }))
+    .sort((a, b) => a.date.localeCompare(b.date));
+}
+
+// ---------- Sumber 2: RSS ----------
+function parseRss(xml, source) {
+  const items = [];
+  const re = /<(item|entry)[\s>][\s\S]*?<\/\1>/gi;
+  let m;
+  while ((m = re.exec(xml))) {
+    const block = m[0];
+    const pick = (tag) => {
+      const x = block.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, "i"));
+      return x ? x[1].replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ").trim() : "";
+    };
+    const title = pick("title");
+    const link = pick("link") || (block.match(/href="([^"]+)"/i) || [])[1] || title;
+    const desc = pick("description") || pick("summary");
+    if (title) items.push({ id: hash(link), title: desc ? `${title}. ${desc.slice(0, 200)}` : title, source });
+  }
+  return items;
+}
+
+export async function fetchRss(fetchImpl) {
+  const out = [];
+  const stats = {};
+  for (const url of RSS_FEEDS) {
+    const source = new URL(url).hostname.replace(/^www\.|^rss\.|^news\./, "");
+    try {
+      const xml = await get(url, { fetchImpl });
+      const items = parseRss(xml, source).filter((i) => isPolitik(i.title));
+      out.push(...items);
+      stats[source] = (stats[source] || 0) + items.length;
+    } catch (e) {
+      stats[source] = stats[source] || 0;
+      console.warn(`RSS gagal: ${url} (${e.message})`);
+    }
+  }
+  return { items: out, stats };
+}
+
+// ---------- Sentimen ----------
+function lexicon(text) {
+  const s = ` ${norm(text)} `;
+  let n = 0, p = 0;
+  for (const w of NEG) if (s.includes(w)) n++;
+  for (const w of POS) if (s.includes(w)) p++;
+  if (n > p) return "negative";
+  if (p > n) return "positive";
+  return "neutral";
+}
+
+async function hfBatch(texts, fetchImpl = fetch) {
+  const r = await fetchImpl(HF_URL, {
+    method: "POST",
+    headers: { authorization: `Bearer ${HF_TOKEN}`, "content-type": "application/json", "user-agent": UA },
+    body: JSON.stringify({ inputs: texts, options: { wait_for_model: true } }),
+  });
+  if (!r.ok) throw new Error(`HF HTTP ${r.status}`);
+  const j = await r.json();
+  // Bentuk umum: [[{label,score},...], ...] atau [{label,score}, ...] untuk satu input
+  const rows = Array.isArray(j[0]) ? j : texts.length === 1 ? [j] : j.map((x) => [x]);
+  return rows.map((cands) => {
+    const best = [...cands].sort((a, b) => b.score - a.score)[0];
+    const l = String(best?.label || "").toLowerCase();
+    if (l.startsWith("neg") || l === "label_2") return "negative";
+    if (l.startsWith("pos") || l === "label_0") return "positive";
+    return "neutral";
+  });
+}
+
+export async function classify(items, fetchImpl) {
+  if (!items.length) return { labels: [], method: "none" };
+  if (HF_TOKEN) {
+    try {
+      const labels = [];
+      for (let i = 0; i < items.length; i += 16) {
+        labels.push(...(await hfBatch(items.slice(i, i + 16).map((x) => x.title.slice(0, 480)), fetchImpl)));
+      }
+      return { labels, method: `hf:${HF_MODEL}` };
+    } catch (e) {
+      console.warn(`Model HF gagal (${e.message}); memakai leksikon.`);
+    }
+  }
+  return { labels: items.map((x) => lexicon(x.title)), method: "leksikon" };
+}
+
+// ---------- IKP ----------
+/** IKP mentah 0–100 dari komposisi sentimen dan volume relatif. */
+export function ikpFromCounts({ pos, neu, neg }, volZ) {
+  const n = pos + neu + neg;
+  if (!n) return null;
+  const pNeg = neg / n;
+  const pol = pos + neg ? (4 * pos * neg) / (pos + neg) ** 2 : 0; // 1 = terbelah rata, 0 = searah
+  return clamp(100 * (0.55 * Math.min(1, pNeg / 0.6) + 0.2 * pol + 0.25 * sigmoid(volZ)), 0, 100);
+}
+
+function zLast(values, x) {
+  if (values.length < 5) return 0;
+  const m = values.reduce((a, b) => a + b, 0) / values.length;
+  const sd = Math.sqrt(values.reduce((a, b) => a + (b - m) ** 2, 0) / values.length) || 1;
+  return (x - m) / sd;
+}
+
+function proxyFromTimeline(tl) {
+  const tones = tl.map((d) => d.tone), vols = tl.map((d) => d.vol);
+  return tl.map((d) => ({
+    date: d.date,
+    raw: Math.round(clamp(45 - 14 * zLast(tones, d.tone) + 8 * zLast(vols, d.vol), 2, 98) * 10) / 10, // tone lebih negatif → IKP naik
+    n: 0, pos: 0, neu: 0, neg: 0, source: "proksi-gdelt",
+  }));
+}
+
+function smooth(days) {
+  let s = null;
+  for (const d of days) {
+    s = s === null ? d.raw : EWMA_LAMBDA * d.raw + (1 - EWMA_LAMBDA) * s;
+    d.value = Math.round(s * 10) / 10;
+  }
+  return days;
+}
+
+export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
+  let state = { days: [], today: { date: "", seen: [] } };
+  try { state = JSON.parse(await readFile(OUT, "utf8")); } catch { /* file baru */ }
+  state.days ||= [];
+  const today = wibDate(now);
+  const notes = [];
+
+  // 1) Isi riwayat awal dari GDELT bila riwayat masih pendek.
+  if (state.days.length < 30) {
+    try {
+      const tl = await fetchGdeltTimeline(fetchImpl);
+      const have = new Set(state.days.map((d) => d.date));
+      const add = proxyFromTimeline(tl).filter((d) => !have.has(d.date) && d.date < today);
+      state.days.push(...add);
+      notes.push(`riwayat awal: ${add.length} hari proksi GDELT`);
+      await sleep(process.env.IKP_FAST ? 0 : 5500);
+    } catch (e) {
+      notes.push(`riwayat GDELT gagal (${e.message})`);
+    }
+  }
+
+  // 2) Kumpulkan berita terbaru.
+  let items = [];
+  const sources = {};
+  try {
+    const g = await fetchGdeltArticles(fetchImpl);
+    items.push(...g); sources["gdelt"] = g.length;
+  } catch (e) { notes.push(`GDELT gagal (${e.message})`); sources["gdelt"] = 0; }
+  const rss = await fetchRss(fetchImpl);
+  items.push(...rss.items); Object.assign(sources, rss.stats);
+
+  // 3) Buang duplikat dan yang sudah dihitung hari ini.
+  if (state.today?.date !== today) state.today = { date: today, seen: [] };
+  const seen = new Set(state.today.seen);
+  const uniq = new Map();
+  for (const it of items) if (!seen.has(it.id) && !uniq.has(it.id)) uniq.set(it.id, it);
+  const fresh = [...uniq.values()];
+
+  // 4) Klasifikasi sentimen.
+  const { labels, method } = await classify(fresh, fetchImpl);
+  let entry = state.days.find((d) => d.date === today);
+  if (!entry) { entry = { date: today, raw: 0, n: 0, pos: 0, neu: 0, neg: 0, source: "live" }; state.days.push(entry); }
+  if (entry.source !== "live") Object.assign(entry, { n: 0, pos: 0, neu: 0, neg: 0, source: "live" });
+  labels.forEach((l) => { entry[l === "negative" ? "neg" : l === "positive" ? "pos" : "neu"]++; entry.n++; });
+  fresh.forEach((it) => seen.add(it.id));
+  state.today.seen = [...seen].slice(-5000);
+
+  // 5) Hitung IKP harian dan haluskan.
+  state.days.sort((a, b) => a.date.localeCompare(b.date));
+  const liveVols = state.days.filter((d) => d.source === "live" && d.date !== today).map((d) => d.n);
+  const r = ikpFromCounts(entry, zLast(liveVols, entry.n));
+  if (r !== null) entry.raw = Math.round(r * 10) / 10;
+  else if (state.days.length > 1) entry.raw = state.days[state.days.length - 2].raw;
+  state.days = smooth(state.days.filter((d) => d.raw > 0 || d.n > 0)).slice(-MAX_DAYS);
+
+  const last = state.days[state.days.length - 1];
+  state.meta = {
+    updatedAt: now.toISOString(),
+    latest: last?.value ?? null,
+    latestDate: last?.date ?? null,
+    articlesToday: entry.n,
+    newThisRun: fresh.length,
+    method,
+    sources,
+    liveDays: state.days.filter((d) => d.source === "live").length,
+    proxyDays: state.days.filter((d) => d.source === "proksi-gdelt").length,
+    formula: "IKP = 100·[0,55·(p_neg/0,6) + 0,2·polarisasi + 0,25·σ(z_volume)], dihaluskan EWMA λ=0,3",
+    notes,
+  };
+  await mkdir(dirname(OUT), { recursive: true });
+  await writeFile(OUT, JSON.stringify(state, null, 1) + "\n");
+  console.log(`IKP ${state.meta.latest} (${today}) · ${fresh.length} berita baru · metode ${method}`);
+  if (notes.length) console.log("Catatan:", notes.join("; "));
+  return state;
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  run().catch((e) => { console.error(e); process.exit(1); });
+}
