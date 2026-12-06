@@ -27,8 +27,9 @@ export function useLiveIkp(): IkpState {
       .then((r) => r.json())
       .then((j) => {
         if (!alive) return;
-        if (j?.ok && j.days.length >= 2) {
-          const series: IkpPoint[] = j.days.map((d: { date: string; value: number }) => ({ date: d.date, value: d.value, event: ev.get(d.date) }));
+        if (j?.ok && j.days.length >= 1) {
+          let series: IkpPoint[] = j.days.map((d: { date: string; value: number }) => ({ date: d.date, value: d.value, event: ev.get(d.date) }));
+          if (series.length === 1) series = [{ ...series[0], event: undefined }, series[0]]; // satu hari: tampil sebagai titik datar
           setState({ status: "live", series, meta: j.meta });
         } else setState({ status: "fallback", series: synthetic, meta: null });
       })

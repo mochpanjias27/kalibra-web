@@ -13,7 +13,9 @@ import { dirname } from "node:path";
 const OUT = process.env.IKP_OUT || "data/ikp.json";
 const HF_TOKEN = process.env.HF_TOKEN || "";
 const HF_MODEL = process.env.HF_MODEL || "w11wo/indonesian-roberta-base-sentiment-classifier";
-const HF_URL = process.env.HF_URL || `https://router.huggingface.co/hf-inference/models/${HF_MODEL}`;
+const HF_URLS = process.env.HF_URL
+  ? [process.env.HF_URL]
+  : [`https://router.huggingface.co/hf-inference/models/${HF_MODEL}`, `https://api-inference.huggingface.co/models/${HF_MODEL}`];
 const MAX_DAYS = 400;
 const EWMA_LAMBDA = 0.3;
 const UA = "kalibra-ikp/1.0 (riset akademik Unpad; kontak via GitHub)";
@@ -60,16 +62,31 @@ const sigmoid = (z) => 1 / (1 + Math.exp(-z));
 const norm = (s) => s.toLowerCase().replace(/\s+/g, " ").trim();
 const isPolitik = (t) => { const s = ` ${norm(t)} `; return POLITIK.some((k) => s.includes(` ${k} `) || s.includes(` ${k},`) || s.includes(`${k} `)); };
 
-async function get(url, { json = false, timeout = 20000, fetchImpl = fetch } = {}) {
+const errMsg = (e) => [e?.message, e?.cause?.code || e?.cause?.message].filter(Boolean).join(": ");
+
+async function getOnce(url, json, timeout, fetchImpl) {
   const ctl = new AbortController();
   const t = setTimeout(() => ctl.abort(), timeout);
   try {
-    const r = await fetchImpl(url, { headers: { "user-agent": UA }, signal: ctl.signal });
+    const r = await fetchImpl(url, { headers: { "user-agent": UA, accept: json ? "application/json" : "*/*" }, signal: ctl.signal });
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    return json ? await r.json() : await r.text();
+    if (!json) return await r.text();
+    const txt = await r.text();
+    try { return JSON.parse(txt); } catch { throw new Error(`bukan JSON: ${txt.slice(0, 80)}`); }
   } finally {
     clearTimeout(t);
   }
+}
+
+/** Ambil URL dengan 3 percobaan; untuk GDELT juga mencoba http:// bila https gagal. */
+async function get(url, { json = false, timeout = 30000, fetchImpl = fetch } = {}) {
+  const urls = url.startsWith("https://api.gdeltproject.org") ? [url, url, url.replace("https://", "http://")] : [url, url];
+  let last;
+  for (const [i, u] of urls.entries()) {
+    try { return await getOnce(u, json, timeout, fetchImpl); }
+    catch (e) { last = e; if (i < urls.length - 1) await sleep(process.env.IKP_FAST ? 0 : 3000 * (i + 1)); }
+  }
+  throw new Error(errMsg(last));
 }
 
 // ---------- Sumber 1: GDELT ----------
@@ -132,7 +149,7 @@ export async function fetchRss(fetchImpl) {
       stats[source] = (stats[source] || 0) + items.length;
     } catch (e) {
       stats[source] = stats[source] || 0;
-      console.warn(`RSS gagal: ${url} (${e.message})`);
+      console.warn(`RSS gagal: ${url} (${errMsg(e)})`);
     }
   }
   return { items: out, stats };
@@ -149,13 +166,13 @@ function lexicon(text) {
   return "neutral";
 }
 
-async function hfBatch(texts, fetchImpl = fetch) {
-  const r = await fetchImpl(HF_URL, {
+async function hfBatch(texts, fetchImpl = fetch, url = HF_URLS[0]) {
+  const r = await fetchImpl(url, {
     method: "POST",
     headers: { authorization: `Bearer ${HF_TOKEN}`, "content-type": "application/json", "user-agent": UA },
     body: JSON.stringify({ inputs: texts, options: { wait_for_model: true } }),
   });
-  if (!r.ok) throw new Error(`HF HTTP ${r.status}`);
+  if (!r.ok) throw new Error(`HF HTTP ${r.status} ${(await r.text()).slice(0, 120)}`);
   const j = await r.json();
   // Bentuk umum: [[{label,score},...], ...] atau [{label,score}, ...] untuk satu input
   const rows = Array.isArray(j[0]) ? j : texts.length === 1 ? [j] : j.map((x) => [x]);
@@ -169,19 +186,22 @@ async function hfBatch(texts, fetchImpl = fetch) {
 }
 
 export async function classify(items, fetchImpl) {
-  if (!items.length) return { labels: [], method: "none" };
-  if (HF_TOKEN) {
+  if (!items.length) return { labels: [], method: HF_TOKEN ? `hf:${HF_MODEL}` : "leksikon", note: null };
+  if (!HF_TOKEN) return { labels: items.map((x) => lexicon(x.title)), method: "leksikon", note: "HF_TOKEN belum diatur" };
+  const errs = [];
+  for (const url of HF_URLS) {
     try {
       const labels = [];
       for (let i = 0; i < items.length; i += 16) {
-        labels.push(...(await hfBatch(items.slice(i, i + 16).map((x) => x.title.slice(0, 480)), fetchImpl)));
+        labels.push(...(await hfBatch(items.slice(i, i + 16).map((x) => x.title.slice(0, 480)), fetchImpl, url)));
       }
-      return { labels, method: `hf:${HF_MODEL}` };
+      return { labels, method: `hf:${HF_MODEL}`, note: null };
     } catch (e) {
-      console.warn(`Model HF gagal (${e.message}); memakai leksikon.`);
+      errs.push(`${new URL(url).hostname}: ${errMsg(e)}`);
     }
   }
-  return { labels: items.map((x) => lexicon(x.title)), method: "leksikon" };
+  console.warn(`Model HF gagal (${errs.join(" | ")}); memakai leksikon.`);
+  return { labels: items.map((x) => lexicon(x.title)), method: "leksikon", note: `model HF gagal (${errs.join(" | ")})` };
 }
 
 // ---------- IKP ----------
@@ -236,7 +256,7 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
       notes.push(`riwayat awal: ${add.length} hari proksi GDELT`);
       await sleep(process.env.IKP_FAST ? 0 : 5500);
     } catch (e) {
-      notes.push(`riwayat GDELT gagal (${e.message})`);
+      notes.push(`riwayat GDELT gagal (${errMsg(e)})`);
     }
   }
 
@@ -246,7 +266,7 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
   try {
     const g = await fetchGdeltArticles(fetchImpl);
     items.push(...g); sources["gdelt"] = g.length;
-  } catch (e) { notes.push(`GDELT gagal (${e.message})`); sources["gdelt"] = 0; }
+  } catch (e) { notes.push(`GDELT gagal (${errMsg(e)})`); sources["gdelt"] = 0; }
   const rss = await fetchRss(fetchImpl);
   items.push(...rss.items); Object.assign(sources, rss.stats);
 
@@ -258,7 +278,8 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
   const fresh = [...uniq.values()];
 
   // 4) Klasifikasi sentimen.
-  const { labels, method } = await classify(fresh, fetchImpl);
+  const { labels, method, note } = await classify(fresh, fetchImpl);
+  if (note) notes.push(note);
   let entry = state.days.find((d) => d.date === today);
   if (!entry) { entry = { date: today, raw: 0, n: 0, pos: 0, neu: 0, neg: 0, source: "live" }; state.days.push(entry); }
   if (entry.source !== "live") Object.assign(entry, { n: 0, pos: 0, neu: 0, neg: 0, source: "live" });
@@ -285,7 +306,7 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
     sources,
     liveDays: state.days.filter((d) => d.source === "live").length,
     proxyDays: state.days.filter((d) => d.source === "proksi-gdelt").length,
-    formula: "IKP = 100·[0,55·(p_neg/0,6) + 0,2·polarisasi + 0,25·σ(z_volume)], dihaluskan EWMA λ=0,3",
+    formula: "IKP = 100·[0,55·min(1, p_neg/0,6) + 0,2·polarisasi + 0,25·σ(z_volume)], dihaluskan EWMA λ=0,3",
     notes,
   };
   await mkdir(dirname(OUT), { recursive: true });
