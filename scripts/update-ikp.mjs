@@ -59,6 +59,45 @@ const POS = [
   "membaik", "pulih", "pemulihan", "investasi masuk", "kepercayaan", "transparan", "tegas", "solusi", "damai",
 ];
 
+// Leksikon politik untuk mengoreksi label "netral" dari model (dilatih dari ulasan, bukan berita).
+// Dicocokkan per kata utuh, jadi "antikorupsi" tidak cocok dengan "korupsi" dan "demokrasi" tidak cocok dengan "demo".
+const NEG_POL = [
+  "tersangka", "ditangkap", "penangkapan", "ditahan", "penahanan", "didakwa", "dakwaan", "divonis", "kerusuhan", "rusuh",
+  "ricuh", "bentrok", "bentrokan", "demo", "demonstrasi", "unjuk rasa", "mundur", "mengundurkan diri", "pengunduran diri",
+  "dicopot", "pencopotan", "pemakzulan", "korupsi", "dikorupsi", "suap", "gratifikasi", "skandal", "diperkosa", "pemerkosaan",
+  "pembunuhan", "dibunuh", "tewas", "keracunan", "krisis", "anjlok", "merosot", "melemah", "terpuruk", "ambruk", "defisit",
+  "phk", "mogok", "protes", "kecam", "mengecam", "tolak", "menolak", "penolakan", "polemik", "kontroversi", "kisruh", "gaduh",
+  "darurat", "perang", "konflik", "sanksi", "digugat", "gugatan", "ancam", "ancaman", "gagal", "bangkrut", "kerugian", "rugi",
+  "pelanggaran", "dilaporkan", "penyelewengan", "penggelapan", "pungli", "kecurangan", "diperiksa", "penggeledahan", "digeledah",
+];
+const POS_POL = [
+  "menguat", "penguatan rupiah", "melonjak", "surplus", "rekor", "pulih", "pemulihan", "kesepakatan", "sepakat", "damai",
+  "berhasil", "sukses", "raih penghargaan", "penghargaan", "apresiasi", "investasi masuk", "naik peringkat", "dibebaskan",
+];
+const wordRe = (words) => new RegExp(`(^|[^a-z0-9])(${words.map((w) => w.replace(/ /g, "\\s+")).join("|")})(?=$|[^a-z0-9])`, "gi");
+const NEG_RE = wordRe(NEG_POL), POS_RE = wordRe(POS_POL);
+export function politicalCue(text) {
+  const t = norm(text);
+  const neg = [...t.matchAll(NEG_RE)].map((m) => m[2]);
+  const pos = [...t.matchAll(POS_RE)].map((m) => m[2]);
+  if (neg.length > pos.length) return { label: "negative", terms: neg };
+  if (pos.length > neg.length) return { label: "positive", terms: pos };
+  return null;
+}
+
+/** Hanya label netral yang dikoreksi; label positif/negatif dari model dibiarkan. */
+export function applyPoliticalRules(items, labels) {
+  let n = 0;
+  const out = labels.map((l, i) => {
+    if (l.label !== "neutral") return { ...l, rule: null, modelLabel: l.label };
+    const cue = politicalCue(items[i].headline || items[i].title);
+    if (!cue) return { ...l, rule: null, modelLabel: l.label };
+    n++;
+    return { label: cue.label, score: null, rule: cue.terms.slice(0, 3).join(", "), modelLabel: "neutral" };
+  });
+  return { labels: out, overrides: n };
+}
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const wibDate = (d = new Date()) => new Date(d.getTime() + 7 * 3600e3).toISOString().slice(0, 10);
 const hash = (s) => createHash("sha1").update(s).digest("hex").slice(0, 16);
@@ -355,7 +394,7 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
 
   // 3) Buang duplikat dan yang sudah dihitung hari ini.
   if (state.today?.date !== today) state.today = { date: today, seen: [] };
-  const SCHEMA = 3; // naikkan bila aturan penyaringan/penghitungan berubah
+  const SCHEMA = 4; // naikkan bila aturan penyaringan/penghitungan berubah
   if (!Array.isArray(state.items) || state.schema !== SCHEMA) {
     // Migrasi: hitung ulang hari ini dengan aturan terbaru agar laporan konsisten.
     state.items = (state.items || []).filter((x) => x.date !== today);
@@ -372,9 +411,11 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
 
   // 4) Klasifikasi sentimen.
   const cls = await classify(fresh, fetchImpl);
-  const { labels, note } = cls;
+  const { note } = cls;
+  let labels = cls.labels, overrides = 0;
+  if (/^(lokal|hf):/.test(cls.method)) ({ labels, overrides } = applyPoliticalRules(fresh, labels));
   // tanpa berita baru, metode tidak teruji pada run ini: pertahankan metode run sebelumnya
-  const method = fresh.length ? cls.method : (state.meta?.method || cls.method);
+  const method = fresh.length ? (/^(lokal|hf):/.test(cls.method) ? `${cls.method}+leksikon-politik` : cls.method) : (state.meta?.method || cls.method);
   if (note) notes.push(note);
   let entry = state.days.find((d) => d.date === today);
   if (!entry) { entry = { date: today, raw: 0, n: 0, pos: 0, neu: 0, neg: 0, source: "live" }; state.days.push(entry); }
@@ -390,6 +431,7 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
   state.items.unshift(...fresh.map((it, i) => ({
     id: it.id, date: today, headline: it.headline.slice(0, 220), url: it.url, source: it.source, via: it.via,
     published: it.published, collected: runAt, label: labels[i].label, score: labels[i].score,
+    rule: labels[i].rule ?? null, modelLabel: labels[i].modelLabel ?? null,
   })));
   state.items = state.items.slice(0, MAX_ITEMS);
   state.terms = topTerms(state.items.filter((x) => x.date >= wibDate(new Date(now.getTime() - 2 * 864e5))));
@@ -411,6 +453,8 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
     latestDate: last?.date ?? null,
     articlesToday: entry.n,
     newThisRun: fresh.length,
+    ruleOverridesThisRun: overrides,
+    ruleOverridesToday: state.items.filter((x) => x.date === today && x.rule).length,
     method,
     sources,
     liveDays: state.days.filter((d) => d.source === "live").length,

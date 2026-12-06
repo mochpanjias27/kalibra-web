@@ -46,11 +46,13 @@ function Legend() {
   );
 }
 
-function Pill({ label, score }: { label: Label; score: number | null }) {
+function Pill({ label, score, rule }: { label: Label; score: number | null; rule?: string | null }) {
   const cls = label === "negative" ? "bg-amber-50 text-amber-500 ring-amber-400/30" : label === "positive" ? "bg-leaf-50 text-leaf-700 ring-leaf-500/30" : "bg-paper text-ink-mute ring-paper-line";
   return (
-    <span className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-medium ring-1 ${cls}`}>
-      {NAME[label]}{score !== null && <span className="font-normal opacity-70">{Math.round(score * 100)}%</span>}
+    <span title={rule ? `Model memberi label netral; dikoreksi leksikon politik karena memuat: ${rule}` : score !== null ? "Keyakinan model" : undefined}
+      className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-medium ring-1 ${cls}`}>
+      {NAME[label]}
+      {rule ? <span className="font-normal opacity-70">· aturan</span> : score !== null && <span className="font-normal opacity-70">{Math.round(score * 100)}%</span>}
     </span>
   );
 }
@@ -215,9 +217,12 @@ export default function SentimentReport() {
                       {it.url ? (
                         <a href={it.url} target="_blank" rel="noopener noreferrer" className="text-[15px] leading-snug text-ink hover:underline">{it.headline}</a>
                       ) : <span className="text-[15px] leading-snug">{it.headline}</span>}
-                      <div className="mt-1 text-xs text-ink-faint">{it.source} · {fmtTime(it.published || it.collected)} WIB{it.via === "gdelt" ? " · via GDELT" : ""}</div>
+                      <div className="mt-1 text-xs text-ink-faint">
+                        {it.source} · {fmtTime(it.published || it.collected)} WIB{it.via === "gdelt" ? " · via GDELT" : ""}
+                        {it.rule && <span className="text-ink-mute"> · dikoreksi: “{it.rule}”</span>}
+                      </div>
                     </div>
-                    <Pill label={it.label} score={it.score} />
+                    <Pill label={it.label} score={it.score} rule={it.rule} />
                   </motion.li>
                 ))}
               </AnimatePresence>
@@ -232,7 +237,14 @@ export default function SentimentReport() {
 
           <div className="rounded-3xl bg-paper p-5 text-xs leading-relaxed text-ink-mute ring-1 ring-paper-line">
             <span className="font-medium text-ink-soft">Cara membaca. </span>
-            Label diberikan otomatis oleh {usesModel ? "model IndoRoBERTa (w11wo/indonesian-roberta-base-sentiment-classifier) yang dijalankan di server pengumpul; persentase menunjukkan keyakinan model" : "leksikon kata sederhana (model belum aktif)"}.
+            {usesModel ? (
+              <>
+                Label diberikan dua tahap. Pertama, model IndoRoBERTa (w11wo/indonesian-roberta-base-sentiment-classifier) menilai tiap judul; persentase menunjukkan keyakinan model.
+                Model ini dilatih dari ulasan, sehingga cenderung menilai berita politik sebagai netral. Karena itu, judul berlabel netral yang memuat kata bernada kuat
+                (misalnya tersangka, kerusuhan, demo, mundur, atau penghargaan, kesepakatan) dikoreksi oleh leksikon politik dan ditandai “aturan”
+                {live.meta.ruleOverridesToday ? ` (${live.meta.ruleOverridesToday} judul hari ini)` : ""}. Pendekatan ini sementara, sampai model IndoBERT yang dilatih khusus untuk berita politik tersedia.
+              </>
+            ) : <>Label diberikan oleh leksikon kata sederhana (model belum aktif).</>}{" "}
             Klasifikasi otomatis bisa keliru, terutama untuk sindiran atau judul yang ambigu. Sentimen mengukur nada pemberitaan, bukan kebenaran isi atau penilaian terhadap tokoh dan partai.
             Judul ditampilkan apa adanya dari media sumber. Pembaruan terakhir: {fmtUpdated(live.meta.updatedAt)}.
             {todayItems.length < ts.n ? ` Daftar judul memuat ${items.length} berita terbaru; komposisi harian dihitung dari semua berita hari itu.` : ""}
