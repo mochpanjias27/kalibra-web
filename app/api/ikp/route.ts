@@ -7,9 +7,10 @@ const BRANCH = process.env.IKP_BRANCH || "main";
 
 export const revalidate = 600; // detik
 
-type Day = { date: string; value: number; source: string; n?: number };
+type Counts = { pos: number; neu: number; neg: number };
+type Day = Counts & { date: string; value: number; source: string; n?: number; bySource?: Record<string, Counts> };
 
-async function load(): Promise<{ meta: Record<string, unknown>; days: Day[] } | null> {
+async function load(): Promise<{ meta: Record<string, unknown>; days: Day[]; items: unknown[]; terms: unknown } | null> {
   const token = process.env.GITHUB_TOKEN; // perlu hanya bila repositori privat
   const url = process.env.IKP_DATA_URL
     || (token
@@ -22,7 +23,9 @@ async function load(): Promise<{ meta: Record<string, unknown>; days: Day[] } | 
   if (!Array.isArray(j.days) || !j.days.length) return null;
   return {
     meta: j.meta ?? {},
-    days: j.days.map((d: Day) => ({ date: d.date, value: d.value, source: d.source, n: d.n })),
+    days: j.days.map((d: Day) => ({ date: d.date, value: d.value, source: d.source, n: d.n, pos: d.pos, neu: d.neu, neg: d.neg, bySource: d.bySource })),
+    items: Array.isArray(j.items) ? j.items.slice(0, 300) : [],
+    terms: j.terms ?? null,
   };
 }
 

@@ -12,14 +12,19 @@ export interface IkpMeta {
   liveDays?: number;
   proxyDays?: number;
 }
+export type Label = "negative" | "neutral" | "positive";
+export interface Counts { pos: number; neu: number; neg: number }
+export interface LiveDay extends Counts { date: string; value: number; source: string; n?: number; bySource?: Record<string, Counts> }
+export interface LiveItem { id: string; date: string; headline: string; url: string; source: string; via: string; published: string | null; collected: string; label: Label; score: number | null }
+export interface LiveRaw { days: LiveDay[]; items: LiveItem[]; terms: Record<Label, [string, number][]> | null }
 export type IkpState =
-  | { status: "loading" | "fallback"; series: IkpPoint[]; meta: null }
-  | { status: "live"; series: IkpPoint[]; meta: IkpMeta };
+  | { status: "loading" | "fallback"; series: IkpPoint[]; meta: null; raw: null }
+  | { status: "live"; series: IkpPoint[]; meta: IkpMeta; raw: LiveRaw };
 
 /** IKP terkini dari /api/ikp; bila belum tersedia, memakai seri ilustratif. */
 export function useLiveIkp(): IkpState {
   const synthetic = useMemo(() => buildIkp(), []);
-  const [state, setState] = useState<IkpState>({ status: "loading", series: synthetic, meta: null });
+  const [state, setState] = useState<IkpState>({ status: "loading", series: synthetic, meta: null, raw: null });
   useEffect(() => {
     let alive = true;
     const ev = new Map(EVENTS.map((e) => [e.date, e.title]));
@@ -30,10 +35,10 @@ export function useLiveIkp(): IkpState {
         if (j?.ok && j.days.length >= 1) {
           let series: IkpPoint[] = j.days.map((d: { date: string; value: number }) => ({ date: d.date, value: d.value, event: ev.get(d.date) }));
           if (series.length === 1) series = [{ ...series[0], event: undefined }, series[0]]; // satu hari: tampil sebagai titik datar
-          setState({ status: "live", series, meta: j.meta });
-        } else setState({ status: "fallback", series: synthetic, meta: null });
+          setState({ status: "live", series, meta: j.meta, raw: { days: j.days, items: j.items ?? [], terms: j.terms ?? null } });
+        } else setState({ status: "fallback", series: synthetic, meta: null, raw: null });
       })
-      .catch(() => alive && setState({ status: "fallback", series: synthetic, meta: null }));
+      .catch(() => alive && setState({ status: "fallback", series: synthetic, meta: null, raw: null }));
     return () => { alive = false; };
   }, [synthetic]);
   return state;

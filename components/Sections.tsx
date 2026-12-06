@@ -139,7 +139,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-[1240px] flex-col gap-4 px-5 py-10 text-sm text-ink-mute md:flex-row md:items-center md:justify-between md:px-8">
         <p className="max-w-2xl">
           Kalibra adalah prototipe riset untuk <strong className="font-medium text-ink-soft">edukasi dan simulasi keputusan</strong>, bukan nasihat investasi.
-          Data skenario dan IKP pada versi ini bersifat ilustratif. Hasil masa lalu dan simulasi tidak menjamin hasil di masa depan.
+          Parameter aset dan skenario masih ilustratif; IKP dan label sentimen dihasilkan otomatis dari berita publik dan bisa keliru. Hasil masa lalu dan simulasi tidak menjamin hasil di masa depan.
         </p>
         <p className="shrink-0">© 2026 Unpad · Undip · UB</p>
       </div>

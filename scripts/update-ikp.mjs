@@ -17,6 +17,7 @@ const HF_URLS = process.env.HF_URL
   ? [process.env.HF_URL]
   : [`https://router.huggingface.co/hf-inference/models/${HF_MODEL}`, `https://api-inference.huggingface.co/models/${HF_MODEL}`];
 const MAX_DAYS = 400;
+const MAX_ITEMS = 600; // judul terbaru yang disimpan untuk laporan
 const EWMA_LAMBDA = 0.3;
 const UA = "kalibra-ikp/1.0 (riset akademik Unpad; kontak via GitHub)";
 
@@ -101,7 +102,11 @@ const gdeltUrl = (mode, extra) =>
 
 export async function fetchGdeltArticles(fetchImpl) {
   const j = await get(gdeltUrl("artlist", "maxrecords=250&timespan=1d&sort=datedesc"), { json: true, fetchImpl });
-  return (j.articles || []).map((a) => ({ id: hash(a.url || a.title), title: a.title || "", source: a.domain || "gdelt" }));
+  return (j.articles || []).map((a) => ({
+    id: hash(a.url || a.title), title: a.title || "", headline: a.title || "", url: a.url || "",
+    source: a.domain || "gdelt", via: "gdelt",
+    published: a.seendate ? `${a.seendate.slice(0, 4)}-${a.seendate.slice(4, 6)}-${a.seendate.slice(6, 8)}T${a.seendate.slice(9, 11)}:${a.seendate.slice(11, 13)}:00Z` : null,
+  }));
 }
 
 /** Rangkaian harian tone dan volume GDELT untuk mengisi riwayat awal (proksi). */
@@ -139,7 +144,12 @@ function parseRss(xml, source) {
     const title = pick("title");
     const link = pick("link") || (block.match(/href="([^"]+)"/i) || [])[1] || title;
     const desc = pick("description") || pick("summary");
-    if (title) items.push({ id: hash(link), title: desc ? `${title}. ${desc.slice(0, 200)}` : title, source });
+    const pub = pick("pubDate") || pick("published") || pick("updated") || pick("dc:date");
+    const t = pub ? new Date(pub) : null;
+    if (title) items.push({
+      id: hash(link), title: desc ? `${title}. ${desc.slice(0, 200)}` : title, headline: title, url: /^https?:/.test(link) ? link : "",
+      source, via: "rss", published: t && !isNaN(t) ? t.toISOString() : null,
+    });
   }
   return items;
 }
@@ -151,7 +161,7 @@ export async function fetchRss(fetchImpl) {
     const source = new URL(url).hostname.replace(/^www\.|^rss\.|^news\./, "");
     try {
       const xml = await get(url, { fetchImpl });
-      const items = parseRss(xml, source).filter((i) => isPolitik(i.title));
+      const items = parseRss(xml, source).filter((i) => isPolitik(i.title)).slice(0, 40);
       out.push(...items);
       stats[source] = (stats[source] || 0) + items.length;
     } catch (e) {
@@ -186,15 +196,15 @@ async function hfBatch(texts, fetchImpl = fetch, url = HF_URLS[0]) {
   return rows.map((cands) => {
     const best = [...cands].sort((a, b) => b.score - a.score)[0];
     const l = String(best?.label || "").toLowerCase();
-    if (l.startsWith("neg") || l === "label_2") return "negative";
-    if (l.startsWith("pos") || l === "label_0") return "positive";
-    return "neutral";
+    const label = l.startsWith("neg") || l === "label_2" ? "negative" : l.startsWith("pos") || l === "label_0" ? "positive" : "neutral";
+    return { label, score: Math.round((best?.score ?? 0) * 1000) / 1000 };
   });
 }
 
 export async function classify(items, fetchImpl) {
   if (!items.length) return { labels: [], method: HF_TOKEN ? `hf:${HF_MODEL}` : "leksikon", note: null };
-  if (!HF_TOKEN) return { labels: items.map((x) => lexicon(x.title)), method: "leksikon", note: "HF_TOKEN belum diatur" };
+  const lex = () => items.map((x) => ({ label: lexicon(x.title), score: null }));
+  if (!HF_TOKEN) return { labels: lex(), method: "leksikon", note: "HF_TOKEN belum diatur" };
   const errs = [];
   for (const url of HF_URLS) {
     try {
@@ -208,7 +218,39 @@ export async function classify(items, fetchImpl) {
     }
   }
   console.warn(`Model HF gagal (${errs.join(" | ")}); memakai leksikon.`);
-  return { labels: items.map((x) => lexicon(x.title)), method: "leksikon", note: `model HF gagal (${errs.join(" | ")})` };
+  return { labels: lex(), method: "leksikon", note: `model HF gagal (${errs.join(" | ")})` };
+}
+
+// ---------- Istilah dominan ----------
+const STOP = new Set(`yang dan di ke dari untuk dengan pada dalam ini itu akan tidak juga atau karena oleh sebagai lebih
+bisa ada telah sudah masih saat agar bagi para kata usai jadi jika hingga serta namun soal soal baru buat terus antara
+tak tapi pun lagi hari kini sejak setelah kepada tentang menjadi dapat harus tersebut bakal minta sebut ungkap ujar
+begini begitu mana apa siapa kenapa mengapa bagaimana bila belum hanya sangat banyak beberapa semua tiap per vs
+the of to in for on and is are video foto berita terkini update simak cek begini daftar resmi bilang buka`.split(/\s+/));
+
+export function topTerms(items, k = 12) {
+  const out = { negative: {}, neutral: {}, positive: {} };
+  for (const it of items) {
+    const grams = new Set();
+    for (const seg of norm(it.headline).split(/[,.:;!?|"“”'‘’()–—]| - /)) {
+      const words = seg.replace(/[^a-z0-9\s-]/g, " ").split(/\s+/).filter((w) => w.length >= 3 && !STOP.has(w) && !/^\d+$/.test(w));
+      words.forEach((w, i) => { grams.add(w); if (i) grams.add(`${words[i - 1]} ${w}`); });
+    }
+    const bucket = out[it.label] || out.neutral;
+    for (const g of grams) bucket[g] = (bucket[g] || 0) + 1;
+  }
+  const pick = (m) => {
+    const arr = Object.entries(m).filter(([, c]) => c >= 2).sort((a, b) => b[1] - a[1] || b[0].length - a[0].length);
+    const res = [];
+    for (const [w, c] of arr) {
+      // lewati kata tunggal yang sudah tercakup bigram dengan hitungan sama
+      if (!w.includes(" ") && res.some(([b, bc]) => b.includes(" ") && b.split(" ").includes(w) && bc === c)) continue;
+      res.push([w, c]);
+      if (res.length >= k) break;
+    }
+    return res;
+  };
+  return { negative: pick(out.negative), neutral: pick(out.neutral), positive: pick(out.positive) };
 }
 
 // ---------- IKP ----------
@@ -279,6 +321,14 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
 
   // 3) Buang duplikat dan yang sudah dihitung hari ini.
   if (state.today?.date !== today) state.today = { date: today, seen: [] };
+  if (!Array.isArray(state.items)) {
+    // Migrasi: versi lama tidak menyimpan judul. Hitung ulang hari ini agar laporan lengkap.
+    state.items = [];
+    state.today.seen = [];
+    const t = state.days.find((d) => d.date === today);
+    if (t && t.source === "live") Object.assign(t, { n: 0, pos: 0, neu: 0, neg: 0 });
+    notes.push("migrasi: hari ini dihitung ulang dengan penyimpanan judul");
+  }
   const seen = new Set(state.today.seen);
   const uniq = new Map();
   for (const it of items) if (!seen.has(it.id) && !uniq.has(it.id)) uniq.set(it.id, it);
@@ -293,7 +343,20 @@ export async function run({ fetchImpl = fetch, now = new Date() } = {}) {
   let entry = state.days.find((d) => d.date === today);
   if (!entry) { entry = { date: today, raw: 0, n: 0, pos: 0, neu: 0, neg: 0, source: "live" }; state.days.push(entry); }
   if (entry.source !== "live") Object.assign(entry, { n: 0, pos: 0, neu: 0, neg: 0, source: "live" });
-  labels.forEach((l) => { entry[l === "negative" ? "neg" : l === "positive" ? "pos" : "neu"]++; entry.n++; });
+  entry.bySource ||= {};
+  const key = (l) => (l === "negative" ? "neg" : l === "positive" ? "pos" : "neu");
+  labels.forEach(({ label }, i) => {
+    entry[key(label)]++; entry.n++;
+    const src = (entry.bySource[fresh[i].source] ||= { pos: 0, neu: 0, neg: 0 });
+    src[key(label)]++;
+  });
+  const runAt = now.toISOString();
+  state.items.unshift(...fresh.map((it, i) => ({
+    id: it.id, date: today, headline: it.headline.slice(0, 220), url: it.url, source: it.source, via: it.via,
+    published: it.published, collected: runAt, label: labels[i].label, score: labels[i].score,
+  })));
+  state.items = state.items.slice(0, MAX_ITEMS);
+  state.terms = topTerms(state.items.filter((x) => x.date >= wibDate(new Date(now.getTime() - 2 * 864e5))));
   fresh.forEach((it) => seen.add(it.id));
   state.today.seen = [...seen].slice(-5000);
 
