@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ASSETS, EVENTS } from "@/lib/data";
 import { Arrow, EASE } from "./ui";
 import { Donut } from "./charts";
@@ -142,6 +142,17 @@ export function FeatureCards() {
     return () => clearInterval(t);
   }, [paused]);
 
+  // Buka kartu saat kursor mouse masuk. Jeda singkat mencegah kartu berganti-ganti
+  // ketika kursor hanya melintas. Di layar sentuh tetap dengan ketukan.
+  const hoverTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const hoverOpen = (i: number) => (e: React.PointerEvent) => {
+    if (e.pointerType !== "mouse") return;
+    if (hoverTimer.current) clearTimeout(hoverTimer.current);
+    hoverTimer.current = setTimeout(() => setActive(i), 90);
+  };
+  const hoverCancel = () => { if (hoverTimer.current) clearTimeout(hoverTimer.current); };
+  useEffect(() => hoverCancel, []);
+
   return (
     <motion.section
       initial={{ opacity: 0, y: 40 }}
@@ -159,8 +170,10 @@ export function FeatureCards() {
             <motion.div
               key={c.key}
               onClick={() => setActive(i)}
+              onPointerEnter={hoverOpen(i)}
+              onPointerLeave={hoverCancel}
               animate={{ flexGrow: on ? 6 : 1 }}
-              transition={{ duration: 0.9, ease: EASE }}
+              transition={{ duration: 0.7, ease: EASE }}
               className={`relative min-h-[64px] cursor-pointer overflow-hidden rounded-4xl md:min-w-[96px] ${on ? "" : "hover:brightness-105"}`}
               style={{ flexBasis: 0 }}
             >
