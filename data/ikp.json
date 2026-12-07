@@ -125,11 +125,11 @@
   },
   {
    "date": "2026-12-07",
-   "raw": 56.8,
-   "n": 126,
-   "pos": 8,
-   "neu": 94,
-   "neg": 24,
+   "raw": 61,
+   "n": 142,
+   "pos": 10,
+   "neu": 102,
+   "neg": 30,
    "source": "live",
    "bySource": {
     "malang-post.com": {
@@ -184,13 +184,13 @@
     },
     "cnbcindonesia.com": {
      "pos": 1,
-     "neu": 37,
-     "neg": 10
+     "neu": 42,
+     "neg": 12
     },
     "detik.com": {
-     "pos": 4,
-     "neu": 21,
-     "neg": 12
+     "pos": 6,
+     "neu": 24,
+     "neg": 16
     },
     "republika.co.id": {
      "pos": 0,
@@ -199,7 +199,7 @@
     }
    },
    "foreign": 5,
-   "value": 59
+   "value": 60.3
   }
  ],
  "today": {
@@ -335,34 +335,50 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "daa9737cdb40a3ab",
+   "53d65e82d09d02c4",
+   "8a23da0fbfe74eec",
+   "2fb147f53b4073a4",
+   "ea9b9991fd319bdd",
+   "7d35790f9866e575",
+   "d53fe3460f3f704a",
+   "97ee3115f1b8837d",
+   "db4564fed0a77899",
+   "07a9a8ec0e95f25d",
+   "15282a1a0cbc9b7c",
+   "5d7b53f51777c10a",
+   "ff25eda415d35755",
+   "3e6c02d8f7b72190",
+   "048c7ce9e5c9bfba",
+   "d9ed7bb3cf6c12e3"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-06T21:10:31.751Z",
-  "latest": 59,
+  "updatedAt": "2026-12-07T02:47:19.415Z",
+  "latest": 60.3,
   "latestDate": "2026-12-07",
-  "articlesToday": 126,
-  "newThisRun": 131,
-  "ruleOverridesThisRun": 24,
-  "ruleOverridesToday": 24,
+  "articlesToday": 142,
+  "newThisRun": 16,
+  "ruleOverridesThisRun": 6,
+  "ruleOverridesToday": 30,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 18,
+   "gdelt": 15,
    "antaranews.com": 0,
    "tempo.co": 10,
-   "cnbcindonesia.com": 52,
-   "detik.com": 37,
+   "cnbcindonesia.com": 45,
+   "detik.com": 40,
    "republika.co.id": 14
   },
   "liveDays": 2,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.19,
+   "pNeg": 0.211,
    "baselineMean": 0.156,
    "baselineSd": 0.06,
-   "zNeg": 0.57,
+   "zNeg": 0.92,
    "zVol": 0,
    "baselineDays": 1,
    "priorWeight": 0.88,
@@ -379,11 +395,249 @@
    "detik.com": 4,
    "republika.co.id": 1
   },
-  "notes": [
-   "riwayat GDELT gagal (HTTP 429)"
-  ]
+  "notes": []
  },
  "items": [
+  {
+   "id": "daa9737cdb40a3ab",
+   "date": "2026-12-07",
+   "headline": "Pemerintah Butuh 1.000 CPNS Perawat Satwa Liar, Gaji Tembus Rp6 Juta",
+   "url": "https://www.cnbcindonesia.com/news/20261207082002-4-791552/pemerintah-butuh-1000-cpns-perawat-satwa-liar-gaji-tembus-rp6-juta",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-07T01:55:00.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "53d65e82d09d02c4",
+   "date": "2026-12-07",
+   "headline": "Prabowo Ungkap Ada Mafia Kekayaan Alam di RI, Bikin Hoax dan Kerusuhan",
+   "url": "https://www.cnbcindonesia.com/news/20261207072017-4-791543/prabowo-ungkap-ada-mafia-kekayaan-alam-di-ri-bikin-hoax-kerusuhan",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-07T01:25:17.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "negative",
+   "score": null,
+   "rule": "kerusuhan",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8a23da0fbfe74eec",
+   "date": "2026-12-07",
+   "headline": "Guru PPPK di Atas 35 Tahun Bisa Ikut Seleksi CPNS, Ini Skemanya",
+   "url": "https://www.cnbcindonesia.com/news/20261207065636-4-791541/guru-pppk-di-atas-35-tahun-bisa-ikut-seleksi-cpns-ini-skemanya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-07T00:55:37.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "neutral",
+   "score": 0.99,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2fb147f53b4073a4",
+   "date": "2026-12-07",
+   "headline": "Pejabat Badan Pengadaan Belanja Dilantik Pekan Ini, Siapa Kepalanya?",
+   "url": "https://www.cnbcindonesia.com/news/20261207064002-4-791539/pejabat-badan-pengadaan-belanja-dilantik-pekan-ini-siapa-kepalanya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-07T00:25:36.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "neutral",
+   "score": 0.995,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ea9b9991fd319bdd",
+   "date": "2026-12-07",
+   "headline": "BSU 2026 Dipangkas dari Rp900 Ribu Jadi Rp600 Ribu, Ini Alasannya",
+   "url": "https://www.cnbcindonesia.com/news/20261207062936-4-791538/bsu-2026-dipangkas-dari-rp900-ribu-jadi-rp600-ribu-ini-alasannya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T23:55:36.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "neutral",
+   "score": 0.992,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "7d35790f9866e575",
+   "date": "2026-12-07",
+   "headline": "Potret Chaos di Ibu Kota, Perang Saudara Arab Makin Panas",
+   "url": "https://www.cnbcindonesia.com/news/20261206201324-7-791510/potret-chaos-di-ibu-kota-perang-saudara-arab-makin-panas",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-06T23:30:00.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "negative",
+   "score": null,
+   "rule": "perang",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "d53fe3460f3f704a",
+   "date": "2026-12-07",
+   "headline": "Kronologi Masalah Nasabah MNC Bank, Susah Tarik Dana-Dibatasi Rp2 Juta",
+   "url": "https://www.cnbcindonesia.com/market/20261207084556-17-791558/kronologi-masalah-nasabah-mnc-bank-susah-tarik-dana-dibatasi-rp2-juta",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-07T02:20:57.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "97ee3115f1b8837d",
+   "date": "2026-12-07",
+   "headline": "Eks Sopir dan Aspri Wabup Garut Viral Digerebek Ngamar Jadi Tersangka",
+   "url": "https://news.detik.com/berita/d-8786441/eks-sopir-dan-aspri-wabup-garut-viral-digerebek-ngamar-jadi-tersangka",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-07T02:15:23.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "db4564fed0a77899",
+   "date": "2026-12-07",
+   "headline": "Yang Perlu Diketahui Jelang MPR Pilih Wapres Baru Pekan Ini",
+   "url": "https://news.detik.com/berita/d-8786390/yang-perlu-diketahui-jelang-mpr-pilih-wapres-baru-pekan-ini",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-07T01:28:41.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "07a9a8ec0e95f25d",
+   "date": "2026-12-07",
+   "headline": "Jelang Pemilihan Wapres, Mardani PKS Unggah 'Nomor 2 Menang?'",
+   "url": "https://news.detik.com/berita/d-8786385/jelang-pemilihan-wapres-mardani-pks-unggah-nomor-2-menang",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-07T01:19:02.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "positive",
+   "score": 0.837,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "15282a1a0cbc9b7c",
+   "date": "2026-12-07",
+   "headline": "Peringati Hari Pohon, Walkot Semarang Tanam Pohon Serentak di 16 Kecamatan",
+   "url": "https://news.detik.com/berita/d-8786380/peringati-hari-pohon-walkot-semarang-tanam-pohon-serentak-di-16-kecamatan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-07T01:14:11.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "neutral",
+   "score": 0.993,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5d7b53f51777c10a",
+   "date": "2026-12-07",
+   "headline": "Kabar Terbaru 5 Penyebar Hoaks Picu Kerusuhan di Papua Ditangkap",
+   "url": "https://news.detik.com/berita/d-8786367/kabar-terbaru-5-penyebar-hoaks-picu-kerusuhan-di-papua-ditangkap",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-07T00:57:03.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "negative",
+   "score": null,
+   "rule": "kerusuhan, ditangkap",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ff25eda415d35755",
+   "date": "2026-12-07",
+   "headline": "Legislator Papua Tengah Duga Mafia Tambang Dompleng Kerusuhan",
+   "url": "https://news.detik.com/berita/d-8786346/legislator-papua-tengah-duga-mafia-tambang-dompleng-kerusuhan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-07T00:27:56.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "negative",
+   "score": null,
+   "rule": "kerusuhan",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "3e6c02d8f7b72190",
+   "date": "2026-12-07",
+   "headline": "⁠Saat Prabowo Unjuk Prestasi 2 Tahun Bukan Abal-abal",
+   "url": "https://news.detik.com/berita/d-8786334/saat-prabowo-unjuk-prestasi-2-tahun-bukan-abal-abal",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-07T00:02:31.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "positive",
+   "score": 0.994,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "048c7ce9e5c9bfba",
+   "date": "2026-12-07",
+   "headline": "7 Langkah Polri Tindak Oknum Brimob Diduga Tembak Warga Aceh",
+   "url": "https://news.detik.com/berita/d-8786321/7-langkah-polri-tindak-oknum-brimob-diduga-tembak-warga-aceh",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T23:07:20.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "neutral",
+   "score": 0.952,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "d9ed7bb3cf6c12e3",
+   "date": "2026-12-07",
+   "headline": "Hoax Picu Kendari-Papua Rusuh, Menimipas Ajak Netizen Kompak Jaga Kedamaian",
+   "url": "https://news.detik.com/berita/d-8786309/hoax-picu-kendari-papua-rusuh-menimipas-ajak-netizen-kompak-jaga-kedamaian",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-06T21:42:53.000Z",
+   "collected": "2026-12-07T02:47:19.415Z",
+   "label": "negative",
+   "score": null,
+   "rule": "rusuh",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "7887c1b2f08d55d7",
    "date": "2026-12-07",
@@ -4994,22 +5248,26 @@
   "negative": [
    [
     "tersangka",
+    13
+   ],
+   [
+    "kerusuhan",
     12
    ],
    [
     "papua",
-    10
+    12
    ],
    [
-    "kerusuhan",
-    9
+    "hoax",
+    10
    ],
    [
     "kasus",
     8
    ],
    [
-    "hoax",
+    "picu",
     8
    ],
    [
@@ -5025,20 +5283,16 @@
     6
    ],
    [
-    "picu",
-    6
-   ],
-   [
     "ojk",
     6
    ],
    [
     "kerusuhan papua",
-    4
+    5
    ],
    [
-    "oknum brimob",
-    4
+    "ditangkap",
+    5
    ]
   ],
   "neutral": [
@@ -5047,11 +5301,11 @@
     25
    ],
    [
-    "pilkada",
-    14
+    "aceh",
+    15
    ],
    [
-    "aceh",
+    "pilkada",
     14
    ],
    [
@@ -5068,7 +5322,7 @@
    ],
    [
     "polri",
-    11
+    12
    ],
    [
     "asia",
@@ -5094,7 +5348,7 @@
   "positive": [
    [
     "prabowo",
-    10
+    11
    ],
    [
     "kerja",
@@ -5103,6 +5357,14 @@
    [
     "kita",
     4
+   ],
+   [
+    "bukan abal-abal",
+    3
+   ],
+   [
+    "prestasi",
+    3
    ],
    [
     "kota",
@@ -5130,14 +5392,6 @@
    ],
    [
     "pimpin pemerintahan",
-    2
-   ],
-   [
-    "peradaban imperium",
-    2
-   ],
-   [
-    "jaga kondusivitas",
     2
    ]
   ]
