@@ -9,7 +9,7 @@ import { IkpChart } from "./charts";
 import { EASE, PillButton, Reveal } from "./ui";
 
 const STEPS = [
-  { n: "01", t: "Kumpulkan teks politik", d: "Berita daring nasional dan media sosial berbahasa Indonesia, dengan penyaringan akun bot dan buzzer." },
+  { n: "01", t: "Kumpulkan teks politik", d: "Judul berita politik dari media nasional dikumpulkan otomatis; berita seremonial dan luar negeri disaring." },
   { n: "02", t: "Ukur ketidaktentuan", d: "Model bahasa Indonesia mengklasifikasi sentimen; proporsi berita negatif dan volumenya dibandingkan dengan hari-hari biasa menjadi IKP harian (50 = normal)." },
   { n: "03", t: "Proyeksikan dinamikanya", d: "Model kompartemen S–P–N–R dengan skema NSFD memproyeksikan IKP beberapa hari ke depan." },
   { n: "04", t: "Optimalkan dengan aman", d: "Radius himpunan ambiguitas Wasserstein dikalibrasi IKP; CVaR terburuk diminimalkan sebagai program linear." },

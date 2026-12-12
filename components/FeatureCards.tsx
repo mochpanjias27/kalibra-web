@@ -10,7 +10,7 @@ import { Donut } from "./charts";
 type Card = { key: string; title: string; desc: string; mesh: string; dark?: boolean };
 const CARDS: Card[] = [
   { key: "profil", title: "Profil Risiko", desc: "Ceritakan dana, horizon, dan seberapa besar kerugian yang masih bisa Anda terima. Platform menerjemahkannya menjadi batas risiko yang terukur.", mesh: "mesh-blush" },
-  { key: "sentimen", title: "Sentimen Politik", desc: "Indeks Ketidaktentuan Politik dibangun dari berita dan media sosial berbahasa Indonesia, lalu diproyeksikan dengan model dinamika sentimen.", mesh: "mesh-amber" },
+  { key: "sentimen", title: "Sentimen Politik", desc: "Indeks Ketidaktentuan Politik dibangun dari berita politik berbahasa Indonesia yang dikumpulkan otomatis, lalu diproyeksikan dengan model dinamika sentimen.", mesh: "mesh-amber" },
   { key: "robust", title: "Robust CVaR", desc: "Saat ketidaktentuan naik, himpunan skenario terburuk melebar dan portofolio otomatis lebih hati-hati.", mesh: "mesh-leaf", dark: true },
 ];
 
