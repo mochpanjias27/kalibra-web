@@ -77,7 +77,7 @@ export function IkpChart({ data, projection, height = 260, compact = false }: { 
           ))}
         {!compact && (
           <>
-            <text x={padL} y={H - 8} fontSize="11" fill="#a3a3a3">{fmtDate(data[0].date)}</text>
+            {x(data.length - 1) - padL > 90 && <text x={padL} y={H - 8} fontSize="11" fill="#a3a3a3">{fmtDate(data[0].date)}</text>}
             <text x={x(data.length - 1)} y={H - 8} fontSize="11" textAnchor="end" fill="#a3a3a3">{fmtDate(data[data.length - 1].date)}</text>
             {projection?.length ? <text x={W - padR} y={padT - 4} fontSize="11" textAnchor="end" fill="#57803a">proyeksi +{projection.length} hari ┄</text> : null}
           </>
