@@ -74,17 +74,21 @@ export async function collect(inst, fetchImpl = fetch) {
       catch (e2) { notes.push(`Stooq gagal (${e2.message})`); }
     }
   }
-  let intraday = [];
+  let intraday = [], intraMeta = {};
   try {
     const y = await yahoo(inst.yahoo, "1d", "5m", fetchImpl);
     intraday = y.points.map(([ms, c]) => [new Date(ms).toISOString(), c]);
-    if (Object.keys(meta).length === 0) meta = y.meta;
+    intraMeta = y.meta;
   } catch (e) { notes.push(`Yahoo intrahari gagal (${e.message})`); }
 
   if (!daily?.length && !intraday.length) return { ok: false, notes };
-  const last = meta.regularMarketPrice ?? intraday.at(-1)?.[1] ?? daily.at(-1)[1];
-  const prev = meta.chartPreviousClose ?? meta.previousClose ?? (daily.length > 1 ? daily.at(-2)[1] : null);
-  const asOf = meta.regularMarketTime ? new Date(meta.regularMarketTime * 1000).toISOString() : intraday.at(-1)?.[0] ?? null;
+  // Catatan: chartPreviousClose pada rentang 2 tahun adalah penutupan sebelum awal rentang, bukan kemarin.
+  // Penutupan kemarin diambil dari meta intrahari (rentang 1 hari) atau dari titik harian sebelumnya.
+  const m = Object.keys(intraMeta).length ? intraMeta : meta;
+  const last = m.regularMarketPrice ?? intraday.at(-1)?.[1] ?? daily.at(-1)[1];
+  const prevDaily = daily && daily.length > 1 ? daily.at(-2)[1] : null;
+  const prev = (Object.keys(intraMeta).length ? (intraMeta.chartPreviousClose ?? intraMeta.previousClose) : null) ?? prevDaily;
+  const asOf = m.regularMarketTime ? new Date(m.regularMarketTime * 1000).toISOString() : intraday.at(-1)?.[0] ?? null;
   return {
     ok: true, notes,
     data: {

@@ -35,6 +35,13 @@ export async function GET() {
   try {
     const data = await fetchRepoJson<Market>("market.json", revalidate, process.env.MARKET_DATA_URL);
     if (!data?.instruments || !Object.keys(data.instruments).length) return NextResponse.json({ ok: false });
+    // Koreksi data lama: hitung ulang perubahan harian dari dua penutupan terakhir bila tidak masuk akal.
+    for (const inst of Object.values(data.instruments)) {
+      const d = inst.daily;
+      if (d?.length > 1 && (inst.changePct === null || Math.abs(inst.changePct) > 15)) {
+        inst.prevClose = d[d.length - 2][1]; inst.change = inst.last - inst.prevClose; inst.changePct = (inst.last / inst.prevClose - 1) * 100;
+      }
+    }
     await Promise.all(Object.entries(data.instruments).map(async ([id, inst]) => {
       if (!YAHOO[id] || process.env.MARKET_LIVE === "0") return;
       const q = await liveQuote(YAHOO[id]);
