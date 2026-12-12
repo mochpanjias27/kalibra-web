@@ -1,0 +1,77 @@
+{
+  "_petunjuk": "Daftar peristiwa politik untuk Kalibra. Tambah satu objek per peristiwa, urut tanggal (YYYY-MM-DD). tone: naik | turun | campuran (arah reaksi pasar). shock: 0-1, perkiraan besar guncangan. Perubahan tampil di web dalam ±10 menit tanpa deploy ulang.",
+  "events": [
+    {
+      "date": "2025-09-08",
+      "title": "Pergantian Menkeu Sri Mulyani → Purbaya",
+      "reaction": "IHSG −1,28% (8/9), −1,78% ke 7.628 (9/9); rupiah melemah",
+      "source": "Bisnis.com; Warta Ekonomi",
+      "shock": 0.75,
+      "tone": "turun"
+    },
+    {
+      "date": "2025-09-12",
+      "title": "Penempatan dana Rp200 T di bank Himbara",
+      "reaction": "IHSG +1,37% ke 7.854; saham bank BUMN melemah 15/9 setelah isu Kopdes",
+      "source": "Kontan; Katadata",
+      "shock": 0.35,
+      "tone": "campuran"
+    },
+    {
+      "date": "2026-01-28",
+      "title": "MSCI bekukan perubahan indeks; pimpinan BEI & OJK mundur",
+      "reaction": "IHSG −7,35% ke 8.320,55; trading halt dua hari",
+      "source": "Okezone; CNN Indonesia",
+      "shock": 1.0,
+      "tone": "turun"
+    },
+    {
+      "date": "2026-02-15",
+      "title": "Sentimen negatif program MBG dan kekhawatiran defisit",
+      "reaction": "Sentimen negatif 89,7% di X; sorotan Moody's & S&P",
+      "source": "GoodStats; Bisnis.com",
+      "shock": 0.45,
+      "tone": "turun"
+    },
+    {
+      "date": "2026-09-14",
+      "title": "Purbaya dicopot, Suahasil Nazara dilantik Menkeu",
+      "reaction": "IHSG −2,56% intraday, ditutup −0,10% di 6.534,69",
+      "source": "Katadata",
+      "shock": 0.6,
+      "tone": "campuran"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Eks-Kapolri Listyo Sigit tersangka penyadapan ilegal",
+      "reaction": "IHSG −3,78%; rupiah ±Rp18.135/US$",
+      "source": "CNBC Indonesia; Kontan",
+      "shock": 0.9,
+      "tone": "turun"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Wapres Gibran Rakabuming Raka mengundurkan diri",
+      "reaction": "IHSG +2,66% ke 5.250,90; rupiah melemah tajam",
+      "source": "Kabar Bursa; RMOL",
+      "shock": 0.55,
+      "tone": "naik"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Prabowo ajukan Amran Sulaiman dan Sugiono sebagai cawapres pengganti Gibran",
+      "reaction": "IHSG +1,35% ke 5.215,85; rupiah menguat ke Rp18.203/US$",
+      "source": "KabarBursa; Ajaib",
+      "shock": 0.4,
+      "tone": "naik"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "MPR pilih dan lantik Andi Amran Sulaiman sebagai Wapres ke-15",
+      "reaction": "Dipilih secara musyawarah mufakat dan dilantik Jumat sore setelah bursa tutup; reaksi pasar terlihat pada perdagangan Senin 14/12",
+      "source": "detikcom; Kontan; ANTARA",
+      "shock": 0.45,
+      "tone": "campuran"
+    }
+  ]
+}

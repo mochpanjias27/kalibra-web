@@ -1,7 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { useEffect, useMemo, useState } from "react";
-import { EVENTS } from "@/lib/data";
+import { useEvents } from "@/lib/useEvents";
 import { useLiveIkp, fmtUpdated } from "@/lib/useLiveIkp";
 import { useWidth } from "./charts";
 import { LiveBadge } from "./LiveBadge";
@@ -151,6 +151,7 @@ function pearson(a: number[], b: number[]) {
 
 export default function MarketReport() {
   const market = useMarket();
+  const EVENTS = useEvents();
   const live = useLiveIkp();
   const [inst, setInst] = useState("ihsg");
   const [range, setRange] = useState("3B");
@@ -205,7 +206,7 @@ export default function MarketReport() {
       return { day: s.daily[i][0], pct: (s.daily[i][1] / s.daily[i - 1][1] - 1) * 100 };
     };
     return EVENTS.map((e) => ({ e, ihsg: chg(ihsg, e.date), usd: chg(usd, e.date) })).reverse();
-  }, [ihsg, usd]);
+  }, [ihsg, usd, EVENTS]);
 
   const table = useMemo(() => {
     if (!ihsg?.daily) return [];

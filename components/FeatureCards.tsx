@@ -2,7 +2,8 @@
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
-import { ASSETS, EVENTS } from "@/lib/data";
+import { ASSETS } from "@/lib/data";
+import { useEvents } from "@/lib/useEvents";
 import { Arrow, EASE } from "./ui";
 import { Donut } from "./charts";
 
@@ -54,6 +55,7 @@ function ProfilWidget() {
 }
 
 function SentimenWidget() {
+  const EVENTS = useEvents();
   const bars = [38, 31, 72, 44, 35, 52, 47];
   const days = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
   return (

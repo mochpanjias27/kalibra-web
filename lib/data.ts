@@ -56,6 +56,8 @@ export const EVENTS: PoliticalEvent[] = [
   { date: "2026-09-14", title: "Purbaya dicopot, Suahasil Nazara dilantik Menkeu", reaction: "IHSG −2,56% intraday, ditutup −0,10% di 6.534,69", source: "Katadata", shock: 0.6, tone: "campuran" },
   { date: "2026-11-03", title: "Eks-Kapolri Listyo Sigit tersangka penyadapan ilegal", reaction: "IHSG −3,78%; rupiah ±Rp18.135/US$", source: "CNBC Indonesia; Kontan", shock: 0.9, tone: "turun" },
   { date: "2026-11-12", title: "Wapres Gibran Rakabuming Raka mengundurkan diri", reaction: "IHSG +2,66% ke 5.250,90; rupiah melemah tajam", source: "Kabar Bursa; RMOL", shock: 0.55, tone: "naik" },
+  { date: "2026-11-23", title: "Prabowo ajukan Amran Sulaiman dan Sugiono sebagai cawapres pengganti Gibran", reaction: "IHSG +1,35% ke 5.215,85; rupiah menguat ke Rp18.203/US$", source: "KabarBursa; Ajaib", shock: 0.4, tone: "naik" },
+  { date: "2026-12-11", title: "MPR pilih dan lantik Andi Amran Sulaiman sebagai Wapres ke-15", reaction: "Dipilih secara musyawarah mufakat dan dilantik Jumat sore setelah bursa tutup; reaksi pasar terlihat pada perdagangan Senin 14/12", source: "detikcom; Kontan; ANTARA", shock: 0.45, tone: "campuran" },
 ];
 
 export type RiskProfile = "konservatif" | "moderat" | "agresif";

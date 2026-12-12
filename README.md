@@ -53,6 +53,20 @@ Variabel opsional:
 - `HF_MODEL`: default `w11wo/indonesian-roberta-base-sentiment-classifier`.
 - `IKP_DATA_URL`, `IKP_REPO`, `IKP_BRANCH`.
 
+## Menambah peristiwa politik
+
+Daftar peristiwa ada di `data/events.json` dan dipakai di empat tempat: linimasa di beranda, penanda di grafik IKP, grafik Laporan Pasar, dan tabel reaksi pasar. Cara mengeditnya langsung di GitHub:
+1. Buka file `data/events.json`, lalu klik ikon pensil (Edit).
+2. Tambahkan satu objek di dalam `events`. Urutan tidak masalah, karena web mengurutkan sendiri menurut tanggal. Contoh:
+   ```json
+   { "date": "2026-12-11", "title": "…", "reaction": "IHSG …; rupiah …", "source": "…", "shock": 0.45, "tone": "campuran" }
+   ```
+   - `tone` adalah arah reaksi pasar: `naik`, `turun`, atau `campuran`.
+   - `shock` adalah perkiraan besar guncangan, 0–1.
+3. Klik **Commit changes**. Perubahan tampil di web dalam ±10 menit tanpa deploy ulang.
+
+Pastikan format JSON tetap valid: ada koma di antara objek dan tidak ada koma setelah objek terakhir. Kalau file rusak, web memakai salinan bawaan di `lib/data.ts`.
+
 ## Menjalankan lokal
 ```bash
 npm install

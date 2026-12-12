@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import { EVENTS } from "./data";
+import { useEvents } from "./useEvents";
 import { buildIkp, type IkpPoint } from "./model";
 
 export interface IkpMeta {
@@ -45,7 +46,14 @@ export function useLiveIkp(): IkpState {
       .catch(() => alive && setState({ status: "fallback", series: synthetic, meta: null, raw: null }));
     return () => { alive = false; };
   }, [synthetic]);
-  return state;
+  // Penanda peristiwa mengikuti daftar terbaru (data/events.json).
+  const events = useEvents();
+  return useMemo(() => {
+    if (state.status !== "live") return state;
+    const ev = new Map(events.map((e) => [e.date, e.title]));
+    const n = state.series.length;
+    return { ...state, series: state.series.map((p, i) => ({ ...p, event: n === 2 && i === 0 && state.series[0].date === state.series[1].date ? undefined : ev.get(p.date) })) };
+  }, [state, events]);
 }
 
 export function fmtUpdated(iso?: string) {

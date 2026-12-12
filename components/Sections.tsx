@@ -1,7 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { useMemo } from "react";
-import { EVENTS } from "@/lib/data";
+import { useEvents } from "@/lib/useEvents";
 import { nsfdProject } from "@/lib/model";
 import { useLiveIkp } from "@/lib/useLiveIkp";
 import { LiveBadge, LiveNote } from "./LiveBadge";
@@ -41,6 +41,7 @@ export function HowItWorks() {
 }
 
 export function EventsSection() {
+  const EVENTS = useEvents();
   const live = useLiveIkp();
   const ikp = live.series;
   const proj = useMemo(() => nsfdProject(ikp[ikp.length - 1].value, 20), [ikp]);
