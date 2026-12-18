@@ -982,12 +982,12 @@
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-18T17:49:26.583Z",
+  "updatedAt": "2026-12-18T21:41:09.000Z",
   "latest": 52.7,
   "latestDate": "2026-12-19",
   "articlesToday": 133,
-  "newThisRun": 138,
-  "ruleOverridesThisRun": 23,
+  "newThisRun": 0,
+  "ruleOverridesThisRun": 0,
   "ruleOverridesToday": 23,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
@@ -1022,7 +1022,10 @@
    "detik.com": 1,
    "republika.co.id": 1
   },
-  "notes": []
+  "notes": [
+   "riwayat GDELT gagal (timeline kosong (tone 0, volume 0; kunci: -))",
+   "GDELT gagal (HTTP 429)"
+  ]
  },
  "items": [
   {
@@ -10179,5 +10182,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-18T12:08:56.130Z"
+ "gdeltBackfillAt": "2026-12-18T21:41:09.000Z"
 }
