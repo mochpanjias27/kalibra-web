@@ -733,11 +733,11 @@
   },
   {
    "date": "2026-12-18",
-   "raw": 53.4,
-   "n": 151,
+   "raw": 55,
+   "n": 157,
    "pos": 11,
-   "neu": 115,
-   "neg": 25,
+   "neu": 119,
+   "neg": 27,
    "source": "live",
    "bySource": {
     "bogor.viva.co.id": {
@@ -782,13 +782,13 @@
     },
     "cnbcindonesia.com": {
      "pos": 6,
-     "neu": 56,
-     "neg": 11
+     "neu": 58,
+     "neg": 12
     },
     "detik.com": {
      "pos": 1,
-     "neu": 29,
-     "neg": 10
+     "neu": 31,
+     "neg": 11
     },
     "republika.co.id": {
      "pos": 0,
@@ -797,7 +797,7 @@
     }
    },
    "foreign": 7,
-   "value": 53.1
+   "value": 53.6
   }
  ],
  "today": {
@@ -960,20 +960,26 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "589597dcfe1e83fa",
+   "7112f4ef73a754cb",
+   "0814032cfe40cd6e",
+   "5d442116bb975cec",
+   "e951699a6d1be3da",
+   "be56675125f383b3"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-17T20:59:04.815Z",
-  "latest": 53.1,
+  "updatedAt": "2026-12-18T00:24:02.231Z",
+  "latest": 53.6,
   "latestDate": "2026-12-18",
-  "articlesToday": 151,
-  "newThisRun": 158,
-  "ruleOverridesThisRun": 18,
-  "ruleOverridesToday": 18,
+  "articlesToday": 157,
+  "newThisRun": 6,
+  "ruleOverridesThisRun": 1,
+  "ruleOverridesToday": 19,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 9,
+   "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 13,
    "cnbcindonesia.com": 80,
@@ -984,10 +990,10 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.166,
+   "pNeg": 0.172,
    "baselineMean": 0.153,
    "baselineSd": 0.046,
-   "zNeg": 0.28,
+   "zNeg": 0.42,
    "zVol": 0,
    "baselineDays": 12,
    "priorWeight": 0.37,
@@ -1004,9 +1010,102 @@
    "detik.com": 0,
    "republika.co.id": 1
   },
-  "notes": []
+  "notes": [
+   "riwayat GDELT gagal (HTTP 429)",
+   "GDELT gagal (HTTP 429)"
+  ]
  },
  "items": [
+  {
+   "id": "589597dcfe1e83fa",
+   "date": "2026-12-18",
+   "headline": "10 Isu Krusial RUU Pemilu, Ada Penambahan Kursi Anggota DPR Hingga AI",
+   "url": "https://www.cnbcindonesia.com/news/20261218055107-4-795226/10-isu-krusial-ruu-pemilu-ada-penambahan-kursi-anggota-dpr-hingga-ai",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-17T23:35:42.000Z",
+   "collected": "2026-12-18T00:24:02.231Z",
+   "label": "neutral",
+   "score": 0.987,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "7112f4ef73a754cb",
+   "date": "2026-12-18",
+   "headline": "Belajar dari Mahfud MD, Lakukan Ini Saat Terima Surat Kantor Pajak",
+   "url": "https://www.cnbcindonesia.com/news/20261218052607-4-795225/belajar-dari-mahfud-md-lakukan-ini-saat-terima-surat-kantor-pajak",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-17T23:30:00.000Z",
+   "collected": "2026-12-18T00:24:02.231Z",
+   "label": "negative",
+   "score": 0.813,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "0814032cfe40cd6e",
+   "date": "2026-12-18",
+   "headline": "Rupiah Rp 18.400-BI Rate Naik, Pengusaha dan Warga RI Kena Dampak",
+   "url": "https://www.cnbcindonesia.com/news/20261217125921-4-795079/rupiah-rp-18400-bi-rate-naik-pengusaha-dan-warga-ri-kena-dampak",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-17T23:15:00.000Z",
+   "collected": "2026-12-18T00:24:02.231Z",
+   "label": "neutral",
+   "score": 0.889,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5d442116bb975cec",
+   "date": "2026-12-18",
+   "headline": "Alasan Polri Jadikan Kepulauan Meranti Percontohan Spatio-Temporal Gambut",
+   "url": "https://news.detik.com/berita/d-8803134/alasan-polri-jadikan-kepulauan-meranti-percontohan-spatio-temporal-gambut",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-17T23:51:09.000Z",
+   "collected": "2026-12-18T00:24:02.231Z",
+   "label": "neutral",
+   "score": 0.631,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "e951699a6d1be3da",
+   "date": "2026-12-18",
+   "headline": "Waka Komisi IX DPR Harap Sudaryono Tetap Kepala BGN di Tengah Isu Jadi Mentan",
+   "url": "https://news.detik.com/berita/d-8803125/waka-komisi-ix-dpr-harap-sudaryono-tetap-kepala-bgn-di-tengah-isu-jadi-mentan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-17T23:15:25.000Z",
+   "collected": "2026-12-18T00:24:02.231Z",
+   "label": "neutral",
+   "score": 0.992,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "be56675125f383b3",
+   "date": "2026-12-18",
+   "headline": "20 Korporasi Diusut Buntut Karhutla di Sumsel, 4 Jadi Tersangka",
+   "url": "https://news.detik.com/berita/d-8803113/20-korporasi-diusut-buntut-karhutla-di-sumsel-4-jadi-tersangka",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-17T22:08:37.000Z",
+   "collected": "2026-12-18T00:24:02.231Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "dfea312ea2476342",
    "date": "2026-12-18",
@@ -9916,103 +10015,13 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "9bf5c436a351de5c",
-   "date": "2026-12-16",
-   "headline": "DJP Periksa Lagi Peserta Tax Amnesty, Kepercayaan Pengusaha Bisa Pudar",
-   "url": "https://www.cnbcindonesia.com/market/20261216084330-17-794609/djp-periksa-lagi-peserta-tax-amnesty-kepercayaan-pengusaha-bisa-pudar",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T01:55:04.000Z",
-   "collected": "2026-12-16T04:57:49.575Z",
-   "label": "negative",
-   "score": 0.88,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "032dc815bfecab48",
-   "date": "2026-12-16",
-   "headline": "OJK Tetapkan Sanksi Kasus Manipulasi Saham LUCY, RONY dan POLL",
-   "url": "https://www.cnbcindonesia.com/market/20261216081739-17-794589/ojk-tetapkan-sanksi-kasus-manipulasi-saham-lucy-rony-dan-poll",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T01:19:20.000Z",
-   "collected": "2026-12-16T04:57:49.575Z",
-   "label": "negative",
-   "score": null,
-   "rule": "sanksi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e75fe4f677978748",
-   "date": "2026-12-16",
-   "headline": "New Normal Rupiah, BI Rate Diramal Baru Naik ke 6,5% pada 2027",
-   "url": "https://www.cnbcindonesia.com/market/20261216063055-17-794563/new-normal-rupiah-bi-rate-diramal-baru-naik-ke-65-pada-2027",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T01:00:00.000Z",
-   "collected": "2026-12-16T04:57:49.575Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "0a0cf5692e627e69",
-   "date": "2026-12-16",
-   "headline": "Ini Gaji Maksimal Penerima Bantuan Subsidi Upah 2026",
-   "url": "https://www.cnbcindonesia.com/market/20261216064423-17-794565/ini-gaji-maksimal-penerima-bantuan-subsidi-upah-2026",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-15T23:50:04.000Z",
-   "collected": "2026-12-16T04:57:49.575Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d7c25f80f79794d8",
-   "date": "2026-12-16",
-   "headline": "Video: Defisit APBN Rp 464,7 Triliun - Dolar AS Menguat ke Rp18.400",
-   "url": "https://www.cnbcindonesia.com/market/20261215171120-19-794476/video-defisit-apbn-rp-4647-triliun--dolar-as-menguat-ke-rp18400",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-15T10:27:12.000Z",
-   "collected": "2026-12-16T04:57:49.575Z",
-   "label": "neutral",
-   "score": 0.972,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "05dedc735a18b791",
-   "date": "2026-12-16",
-   "headline": "Ekonom Proyeksi BI Rate Bisa Naik Hingga 6,5% Tahun Depan",
-   "url": "https://www.cnbcindonesia.com/market/20261215142615-17-794391/ekonom-proyeksi-bi-rate-bisa-naik-hingga-65-tahun-depan",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-15T10:05:30.000Z",
-   "collected": "2026-12-16T04:57:49.575Z",
-   "label": "neutral",
-   "score": 0.991,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "tersangka",
-    14
+    15
    ],
    [
     "korupsi",
@@ -10020,19 +10029,23 @@
    ],
    [
     "kasus",
-    13
-   ],
-   [
-    "pengusaha",
-    9
+    12
    ],
    [
     "gugatan",
     9
    ],
    [
+    "pengusaha",
+    8
+   ],
+   [
     "protes",
     8
+   ],
+   [
+    "terima",
+    7
    ],
    [
     "gibran",
@@ -10053,28 +10066,24 @@
    [
     "nataru",
     6
-   ],
-   [
-    "terima",
-    6
    ]
   ],
   "neutral": [
    [
     "naik",
-    40
+    39
    ],
    [
     "rate",
-    31
+    30
+   ],
+   [
+    "dpr",
+    28
    ],
    [
     "bupati",
     27
-   ],
-   [
-    "dpr",
-    26
    ],
    [
     "pemerintah",
@@ -10102,7 +10111,7 @@
    ],
    [
     "polri",
-    17
+    18
    ],
    [
     "bank",
@@ -10161,5 +10170,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-17T16:49:25.488Z"
+ "gdeltBackfillAt": "2026-12-18T00:24:02.231Z"
 }
