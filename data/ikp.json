@@ -839,11 +839,11 @@
   },
   {
    "date": "2026-12-20",
-   "raw": 58.6,
-   "n": 126,
+   "raw": 60.8,
+   "n": 130,
    "pos": 11,
-   "neu": 99,
-   "neg": 16,
+   "neu": 100,
+   "neg": 19,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -859,12 +859,12 @@
     "cnbcindonesia.com": {
      "pos": 4,
      "neu": 44,
-     "neg": 9
+     "neg": 10
     },
     "detik.com": {
      "pos": 5,
-     "neu": 28,
-     "neg": 7
+     "neu": 29,
+     "neg": 9
     },
     "republika.co.id": {
      "pos": 0,
@@ -872,8 +872,8 @@
      "neg": 0
     }
    },
-   "foreign": 3,
-   "value": 53.7
+   "foreign": 4,
+   "value": 54.4
   }
  ],
  "today": {
@@ -1007,17 +1007,22 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "1aa2b9bd9de6e921",
+   "2d1c2c028e99f62c",
+   "44223e221bb74f87",
+   "dc15e2688c3b2700",
+   "bfe56cb42af7043b"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-19T20:57:54.076Z",
-  "latest": 53.7,
+  "updatedAt": "2026-12-19T23:48:53.554Z",
+  "latest": 54.4,
   "latestDate": "2026-12-20",
-  "articlesToday": 126,
-  "newThisRun": 0,
-  "ruleOverridesThisRun": 0,
-  "ruleOverridesToday": 15,
+  "articlesToday": 130,
+  "newThisRun": 5,
+  "ruleOverridesThisRun": 1,
+  "ruleOverridesToday": 16,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
@@ -1031,11 +1036,11 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.127,
+   "pNeg": 0.146,
    "baselineMean": 0.153,
    "baselineSd": 0.044,
-   "zNeg": -0.58,
-   "zVol": 3.74,
+   "zNeg": -0.14,
+   "zVol": 3.34,
    "baselineDays": 14,
    "priorWeight": 0.33,
    "prior": {
@@ -1043,7 +1048,7 @@
     "pNegSd": 0.06
    }
   },
-  "foreignToday": 3,
+  "foreignToday": 4,
   "ceremonialSkipped": {
    "antaranews.com": 1,
    "tempo.co": 9,
@@ -1052,11 +1057,85 @@
    "republika.co.id": 1
   },
   "notes": [
-   "riwayat GDELT gagal (timeline kosong (tone 0, volume 0; kunci: -))",
    "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "1aa2b9bd9de6e921",
+   "date": "2026-12-20",
+   "headline": "Tel Aviv Chaos! Netanyahu Ajak Massa Gulingkan Pemerintah Israel",
+   "url": "https://www.cnbcindonesia.com/news/20261220061552-4-795692/tel-aviv-chaos-netanyahu-ajak-massa-gulingkan-pemerintah-israel",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T23:40:00.000Z",
+   "collected": "2026-12-19T23:48:53.554Z",
+   "label": "negative",
+   "score": 0.96,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "luar"
+  },
+  {
+   "id": "2d1c2c028e99f62c",
+   "date": "2026-12-20",
+   "headline": "Potret Rusuh Demo Jelang Natal, Warga Teriak Hidup Makin Sulit",
+   "url": "https://www.cnbcindonesia.com/news/20261220050722-7-795681/potret-rusuh-demo-jelang-natal-warga-teriak-hidup-makin-sulit",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T23:20:00.000Z",
+   "collected": "2026-12-19T23:48:53.554Z",
+   "label": "negative",
+   "score": 0.921,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "44223e221bb74f87",
+   "date": "2026-12-20",
+   "headline": "7 Hal Tentang Enji Tersangka Senpi Ilegal Terkait Tewasnya Bos Showroom",
+   "url": "https://news.detik.com/berita/d-8805689/7-hal-tentang-enji-tersangka-senpi-ilegal-terkait-tewasnya-bos-showroom",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T23:32:22.000Z",
+   "collected": "2026-12-19T23:48:53.554Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "dc15e2688c3b2700",
+   "date": "2026-12-20",
+   "headline": "Adly Fairuz Ternyata Kena Tipu Partner in Crime Terkait Urus DPO Kartel Maboy",
+   "url": "https://news.detik.com/berita/d-8805687/adly-fairuz-ternyata-kena-tipu-partner-in-crime-terkait-urus-dpo-kartel-maboy",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T23:22:00.000Z",
+   "collected": "2026-12-19T23:48:53.554Z",
+   "label": "negative",
+   "score": 0.98,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "bfe56cb42af7043b",
+   "date": "2026-12-20",
+   "headline": "Seskab: Presiden Prabowo Atensi Khusus Potensi Cuaca Ekstrem Saat Nataru",
+   "url": "https://news.detik.com/berita/d-8805644/seskab-presiden-prabowo-atensi-khusus-potensi-cuaca-ekstrem-saat-nataru",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T21:28:52.000Z",
+   "collected": "2026-12-19T23:48:53.554Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "0c2ca3e884e80b1c",
    "date": "2026-12-20",
@@ -9981,88 +10060,13 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "31dc269dd812d160",
-   "date": "2026-12-18",
-   "headline": "Golkar Solo Resmi Usung Sekar Tanjung di Pilkada Mendatang",
-   "url": "https://news.republika.co.id/berita/se8jqb377/golkar-solo-resmi-usung-sekar-tanjung-di-pilkada-mendatang",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T07:06:11.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.986,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "9a59f02432a35d46",
-   "date": "2026-12-18",
-   "headline": "KPU Depok: Hanya PKS yang Bisa Majukan Calon Sendiri tanpa Koalisi",
-   "url": "https://news.republika.co.id/berita/se8j2b377/kpu-depok-hanya-pks-yang-bisa-majukan-calon-sendiri-tanpa-koalisi",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T06:51:47.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e70fa566affe831b",
-   "date": "2026-12-18",
-   "headline": "Didukung PKS, Istri Eks Wali Kota Bandung Oded M Danial Maju di Pilkada Bandung",
-   "url": "https://news.republika.co.id/berita/se8i1u377/didukung-pks-istri-eks-wali-kota-bandung-oded-m-danial-maju-di-pilkada-bandung",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T06:29:54.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.89,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8a650517a422d3b7",
-   "date": "2026-12-18",
-   "headline": "Berdiskusi Intens dengan Taj Yasin, Sudaryono: Kalau Ada Jalannya, Why Not?",
-   "url": "https://news.republika.co.id/berita/se8fp6484/berdiskusi-intens-dengan-taj-yasin-sudaryono-kalau-ada-jalannya-why-not",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T05:39:06.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.991,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e40c526cd4da54fb",
-   "date": "2026-12-18",
-   "headline": "Nasdem Bimbang Usung Edy Rahmayadi atau Bobby Nasution di Pilgub Sumut",
-   "url": "https://news.republika.co.id/berita/se7xe4484/nasdem-bimbang-usung-edy-rahmayadi-atau-bobby-nasution-di-pilgub-sumut",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-28T23:14:00.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.994,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "tersangka",
-    27
+    28
    ],
    [
     "kasus",
@@ -10070,15 +10074,15 @@
    ],
    [
     "bos",
-    14
+    15
    ],
    [
     "bos showroom",
-    12
+    13
    ],
    [
     "enji",
-    12
+    13
    ],
    [
     "tewas",
@@ -10120,7 +10124,7 @@
    ],
    [
     "prabowo",
-    22
+    23
    ],
    [
     "naik",
@@ -10135,10 +10139,6 @@
     20
    ],
    [
-    "pilkada",
-    19
-   ],
-   [
     "polri",
     19
    ],
@@ -10147,7 +10147,7 @@
     17
    ],
    [
-    "kota",
+    "pilkada",
     17
    ],
    [
@@ -10156,6 +10156,10 @@
    ],
    [
     "pemerintah",
+    16
+   ],
+   [
+    "kota",
     16
    ]
   ],
