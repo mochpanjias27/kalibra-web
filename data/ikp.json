@@ -801,10 +801,10 @@
   },
   {
    "date": "2026-12-19",
-   "raw": 55.5,
-   "n": 133,
+   "raw": 54.8,
+   "n": 135,
    "pos": 10,
-   "neu": 100,
+   "neu": 102,
    "neg": 23,
    "source": "live",
    "bySource": {
@@ -825,7 +825,7 @@
     },
     "detik.com": {
      "pos": 2,
-     "neu": 22,
+     "neu": 24,
      "neg": 16
     },
     "republika.co.id": {
@@ -835,7 +835,7 @@
     }
    },
    "foreign": 5,
-   "value": 52.7
+   "value": 52.5
   }
  ],
  "today": {
@@ -978,15 +978,17 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "cb93ae3b5fa0977f",
+   "21e6bc39ce3318d0"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-18T21:41:09.000Z",
-  "latest": 52.7,
+  "updatedAt": "2026-12-19T01:03:35.143Z",
+  "latest": 52.5,
   "latestDate": "2026-12-19",
-  "articlesToday": 133,
-  "newThisRun": 0,
+  "articlesToday": 135,
+  "newThisRun": 2,
   "ruleOverridesThisRun": 0,
   "ruleOverridesToday": 23,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
@@ -1002,10 +1004,10 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.173,
+   "pNeg": 0.17,
    "baselineMean": 0.152,
    "baselineSd": 0.045,
-   "zNeg": 0.46,
+   "zNeg": 0.4,
    "zVol": 0,
    "baselineDays": 13,
    "priorWeight": 0.35,
@@ -1022,12 +1024,39 @@
    "detik.com": 1,
    "republika.co.id": 1
   },
-  "notes": [
-   "riwayat GDELT gagal (timeline kosong (tone 0, volume 0; kunci: -))",
-   "GDELT gagal (HTTP 429)"
-  ]
+  "notes": []
  },
  "items": [
+  {
+   "id": "cb93ae3b5fa0977f",
+   "date": "2026-12-19",
+   "headline": "Sstt... Ini Kisi-kisi Terbaru di RUU Pemilu!",
+   "url": "https://news.detik.com/berita/d-8804692/sstt-ini-kisi-kisi-terbaru-di-ruu-pemilu",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T00:40:38.000Z",
+   "collected": "2026-12-19T01:03:35.143Z",
+   "label": "neutral",
+   "score": 0.962,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "21e6bc39ce3318d0",
+   "date": "2026-12-19",
+   "headline": "PKS Nilai Usulan Pilpres Hanya Pilih Presiden Perlu Kajian, Bicara Dampaknya",
+   "url": "https://news.detik.com/berita/d-8804668/pks-nilai-usulan-pilpres-hanya-pilih-presiden-perlu-kajian-bicara-dampaknya",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T00:06:50.000Z",
+   "collected": "2026-12-19T01:03:35.143Z",
+   "label": "neutral",
+   "score": 0.978,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "0c2ca3e884e80b1c",
    "date": "2026-12-19",
@@ -9997,36 +10026,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "a7f9ecb8057a3dea",
-   "date": "2026-12-17",
-   "headline": "Perkuat Tata Kelola, BGN Tetapkan Syarat Baru Bagi Mitra dan Yayasan",
-   "url": "https://www.cnbcindonesia.com/news/20261216152454-4-794805/perkuat-tata-kelola-bgn-tetapkan-syarat-baru-bagi-mitra-dan-yayasan",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T08:47:40.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.986,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "366cc89a1eaf1e6b",
-   "date": "2026-12-17",
-   "headline": "Kepala BGN Sebut Pemberantasan Korupsi Dimulai dari Pimpinan",
-   "url": "https://www.cnbcindonesia.com/news/20261216151604-4-794802/kepala-bgn-sebut-pemberantasan-korupsi-dimulai-dari-pimpinan",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T08:23:04.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "negative",
-   "score": null,
-   "rule": "korupsi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -10037,7 +10036,7 @@
    ],
    [
     "korupsi",
-    13
+    12
    ],
    [
     "kasus",
