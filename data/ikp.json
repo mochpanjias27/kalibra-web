@@ -801,11 +801,11 @@
   },
   {
    "date": "2026-12-19",
-   "raw": 54.8,
-   "n": 135,
-   "pos": 10,
-   "neu": 102,
-   "neg": 23,
+   "raw": 54.4,
+   "n": 160,
+   "pos": 13,
+   "neu": 120,
+   "neg": 27,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -820,13 +820,13 @@
     },
     "cnbcindonesia.com": {
      "pos": 6,
-     "neu": 51,
-     "neg": 7
+     "neu": 56,
+     "neg": 9
     },
     "detik.com": {
-     "pos": 2,
-     "neu": 24,
-     "neg": 16
+     "pos": 5,
+     "neu": 37,
+     "neg": 18
     },
     "republika.co.id": {
      "pos": 0,
@@ -834,8 +834,8 @@
      "neg": 0
     }
    },
-   "foreign": 5,
-   "value": 52.5
+   "foreign": 6,
+   "value": 52.4
   }
  ],
  "today": {
@@ -980,17 +980,43 @@
    "9ef47c8fe4a7ea41",
    "691a11e76c4c4bfa",
    "cb93ae3b5fa0977f",
-   "21e6bc39ce3318d0"
+   "21e6bc39ce3318d0",
+   "1ea24ee19e8db072",
+   "68f89e5ad8479693",
+   "65811e03a13487c7",
+   "b182e4c6ebc6b81d",
+   "f08cfb11b9737b7e",
+   "b30994f006e450a3",
+   "5d1dc1711ce0ae4d",
+   "db8bd3bb21c74d59",
+   "2b39f6c0c8c3ccfa",
+   "98b20b4db6bc340b",
+   "ae9eca41b217e29b",
+   "499373907346e0b9",
+   "d8dc6b4bedafcccd",
+   "2ccf4dac5e2df516",
+   "4c2598167ed06cf6",
+   "72147cec91bf2a12",
+   "98b56069e78a9a78",
+   "80e1c24c0ee304a8",
+   "89c43f591409881d",
+   "272adf361a9f908a",
+   "d0355baeb31ca21e",
+   "4add948673de276e",
+   "2d49a0692ca6d98e",
+   "8f3d719a39005e2c",
+   "8022db4123bb3924",
+   "e17cd953cf07fb82"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-19T01:03:35.143Z",
-  "latest": 52.5,
+  "updatedAt": "2026-12-19T06:47:20.384Z",
+  "latest": 52.4,
   "latestDate": "2026-12-19",
-  "articlesToday": 135,
-  "newThisRun": 2,
-  "ruleOverridesThisRun": 0,
-  "ruleOverridesToday": 23,
+  "articlesToday": 160,
+  "newThisRun": 26,
+  "ruleOverridesThisRun": 3,
+  "ruleOverridesToday": 26,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
@@ -1004,10 +1030,10 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.17,
+   "pNeg": 0.169,
    "baselineMean": 0.152,
    "baselineSd": 0.045,
-   "zNeg": 0.4,
+   "zNeg": 0.37,
    "zVol": 0,
    "baselineDays": 13,
    "priorWeight": 0.35,
@@ -1016,7 +1042,7 @@
     "pNegSd": 0.06
    }
   },
-  "foreignToday": 5,
+  "foreignToday": 6,
   "ceremonialSkipped": {
    "antaranews.com": 1,
    "tempo.co": 9,
@@ -1024,9 +1050,402 @@
    "detik.com": 1,
    "republika.co.id": 1
   },
-  "notes": []
+  "notes": [
+   "riwayat GDELT gagal (HTTP 429)",
+   "GDELT gagal (HTTP 429)"
+  ]
  },
  "items": [
+  {
+   "id": "1ea24ee19e8db072",
+   "date": "2026-12-19",
+   "headline": "Penampakan Kapal TransJakarta Rute Kepulauan Seribu: Beroperasi 2027!",
+   "url": "https://www.cnbcindonesia.com/news/20261219092022-4-795596/penampakan-kapal-transjakarta-rute-kepulauan-seribu-beroperasi-2027",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T06:45:00.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "68f89e5ad8479693",
+   "date": "2026-12-19",
+   "headline": "Momen Polisi Israel Bubarkan Demo Anti Eisenkot, Sampai Lempar Granat",
+   "url": "https://www.cnbcindonesia.com/news/20261218191555-7-795527/momen-polisi-israel-bubarkan-demo-anti-eisenkot-sampai-lempar-granat",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T06:20:00.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "negative",
+   "score": 0.899,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "luar"
+  },
+  {
+   "id": "65811e03a13487c7",
+   "date": "2026-12-19",
+   "headline": "Dukung Ketahanan Energi, Pertamina dan Polri Perkuat Pengawasan BBM-LPG",
+   "url": "https://www.cnbcindonesia.com/news/20261219123434-4-795617/dukung-ketahanan-energi-pertamina-polri-perkuat-pengawasan-bbm-lpg",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T05:44:34.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.987,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "b182e4c6ebc6b81d",
+   "date": "2026-12-19",
+   "headline": "Korban PHK 2027 Dapat Bantuan Upah hingga 6 Bulan, Ini Kriterianya",
+   "url": "https://www.cnbcindonesia.com/news/20261219115910-4-795612/korban-phk-2027-dapat-bantuan-upah-hingga-6-bulan-ini-kriterianya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T05:14:53.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "negative",
+   "score": null,
+   "rule": "phk",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f08cfb11b9737b7e",
+   "date": "2026-12-19",
+   "headline": "Aturan Baru Hukuman Mati di RI: Terpidana Kriteria Ini Kebal Eksekusi",
+   "url": "https://www.cnbcindonesia.com/news/20261219070930-4-795584/aturan-baru-hukuman-mati-di-ri-terpidana-kriteria-ini-kebal-eksekusi",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T04:15:00.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "negative",
+   "score": 0.556,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "b30994f006e450a3",
+   "date": "2026-12-19",
+   "headline": "Pakar Kesehatan: Hal Penting Soal Pengaturan Rokok Elektronik",
+   "url": "https://www.cnbcindonesia.com/news/20261219095903-4-795600/pakar-kesehatan-hal-penting-soal-pengaturan-rokok-elektronik",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T03:07:41.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.975,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5d1dc1711ce0ae4d",
+   "date": "2026-12-19",
+   "headline": "Bahlil Jamin Harga BBM dan LPG-Listrik Tak Naik Sampai 31 Desember 2026",
+   "url": "https://www.cnbcindonesia.com/news/20261219055723-4-795575/bahlil-jamin-harga-bbm-lpg-listrik-tak-naik-sampai-31-desember-2026",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T01:15:00.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.968,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "db8bd3bb21c74d59",
+   "date": "2026-12-19",
+   "headline": "19 Bank di Indonesia Tutup hingga Desember 2026, Ini Daftarnya",
+   "url": "https://www.cnbcindonesia.com/market/20261219070320-17-795583/19-bank-di-indonesia-tutup-hingga-desember-2026-ini-daftarnya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-19T03:45:00.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.995,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2b39f6c0c8c3ccfa",
+   "date": "2026-12-19",
+   "headline": "Mendagri Ajak Wali Nagari Manfaatkan Program Pemerintah Pusat dan Daerah",
+   "url": "https://news.detik.com/berita/d-8804973/mendagri-ajak-wali-nagari-manfaatkan-program-pemerintah-pusat-dan-daerah",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T06:32:53.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "98b20b4db6bc340b",
+   "date": "2026-12-19",
+   "headline": "Tito Puji Kolaborasi Pusat dan Daerah untuk Pulihkan Nagari di Tanah Datar",
+   "url": "https://news.detik.com/berita/d-8804971/tito-puji-kolaborasi-pusat-dan-daerah-untuk-pulihkan-nagari-di-tanah-datar",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T06:29:57.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "positive",
+   "score": 0.503,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "ae9eca41b217e29b",
+   "date": "2026-12-19",
+   "headline": "Andre Rosiade: Pembangunan Jembatan Sikabu Dimulai, Target Rampung Oktober 2027",
+   "url": "https://news.detik.com/berita/d-8804963/andre-rosiade-pembangunan-jembatan-sikabu-dimulai-target-rampung-oktober-2027",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T06:20:22.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.996,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "499373907346e0b9",
+   "date": "2026-12-19",
+   "headline": "Bupati Siak Apresiasi Gerak Cepat Pemerintah Pusat Tangani Korban Banjir",
+   "url": "https://news.detik.com/berita/d-8804962/bupati-siak-apresiasi-gerak-cepat-pemerintah-pusat-tangani-korban-banjir",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T06:18:22.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "positive",
+   "score": null,
+   "rule": "apresiasi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "d8dc6b4bedafcccd",
+   "date": "2026-12-19",
+   "headline": "Mensos Pesan 7 Hal Perkuat Sekolah Rakyat: Ini Titipan Pendiri Republik",
+   "url": "https://news.detik.com/berita/d-8804957/mensos-pesan-7-hal-perkuat-sekolah-rakyat-ini-titipan-pendiri-republik",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T06:14:13.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.992,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2ccf4dac5e2df516",
+   "date": "2026-12-19",
+   "headline": "Ribuan Guru dan Tendik Doakan Siswa Sekolah Rakyat Banyuwangi yang Wafat",
+   "url": "https://news.detik.com/berita/d-8804951/ribuan-guru-dan-tendik-doakan-siswa-sekolah-rakyat-banyuwangi-yang-wafat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T06:06:38.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.992,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "4c2598167ed06cf6",
+   "date": "2026-12-19",
+   "headline": "Tak Hanya Puncak, Jalur Timur dan Barat Bogor Jadi Fokus Pengamanan Nataru",
+   "url": "https://news.detik.com/berita/d-8804942/tak-hanya-puncak-jalur-timur-dan-barat-bogor-jadi-fokus-pengamanan-nataru",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T05:58:44.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.943,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "72147cec91bf2a12",
+   "date": "2026-12-19",
+   "headline": "Dapat Bintang Bhayangkara Utama dari Kapolri, Habiburokhman Harap Polri Makin Baik",
+   "url": "https://news.detik.com/berita/d-8804923/dapat-bintang-bhayangkara-utama-dari-kapolri-habiburokhman-harap-polri-makin-baik",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T05:33:40.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "positive",
+   "score": 0.935,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "98b56069e78a9a78",
+   "date": "2026-12-19",
+   "headline": "Kabaharkam Sampaikan Pesan Kapolri ke Warga Meranti: Jaga Jempolmu",
+   "url": "https://news.detik.com/berita/d-8804918/kabaharkam-sampaikan-pesan-kapolri-ke-warga-meranti-jaga-jempolmu",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T05:28:11.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "80e1c24c0ee304a8",
+   "date": "2026-12-19",
+   "headline": "Pemerintah Kebut Pembangunan 21 Sabo Dam Rp 1,1 T di Tanah Datar",
+   "url": "https://news.detik.com/berita/d-8804858/pemerintah-kebut-pembangunan-21-sabo-dam-rp-1-1-t-di-tanah-datar",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T04:50:57.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.975,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "89c43f591409881d",
+   "date": "2026-12-19",
+   "headline": "Ibu yang Curhat soal 'Gluten Free Palsu' Jadi Tersangka Pencemaran Nama Baik",
+   "url": "https://news.detik.com/berita/d-8804791/ibu-yang-curhat-soal-gluten-free-palsu-jadi-tersangka-pencemaran-nama-baik",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T03:04:42.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "negative",
+   "score": 0.803,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "272adf361a9f908a",
+   "date": "2026-12-19",
+   "headline": "Pemerintah Buka Peluang Dwi-kewarganegaraan bagi Anak Perkawinan Campur",
+   "url": "https://news.detik.com/berita/d-8804782/pemerintah-buka-peluang-dwi-kewarganegaraan-bagi-anak-perkawinan-campur",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T02:54:12.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "d0355baeb31ca21e",
+   "date": "2026-12-19",
+   "headline": "Eks Kapolresta Malang Kombes Danang Disanksi Demosi 5 Tahun Buntut Kasus Silva",
+   "url": "https://news.detik.com/berita/d-8804781/eks-kapolresta-malang-kombes-danang-disanksi-demosi-5-tahun-buntut-kasus-silva",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T02:51:54.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.993,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "4add948673de276e",
+   "date": "2026-12-19",
+   "headline": "PKB Nilai Usulan Pilpres Hanya Pilih Presiden Masuk Akal, tapi Perlu Amandemen",
+   "url": "https://news.detik.com/berita/d-8804741/pkb-nilai-usulan-pilpres-hanya-pilih-presiden-masuk-akal-tapi-perlu-amandemen",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T01:59:42.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.927,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2d49a0692ca6d98e",
+   "date": "2026-12-19",
+   "headline": "Pemerintah Kebut Persiapan Penyaluran Perdana Bansos Lewat Perlinsos Digital",
+   "url": "https://news.detik.com/berita/d-8804737/pemerintah-kebut-persiapan-penyaluran-perdana-bansos-lewat-perlinsos-digital",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T01:55:30.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.987,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8f3d719a39005e2c",
+   "date": "2026-12-19",
+   "headline": "Legislator Golkar Tak Masalah Syarat Caleg Minimal S1, Singgung Kualitas",
+   "url": "https://news.detik.com/berita/d-8804733/legislator-golkar-tak-masalah-syarat-caleg-minimal-s1-singgung-kualitas",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T01:49:23.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.94,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8022db4123bb3924",
+   "date": "2026-12-19",
+   "headline": "Heboh Prajurit TNI Tolak Penempatan di Papua Jadi Pantauan Amran",
+   "url": "https://news.detik.com/berita/d-8804723/heboh-prajurit-tni-tolak-penempatan-di-papua-jadi-pantauan-amran",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T01:26:50.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tolak",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "e17cd953cf07fb82",
+   "date": "2026-12-19",
+   "headline": "Anggota DPR Sebut Kualitas Caleg Tak Bisa Hanya Dilihat dari Gelar Akademik",
+   "url": "https://news.detik.com/berita/d-8804704/anggota-dpr-sebut-kualitas-caleg-tak-bisa-hanya-dilihat-dari-gelar-akademik",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-19T01:10:57.000Z",
+   "collected": "2026-12-19T06:47:20.384Z",
+   "label": "neutral",
+   "score": 0.954,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "cb93ae3b5fa0977f",
    "date": "2026-12-19",
@@ -9636,411 +10055,21 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "873d491269700855",
-   "date": "2026-12-17",
-   "headline": "Bupati Satria Dorong Perluasan Jaminan Sosial Ketenagakerjaan Melalui Sinergi Desa di Klungkung",
-   "url": "https://nasional.tempo.co/read/2125394/bupati-satria-dorong-perluasan-jaminan-sosial-ketenagakerjaan-melalui-sinergi-desa-di-klungkung",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-12-10T11:27:38.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "6e90055f6bff00dd",
-   "date": "2026-12-17",
-   "headline": "Bupati Sukabumi Hadiri Rapat Paripurna DPRD, Bahas Hasil Reses dan Perubahan Propemperda 2026",
-   "url": "https://nasional.tempo.co/read/2125382/bupati-sukabumi-hadiri-rapat-paripurna-dprd-bahas-hasil-reses-dan-perubahan-propemperda-2026",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-12-10T09:52:44.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "2d50913d465ca8a6",
-   "date": "2026-12-17",
-   "headline": "Musa Rajekshah Apresiasi Capaian Pemerintahan Presiden Prabowo",
-   "url": "https://nasional.tempo.co/read/2125380/musa-rajekshah-apresiasi-capaian-pemerintahan-presiden-prabowo",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-12-10T09:47:50.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "positive",
-   "score": 0.939,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "bb4138248ee7743d",
-   "date": "2026-12-17",
-   "headline": "Bupati Satria Dukung Kejuaraan Muaythai KONI Cup Klungkung Open Berskala Nasional",
-   "url": "https://nasional.tempo.co/read/2125348/bupati-satria-dukung-kejuaraan-muaythai-koni-cup-klungkung-open-berskala-nasional",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-12-10T03:58:03.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.884,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "3404e9697b152109",
-   "date": "2026-12-17",
-   "headline": "Bupati Satria Hadiri Upacara Bhumi Sudha di Pura Watu Klotok",
-   "url": "https://nasional.tempo.co/read/2125344/bupati-satria-hadiri-upacara-bhumi-sudha-di-pura-watu-klotok",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-12-10T03:43:33.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "6cb07e0c1558f13f",
-   "date": "2026-12-17",
-   "headline": "Bupati Satria Instruksikan Normalisasi Drainase Manual untuk Antisipasi Banjir Semarapura",
-   "url": "https://nasional.tempo.co/read/2125343/bupati-satria-instruksikan-normalisasi-drainase-manual-untuk-antisipasi-banjir-semarapura",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-12-10T03:38:28.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "b77934ec5d1df14d",
-   "date": "2026-12-17",
-   "headline": "Pemkot Bogor dan Forkopimda Deklarasikan Komitmen Bersama Jaga Kondusivitas Kota",
-   "url": "https://nasional.tempo.co/read/2125096/pemkot-bogor-dan-forkopimda-deklarasikan-komitmen-bersama-jaga-kondusivitas-kota",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-12-05T07:54:00.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "positive",
-   "score": 0.578,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "2e4088c309531883",
-   "date": "2026-12-17",
-   "headline": "Dedie-Jenal Dorong Kolaborasi Bapenda dan Aparatur Wilayah untuk Optimalkan PAD Kota Bogor 2027",
-   "url": "https://nasional.tempo.co/read/2125095/dedie-jenal-dorong-kolaborasi-bapenda-dan-aparatur-wilayah-untuk-optimalkan-pad-kota-bogor-2027",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-12-05T07:53:00.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.992,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "39bf9d4ef802dd45",
-   "date": "2026-12-17",
-   "headline": "Soroti Gangguan Operasional di Stasiun Bogor, Komisi V DPR RI Minta Pemerintah Proaktif Perbarui Informasi ke Masyarakat",
-   "url": "https://bisnis.tempo.co/read/2119557/soroti-gangguan-operasional-di-stasiun-bogor-komisi-v-dpr-ri-minta-pemerintah-proaktif-perbarui-informasi-ke-masyarakat",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-09-14T13:49:36.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.975,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "936e073a425023fa",
-   "date": "2026-12-17",
-   "headline": "Bahas Pertanggungjawaban APBD 2025, DPRD Kota Bogor Soroti SiLPA dan Biskita",
-   "url": "https://bisnis.tempo.co/read/2117521/bahas-pertanggungjawaban-apbd-2025-dprd-kota-bogor-soroti-silpa-dan-biskita",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-08-14T12:12:08.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.966,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "090dcf0ffbcba149",
-   "date": "2026-12-17",
-   "headline": "Kata OJK soal Penerbitan Panda Bond dan Patriot Bond",
-   "url": "https://bisnis.tempo.co/read/2116420/kata-ojk-soal-penerbitan-panda-bond-dan-patriot-bond",
-   "source": "tempo.co",
-   "via": "rss",
-   "published": "2026-08-01T08:07:27.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.991,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "48973a6406ceb125",
-   "date": "2026-12-17",
-   "headline": "Negara Dewa-Dewi Gonjang-Ganjing Gegara Anggaran 2027, DPR Dikepung",
-   "url": "https://www.cnbcindonesia.com/news/20261216083043-7-794602/negara-dewa-dewi-gonjang-ganjing-gegara-anggaran-2027-dpr-dikepung",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T22:00:00.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.78,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "68d8cc2665d8055f",
-   "date": "2026-12-17",
-   "headline": "Mantan Menteri Dalam Negeri Ini Divonis 12 Tahun terkait Korupsi",
-   "url": "https://www.cnbcindonesia.com/news/20261216204257-4-794912/mantan-menteri-dalam-negeri-ini-divonis-12-tahun-terkait-korupsi",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T14:30:00.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "negative",
-   "score": null,
-   "rule": "divonis, korupsi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "939c538e118f8810",
-   "date": "2026-12-17",
-   "headline": "Menteri PU Siagakan 2.639 Alat Darurat Antisipasi Bencana saat Nataru",
-   "url": "https://www.cnbcindonesia.com/news/20261216192828-4-794908/menteri-pu-siagakan-2639-alat-darurat-antisipasi-bencana-saat-nataru",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T12:36:44.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "negative",
-   "score": null,
-   "rule": "darurat",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "1c4c929455c0f1a0",
-   "date": "2026-12-17",
-   "headline": "Tak Akan Ada One Way di Tol Japek-Cipali saat Nataru, Ini Alasannya",
-   "url": "https://www.cnbcindonesia.com/news/20261216190910-4-794906/tak-akan-ada-one-way-di-tol-japek-cipali-saat-nataru-ini-alasannya",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T12:27:14.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.501,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e14c1808ac71d68c",
-   "date": "2026-12-17",
-   "headline": "Aksi Prabowo di Akhir Tahun, Jemput Investasi Hingga Perkuat Ekonomi",
-   "url": "https://www.cnbcindonesia.com/news/20261216190727-4-794907/aksi-prabowo-di-akhir-tahun-jemput-investasi-hingga-perkuat-ekonomi",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T12:14:14.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.904,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "c517d36b36f28820",
-   "date": "2026-12-17",
-   "headline": "8 KRL Baru Impor dari China Tiba di RI 2027, Ini Rinciannya",
-   "url": "https://www.cnbcindonesia.com/news/20261216183828-4-794887/8-krl-baru-impor-dari-china-tiba-di-ri-2027-ini-rinciannya",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T11:45:30.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.994,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "4a1fc6d18923d732",
-   "date": "2026-12-17",
-   "headline": "Pengusaha Ramai-Ramai Protes Aturan Truk Nataru, Minta Ini ke Prabowo",
-   "url": "https://www.cnbcindonesia.com/news/20261216181844-4-794886/pengusaha-ramai-ramai-protes-aturan-truk-nataru-minta-ini-ke-prabowo",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T11:35:17.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "negative",
-   "score": null,
-   "rule": "protes",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "0567ea0f1a466d64",
-   "date": "2026-12-17",
-   "headline": "Pengusaha Tesktil-Air Minum Kemasan Protes Kebijakan Nataru karena Ini",
-   "url": "https://www.cnbcindonesia.com/news/20261216180924-4-794876/pengusaha-tesktil-air-minum-kemasan-protes-kebijakan-nataru-karena-ini",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T11:15:00.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "negative",
-   "score": 0.788,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "f4d860c385fa4313",
-   "date": "2026-12-17",
-   "headline": "Wapres Amran Tancap Gas Benahi Masalah Papua, Ini Rinciannya",
-   "url": "https://www.cnbcindonesia.com/news/20261216180055-4-794872/wapres-amran-tancap-gas-benahi-masalah-papua-ini-rinciannya",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T11:05:56.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.992,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "014d97fe0d03dad2",
-   "date": "2026-12-17",
-   "headline": "Diskon LNG Berakhir 31 Desember, Momentum Tepat Tata Ulang Harga Gas",
-   "url": "https://www.cnbcindonesia.com/news/20261216162108-4-794846/diskon-lng-berakhir-31-desember-momentum-tepat-tata-ulang-harga-gas",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T10:55:05.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.939,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8464f040d4c17a97",
-   "date": "2026-12-17",
-   "headline": "Video: Kunci Sukses New Asia Forum 2026 Gaet Investasi USD 194 Miliar",
-   "url": "https://www.cnbcindonesia.com/news/20261216164740-8-794859/video-kunci-sukses-new-asia-forum-2026-gaet-investasi-usd-194-miliar",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T10:14:20.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "positive",
-   "score": 0.838,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "09aaee4c803f504f",
-   "date": "2026-12-17",
-   "headline": "Tetangga RI Siaga Penuh 100%, Ribuan Polisi Waspada Pemakzulan Wapres",
-   "url": "https://www.cnbcindonesia.com/news/20261216141208-4-794777/tetangga-ri-siaga-penuh-100-ribuan-polisi-waspada-pemakzulan-wapres",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T10:05:00.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "negative",
-   "score": null,
-   "rule": "pemakzulan",
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "425836393a4c7f98",
-   "date": "2026-12-17",
-   "headline": "Pemerintah Tarik Utang Baru Rp876,27 T pada 2027, Buat Apa Saja?",
-   "url": "https://www.cnbcindonesia.com/news/20261216154643-4-794825/pemerintah-tarik-utang-baru-rp87627-t-pada-2027-buat-apa-saja",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T09:45:00.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.99,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "6e8747fefb6d8860",
-   "date": "2026-12-17",
-   "headline": "Awas Kena Macet Horor! Ini Tanggal Neraka Arus Mudik-Balik Nataru",
-   "url": "https://www.cnbcindonesia.com/news/20261216153341-4-794809/awas-kena-macet-horor-ini-tanggal-neraka-arus-mudik-balik-nataru",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T09:30:00.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.806,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "ce58ed6b46c1a9fa",
-   "date": "2026-12-17",
-   "headline": "Berakhir 31 Desember 2026, Diskon Harga LNG Dinilai Perlu Dievaluasi",
-   "url": "https://www.cnbcindonesia.com/news/20261216154359-4-794823/berakhir-31-desember-2026-diskon-harga-lng-dinilai-perlu-dievaluasi",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-16T09:20:05.000Z",
-   "collected": "2026-12-16T22:56:06.732Z",
-   "label": "neutral",
-   "score": 0.991,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "tersangka",
-    23
-   ],
-   [
-    "korupsi",
-    12
+    24
    ],
    [
     "kasus",
     12
+   ],
+   [
+    "korupsi",
+    11
    ],
    [
     "bos",
@@ -10086,31 +10115,31 @@
    ],
    [
     "dpr",
-    31
-   ],
-   [
-    "ojk",
     30
    ],
    [
+    "ojk",
+    29
+   ],
+   [
     "naik",
-    25
-   ],
-   [
-    "bupati",
-    21
-   ],
-   [
-    "polri",
-    19
+    26
    ],
    [
     "pemerintah",
-    18
+    20
    ],
    [
-    "bupati satria",
-    15
+    "polri",
+    20
+   ],
+   [
+    "bupati",
+    16
+   ],
+   [
+    "bank",
+    16
    ],
    [
     "dana",
@@ -10121,12 +10150,12 @@
     15
    ],
    [
-    "desa",
-    15
+    "danantara",
+    14
    ],
    [
-    "bank",
-    15
+    "pilkada",
+    14
    ]
   ],
   "positive": [
@@ -10135,12 +10164,16 @@
     8
    ],
    [
-    "prabowo",
+    "mbg",
     5
    ],
    [
-    "mbg",
-    5
+    "prabowo",
+    4
+   ],
+   [
+    "polri",
+    4
    ],
    [
     "pajak",
@@ -10151,35 +10184,31 @@
     4
    ],
    [
-    "forkopimda deklarasikan",
-    3
-   ],
-   [
     "melangkah kepemimpinan",
-    3
-   ],
-   [
-    "pemerintahan presiden",
-    3
-   ],
-   [
-    "deklarasikan komitmen",
-    3
-   ],
-   [
-    "capaian pemerintahan",
-    3
-   ],
-   [
-    "rajekshah apresiasi",
     3
    ],
    [
     "kepemimpinan global",
     3
+   ],
+   [
+    "global unilever",
+    3
+   ],
+   [
+    "yap melangkah",
+    3
+   ],
+   [
+    "gotong royong",
+    3
+   ],
+   [
+    "tanah datar",
+    3
    ]
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-18T21:41:09.000Z"
+ "gdeltBackfillAt": "2026-12-19T06:47:20.384Z"
 }
