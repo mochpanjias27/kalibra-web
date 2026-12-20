@@ -877,16 +877,16 @@
   },
   {
    "date": "2026-12-21",
-   "raw": 60.2,
-   "n": 129,
+   "raw": 68.1,
+   "n": 146,
    "pos": 8,
-   "neu": 104,
-   "neg": 17,
+   "neu": 114,
+   "neg": 24,
    "source": "live",
    "bySource": {
     "antaranews.com": {
      "pos": 0,
-     "neu": 2,
+     "neu": 4,
      "neg": 0
     },
     "tempo.co": {
@@ -897,21 +897,46 @@
     "cnbcindonesia.com": {
      "pos": 5,
      "neu": 44,
-     "neg": 11
+     "neg": 12
     },
     "detik.com": {
      "pos": 1,
-     "neu": 33,
-     "neg": 6
+     "neu": 34,
+     "neg": 8
     },
     "republika.co.id": {
      "pos": 0,
      "neu": 14,
      "neg": 0
+    },
+    "beritajatim.com": {
+     "pos": 0,
+     "neu": 2,
+     "neg": 1
+    },
+    "shangbaoindonesia.com": {
+     "pos": 0,
+     "neu": 1,
+     "neg": 3
+    },
+    "papuatengah.antaranews.com": {
+     "pos": 0,
+     "neu": 1,
+     "neg": 0
+    },
+    "jawapos.com": {
+     "pos": 0,
+     "neu": 1,
+     "neg": 0
+    },
+    "economy.okezone.com": {
+     "pos": 0,
+     "neu": 2,
+     "neg": 0
     }
    },
-   "foreign": 5,
-   "value": 54.2
+   "foreign": 7,
+   "value": 56.6
   }
  ],
  "today": {
@@ -1050,20 +1075,39 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "e2d2decef8a76431",
+   "af6bc2972716fa9c",
+   "6c24981cea7ccb55",
+   "43581fceb8a9ee30",
+   "c50bfaa6b35017aa",
+   "333cfa99f31d47fb",
+   "b40e087c787353c6",
+   "72aa741bb0fd3a0d",
+   "5f41d68f50ad202e",
+   "03951edc16571a9c",
+   "d659bf6c55b9ede6",
+   "3d54e95b02a43722",
+   "81795401e1e04c1d",
+   "03a210e1799b833b",
+   "678f2ba5e03f094a",
+   "0455a2f2a8d0e29b",
+   "a23a20d1d22b206a",
+   "32813a4ea69db71b",
+   "f3ec88d08f641eae"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-20T19:50:20.645Z",
-  "latest": 54.2,
+  "updatedAt": "2026-12-20T23:09:15.526Z",
+  "latest": 56.6,
   "latestDate": "2026-12-21",
-  "articlesToday": 129,
-  "newThisRun": 134,
-  "ruleOverridesThisRun": 16,
-  "ruleOverridesToday": 16,
+  "articlesToday": 146,
+  "newThisRun": 19,
+  "ruleOverridesThisRun": 2,
+  "ruleOverridesToday": 18,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 0,
+   "gdelt": 15,
    "antaranews.com": 2,
    "tempo.co": 13,
    "cnbcindonesia.com": 65,
@@ -1074,11 +1118,11 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.132,
+   "pNeg": 0.164,
    "baselineMean": 0.153,
    "baselineSd": 0.043,
-   "zNeg": -0.5,
-   "zVol": 3.99,
+   "zNeg": 0.26,
+   "zVol": 4.42,
    "baselineDays": 15,
    "priorWeight": 0.32,
    "prior": {
@@ -1086,7 +1130,7 @@
     "pNegSd": 0.06
    }
   },
-  "foreignToday": 5,
+  "foreignToday": 7,
   "ceremonialSkipped": {
    "antaranews.com": 1,
    "tempo.co": 8,
@@ -1094,12 +1138,294 @@
    "detik.com": 0,
    "republika.co.id": 1
   },
-  "notes": [
-   "riwayat GDELT gagal (HTTP 429)",
-   "GDELT gagal (HTTP 429)"
-  ]
+  "notes": []
  },
  "items": [
+  {
+   "id": "e2d2decef8a76431",
+   "date": "2026-12-21",
+   "headline": "Virus MERS Kembali Muncul di China setelah 11 Tahun , Satu Orang Tewas",
+   "url": "https://www.viva.co.id/berita/dunia/1951853-virus-mers-kembali-muncul-di-china-setelah-11-tahun-satu-orang-tewas",
+   "source": "viva.co.id",
+   "via": "gdelt",
+   "published": "2026-12-20T17:45:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "negative",
+   "score": 0.652,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "luar"
+  },
+  {
+   "id": "af6bc2972716fa9c",
+   "date": "2026-12-21",
+   "headline": "Bupati Sidoarjo Buka Kejuaraan Pencak Silat Jayandaru Open 2 , Juara Dijanjikan Kemudahan Masuk SMP Negeri",
+   "url": "https://beritajatim.com/bupati-sidoarjo-buka-kejuaraan-pencak-silat-jayandaru-open-2-juara-dijanjikan-kemudahan-masuk-smp-negeri",
+   "source": "beritajatim.com",
+   "via": "gdelt",
+   "published": "2026-12-20T17:45:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "6c24981cea7ccb55",
+   "date": "2026-12-21",
+   "headline": "Panda kembar Huan Lili dan Yuan Dudu kembali ke China",
+   "url": "https://www.antaranews.com/berita/5930051/panda-kembar-huan-lili-dan-yuan-dudu-kembali-ke-china",
+   "source": "antaranews.com",
+   "via": "gdelt",
+   "published": "2026-12-20T17:45:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "luar"
+  },
+  {
+   "id": "43581fceb8a9ee30",
+   "date": "2026-12-21",
+   "headline": "Pemprov Jatim Salurkan Bantuan Drone untuk Petani di Jember",
+   "url": "https://beritajatim.com/pemprov-jatim-salurkan-bantuan-drone-untuk-petani-di-jember",
+   "source": "beritajatim.com",
+   "via": "gdelt",
+   "published": "2026-12-20T17:45:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "c50bfaa6b35017aa",
+   "date": "2026-12-21",
+   "headline": "Hendak Menyeberang Sungai , Warga Klabang Bondowoso Hilang Terseret Arus Sampean Baru",
+   "url": "https://beritajatim.com/hendak-menyeberang-sungai-warga-klabang-bondowoso-hilang-terseret-arus-sampean-baru",
+   "source": "beritajatim.com",
+   "via": "gdelt",
+   "published": "2026-12-20T17:45:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "negative",
+   "score": 0.934,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "333cfa99f31d47fb",
+   "date": "2026-12-21",
+   "headline": "Kemenhub perkuat kesiapan Pelabuhan Ketapang hadapi Nataru 2027",
+   "url": "https://www.antaranews.com/berita/5929802/kemenhub-perkuat-kesiapan-pelabuhan-ketapang-hadapi-nataru-2027",
+   "source": "antaranews.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "b40e087c787353c6",
+   "date": "2026-12-21",
+   "headline": "雅加达警方接手豪车展厅老板中弹身亡案 对亨利涉嫌非法持有枪支立案调查",
+   "url": "https://www.shangbaoindonesia.com/read/2026/12/20/society-1797761762",
+   "source": "shangbaoindonesia.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "negative",
+   "score": 0.992,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "72aa741bb0fd3a0d",
+   "date": "2026-12-21",
+   "headline": "Pemkab Bintuni alokasikan Rp2 , 1 miliar untuk pertanian OAP - ANTARA News Papua Tengah",
+   "url": "https://papuatengah.antaranews.com/berita/95414/pemkab-bintuni-alokasikan-rp21-miliar-untuk-pertanian-oap",
+   "source": "papuatengah.antaranews.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5f41d68f50ad202e",
+   "date": "2026-12-21",
+   "headline": "印尼工商会预测 圣诞新年假期资金流转达126 . 5万亿盾",
+   "url": "https://www.shangbaoindonesia.com/read/2026/12/20/economy-1797763115",
+   "source": "shangbaoindonesia.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.877,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "03951edc16571a9c",
+   "date": "2026-12-21",
+   "headline": "Pemira Sumsel Dukung Kapolda Usut 20 Korporasi Diduga Terlibat Karhutla",
+   "url": "https://www.jawapos.com/berita-daerah/2612200344/pemira-sumsel-dukung-kapolda-usut-20-korporasi-diduga-terlibat-karhutla",
+   "source": "jawapos.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "d659bf6c55b9ede6",
+   "date": "2026-12-21",
+   "headline": "印尼政府亟需将投资激励机制 从单纯追求流入资本规模转向基于实际成果",
+   "url": "https://www.shangbaoindonesia.com/read/2026/12/20/economy-1797761514",
+   "source": "shangbaoindonesia.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "negative",
+   "score": 0.976,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "3d54e95b02a43722",
+   "date": "2026-12-21",
+   "headline": "针对圣诞新年假期极端天气风险 印尼政府将民众出行与生命安全置于首位",
+   "url": "https://www.shangbaoindonesia.com/read/2026/12/20/economy-1797761568",
+   "source": "shangbaoindonesia.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "negative",
+   "score": 0.79,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "81795401e1e04c1d",
+   "date": "2026-12-21",
+   "headline": "Menteri LH tanam pohon untuk memulihkan Gunung Cikuray di Garut",
+   "url": "https://www.antaranews.com/berita/5929814/menteri-lh-tanam-pohon-untuk-memulihkan-gunung-cikuray-di-garut",
+   "source": "antaranews.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "03a210e1799b833b",
+   "date": "2026-12-21",
+   "headline": "ESDM Proyeksikan Efisiensi Energi Sekitar 37 Persen pada 2030 : Okezone Economy",
+   "url": "https://economy.okezone.com/read/2026/12/20/320/3261005/esdm-proyeksikan-efisiensi-energi-sekitar-37-persen-pada-2030",
+   "source": "economy.okezone.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "678f2ba5e03f094a",
+   "date": "2026-12-21",
+   "headline": "Pengusaha Minta Penyesuaian Pembatasan Truk Nataru , Ini Alasannya : Okezone Economy",
+   "url": "https://economy.okezone.com/read/2026/12/20/320/3260987/pengusaha-minta-penyesuaian-pembatasan-truk-nataru-ini-alasannya",
+   "source": "economy.okezone.com",
+   "via": "gdelt",
+   "published": "2026-12-20T12:15:00Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "0455a2f2a8d0e29b",
+   "date": "2026-12-21",
+   "headline": "Potret Ibu Kota Arab Memanas, Negara di Ambang Perang Saudara Besar",
+   "url": "https://www.cnbcindonesia.com/news/20261220205601-7-795780/potret-ibu-kota-arab-memanas-negara-di-ambang-perang-saudara-besar",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-20T22:00:00.000Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "negative",
+   "score": 0.466,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "a23a20d1d22b206a",
+   "date": "2026-12-21",
+   "headline": "Kasus Senpi Ilegal Bikin Enji Mendekam di Balik Jeruji",
+   "url": "https://news.detik.com/berita/d-8806752/kasus-senpi-ilegal-bikin-enji-mendekam-di-balik-jeruji",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-20T23:00:14.000Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "neutral",
+   "score": 0.51,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "32813a4ea69db71b",
+   "date": "2026-12-21",
+   "headline": "Golkar Kaltim Nonaktifkan Bendahara Partai yang Jadi Tersangka Korupsi Alkes",
+   "url": "https://news.detik.com/berita/d-8806743/golkar-kaltim-nonaktifkan-bendahara-partai-yang-jadi-tersangka-korupsi-alkes",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-20T22:29:30.000Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka, korupsi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f3ec88d08f641eae",
+   "date": "2026-12-21",
+   "headline": "Viral Tampar Barista, Leader dan Pemilik Kafe di Sukabumi Jadi Tersangka",
+   "url": "https://news.detik.com/berita/d-8806725/viral-tampar-barista-leader-dan-pemilik-kafe-di-sukabumi-jadi-tersangka",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-20T20:15:15.000Z",
+   "collected": "2026-12-20T23:09:15.526Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "0c2ca3e884e80b1c",
    "date": "2026-12-21",
@@ -9814,298 +10140,13 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "ef221a1aaecc5670",
-   "date": "2026-12-18",
-   "headline": "KPU Ungkap Total Pemilih Nasional Akhir 2026 Capai 216,3 Juta Orang",
-   "url": "https://news.detik.com/berita/d-8803952/kpu-ungkap-total-pemilih-nasional-akhir-2026-capai-216-3-juta-orang",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T08:49:57.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.994,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e3c12b96e941ad3c",
-   "date": "2026-12-18",
-   "headline": "Menhut Apresiasi Langkah Kapolri Perkuat Pencegahan Karhutla 2027",
-   "url": "https://news.detik.com/berita/d-8803942/menhut-apresiasi-langkah-kapolri-perkuat-pencegahan-karhutla-2027",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T08:44:59.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "positive",
-   "score": null,
-   "rule": "apresiasi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "3f4ec6bf4042e2ab",
-   "date": "2026-12-18",
-   "headline": "Bea Cukai   Bareskrim Ungkap Peredaran 28,182 Kg Narkotika di Pekanbaru",
-   "url": "https://news.detik.com/berita/d-8803940/bea-cukai-bareskrim-ungkap-peredaran-28-182-kg-narkotika-di-pekanbaru",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T08:44:17.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.986,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "6135279d3115d0fb",
-   "date": "2026-12-18",
-   "headline": "Guru Mesum Tabrak Polisi di Tol Lebak Ajukan Praperadilan",
-   "url": "https://news.detik.com/berita/d-8803915/guru-mesum-tabrak-polisi-di-tol-lebak-ajukan-praperadilan",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T08:31:48.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.938,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d5201df38d9c73a5",
-   "date": "2026-12-18",
-   "headline": "Transformasi Pencegahan Karhutla, Polri Tegaskan Kehadiran Negara Jaga Alam",
-   "url": "https://news.detik.com/berita/d-8803904/transformasi-pencegahan-karhutla-polri-tegaskan-kehadiran-negara-jaga-alam",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T08:24:51.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.993,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "115cf35d731245fe",
-   "date": "2026-12-18",
-   "headline": "Andra Soni Ajak Warga Banten Tanam Cabai di Pekarangan",
-   "url": "https://news.detik.com/berita/d-8803900/andra-soni-ajak-warga-banten-tanam-cabai-di-pekarangan",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T08:20:57.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "7785aa1fa0c206af",
-   "date": "2026-12-18",
-   "headline": "Mensos Ingatkan SDM Sekolah Rakyat Berorientasi Perubahan Nyata Siswa",
-   "url": "https://news.detik.com/berita/d-8803853/mensos-ingatkan-sdm-sekolah-rakyat-berorientasi-perubahan-nyata-siswa",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T07:56:37.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.983,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "a8baba4e9e0871d7",
-   "date": "2026-12-18",
-   "headline": "Ngetem di Terminal Bayangan, 111 Bus Ditilang Dishub DKI Sepanjang 2026",
-   "url": "https://news.detik.com/berita/d-8803778/ngetem-di-terminal-bayangan-111-bus-ditilang-dishub-dki-sepanjang-2026",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T07:26:15.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.972,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "276f2b3ce61ad858",
-   "date": "2026-12-18",
-   "headline": "Wakil Ketua DPR Apresiasi Kapolri Siap Lindungi Warga Diintimidasi Pinjol",
-   "url": "https://news.detik.com/berita/d-8803718/wakil-ketua-dpr-apresiasi-kapolri-siap-lindungi-warga-diintimidasi-pinjol",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T07:03:34.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "positive",
-   "score": 0.654,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "5a1a434e0c4038f5",
-   "date": "2026-12-18",
-   "headline": "Wawako Pekanbaru Ajak Pelajar SMKN 5 Cegah Penularan HIV/AIDS",
-   "url": "https://news.detik.com/berita/d-8803600/wawako-pekanbaru-ajak-pelajar-smkn-5-cegah-penularan-hiv-aids",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T07:00:50.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "5a93ea0f541a87dd",
-   "date": "2026-12-18",
-   "headline": "Momen Amran Salat Jumat Bareng Mensesneg di Masjid Istana Wapres",
-   "url": "https://news.detik.com/berita/d-8803680/momen-amran-salat-jumat-bareng-mensesneg-di-masjid-istana-wapres",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T06:48:27.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.994,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "f1056f5b31b2e22d",
-   "date": "2026-12-18",
-   "headline": "Pemerintah Siapkan Lab Raksasa Perkebunan di Papua, Luasnya 5.000 Hektare",
-   "url": "https://news.detik.com/berita/d-8803625/pemerintah-siapkan-lab-raksasa-perkebunan-di-papua-luasnya-5-000-hektare",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T06:25:56.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.975,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "31629ba727713bca",
-   "date": "2026-12-18",
-   "headline": "Polri Koordinasi dengan OJK-Komdigi Rumuskan Penanganan Pinjol",
-   "url": "https://news.detik.com/berita/d-8803634/polri-koordinasi-dengan-ojk-komdigi-rumuskan-penanganan-pinjol",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T06:25:28.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "fc88c0dc254787d8",
-   "date": "2026-12-18",
-   "headline": "Komite Kewirausahaan Nasional Diluncurkan, Target Cetak 835 Ribu Pengusaha",
-   "url": "https://news.detik.com/berita/d-8803621/komite-kewirausahaan-nasional-diluncurkan-target-cetak-835-ribu-pengusaha",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T06:23:53.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "b94c76cd6f66b87b",
-   "date": "2026-12-18",
-   "headline": "Polri Rintis Model Nasional Pencegahan Karhutla Menuju 2027: No Haze, Less Fire",
-   "url": "https://news.detik.com/berita/d-8803616/polri-rintis-model-nasional-pencegahan-karhutla-menuju-2027-no-haze-less-fire",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T06:21:32.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.993,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "21e43af9bf0d1fbe",
-   "date": "2026-12-18",
-   "headline": "Jampidsus Tekankan Integritas dalam Pengelolaan Sumber Daya Alam",
-   "url": "https://news.detik.com/berita/d-8803607/jampidsus-tekankan-integritas-dalam-pengelolaan-sumber-daya-alam",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T06:19:03.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.994,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "12929f4b019ea295",
-   "date": "2026-12-18",
-   "headline": "Kejagung Rampungkan Grand Design Kesehatan Yustisial, Sejalan Indonesia Emas",
-   "url": "https://news.detik.com/berita/d-8803601/kejagung-rampungkan-grand-design-kesehatan-yustisial-sejalan-indonesia-emas",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T06:13:53.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "30490fec7fadd5d3",
-   "date": "2026-12-18",
-   "headline": "Isu Sudaryono Calon Mentan Mencuat, Mensesneg: Wajar",
-   "url": "https://news.detik.com/berita/d-8803596/isu-sudaryono-calon-mentan-mencuat-mensesneg-wajar",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T06:09:08.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.561,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d7b0c9d06ca6df77",
-   "date": "2026-12-18",
-   "headline": "Vinna Ledy Jadi Saksi Sidang Pemecatan Eks Kadiv Propam",
-   "url": "https://news.detik.com/berita/d-8803580/vinna-ledy-jadi-saksi-sidang-pemecatan-eks-kadiv-propam",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T06:06:40.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.986,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "tersangka",
-    29
+    31
    ],
    [
     "kasus",
@@ -10121,18 +10162,18 @@
    ],
    [
     "korupsi",
-    12
+    13
    ],
    [
     "enji",
     12
    ],
    [
-    "bos showroom",
-    10
+    "kaltim",
+    11
    ],
    [
-    "kaltim",
+    "bos showroom",
     10
    ],
    [
@@ -10144,11 +10185,11 @@
     8
    ],
    [
-    "ilegal",
+    "potret",
     7
    ],
    [
-    "makar",
+    "ilegal",
     7
    ]
   ],
@@ -10166,11 +10207,11 @@
     21
    ],
    [
-    "pramono",
-    18
+    "bupati",
+    19
    ],
    [
-    "bupati",
+    "pramono",
     18
    ],
    [
