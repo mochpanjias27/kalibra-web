@@ -839,11 +839,11 @@
   },
   {
    "date": "2026-12-20",
-   "raw": 60.8,
-   "n": 130,
-   "pos": 11,
-   "neu": 100,
-   "neg": 19,
+   "raw": 56.7,
+   "n": 141,
+   "pos": 12,
+   "neu": 107,
+   "neg": 22,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -857,14 +857,14 @@
      "neg": 0
     },
     "cnbcindonesia.com": {
-     "pos": 4,
-     "neu": 44,
-     "neg": 10
+     "pos": 5,
+     "neu": 49,
+     "neg": 11
     },
     "detik.com": {
      "pos": 5,
-     "neu": 29,
-     "neg": 9
+     "neu": 31,
+     "neg": 11
     },
     "republika.co.id": {
      "pos": 0,
@@ -873,7 +873,7 @@
     }
    },
    "foreign": 4,
-   "value": 54.4
+   "value": 53.1
   }
  ],
  "today": {
@@ -1012,23 +1012,34 @@
    "2d1c2c028e99f62c",
    "44223e221bb74f87",
    "dc15e2688c3b2700",
-   "bfe56cb42af7043b"
+   "bfe56cb42af7043b",
+   "0cd0591f58e32f22",
+   "190526a8e1668824",
+   "40ecbd7a7a867758",
+   "a15fb1e0c6d3f295",
+   "d692676be5f1e1d4",
+   "bd300f88edf92d88",
+   "490eaaf2addff702",
+   "11e3717f3dcd2a56",
+   "5b931d977730e404",
+   "3778814cd58bc980",
+   "f29ec21c747b7999"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-19T23:48:53.554Z",
-  "latest": 54.4,
+  "updatedAt": "2026-12-20T03:58:00.079Z",
+  "latest": 53.1,
   "latestDate": "2026-12-20",
-  "articlesToday": 130,
-  "newThisRun": 5,
+  "articlesToday": 141,
+  "newThisRun": 11,
   "ruleOverridesThisRun": 1,
-  "ruleOverridesToday": 16,
+  "ruleOverridesToday": 17,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 13,
-   "cnbcindonesia.com": 60,
+   "cnbcindonesia.com": 63,
    "detik.com": 40,
    "republika.co.id": 14
   },
@@ -1036,11 +1047,11 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.146,
+   "pNeg": 0.156,
    "baselineMean": 0.153,
    "baselineSd": 0.044,
-   "zNeg": -0.14,
-   "zVol": 3.34,
+   "zNeg": 0.08,
+   "zVol": 1.67,
    "baselineDays": 14,
    "priorWeight": 0.33,
    "prior": {
@@ -1057,10 +1068,176 @@
    "republika.co.id": 1
   },
   "notes": [
+   "riwayat GDELT gagal (HTTP 429)",
    "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "0cd0591f58e32f22",
+   "date": "2026-12-20",
+   "headline": "Iuran BPJS Kesehatan per 20 Desember 2026, Bakal Naik di 2027?",
+   "url": "https://www.cnbcindonesia.com/news/20261220102232-4-795725/iuran-bpjs-kesehatan-per-20-desember-2026-bakal-naik-di-2027",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-20T03:45:00.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "neutral",
+   "score": 0.683,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "190526a8e1668824",
+   "date": "2026-12-20",
+   "headline": "Catat, Ini Daerah Berpotensi Hujan-Gelombang Tinggi saat Nataru 2026",
+   "url": "https://www.cnbcindonesia.com/news/20261220101514-4-795724/catat-ini-daerah-berpotensi-hujan-gelombang-tinggi-saat-nataru-2026",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-20T03:30:00.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "neutral",
+   "score": 0.994,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "40ecbd7a7a867758",
+   "date": "2026-12-20",
+   "headline": "Anak Perkawinan Campuran Berpeluang Punya Dwi Kewarganegaraan",
+   "url": "https://www.cnbcindonesia.com/news/20261220092647-4-795704/anak-perkawinan-campuran-berpeluang-punya-dwi-kewarganegaraan",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-20T02:29:22.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "neutral",
+   "score": 0.99,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "a15fb1e0c6d3f295",
+   "date": "2026-12-20",
+   "headline": "Taruhan Presiden Bakal Ditangkap, Tentara Cuan Rp7,3 Miliar",
+   "url": "https://www.cnbcindonesia.com/news/20261220084931-4-795702/taruhan-presiden-bakal-ditangkap-tentara-cuan-rp73-miliar",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-20T02:15:00.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "negative",
+   "score": null,
+   "rule": "ditangkap",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "d692676be5f1e1d4",
+   "date": "2026-12-20",
+   "headline": "Prabowo Panggil Wapres Amran dan Para Tokoh ke Hambalang, Ada Apa?",
+   "url": "https://www.cnbcindonesia.com/news/20261220072629-4-795698/prabowo-panggil-wapres-amran-dan-para-tokoh-ke-hambalang-ada-apa",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-20T01:30:00.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "bd300f88edf92d88",
+   "date": "2026-12-20",
+   "headline": "Harga BBM Terbaru di Seluruh SPBU RI, Berlaku 20 Desember 2026",
+   "url": "https://www.cnbcindonesia.com/news/20261220065914-4-795696/harga-bbm-terbaru-di-seluruh-spbu-ri-berlaku-20-desember-2026",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-20T00:40:00.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "neutral",
+   "score": 0.985,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "490eaaf2addff702",
+   "date": "2026-12-20",
+   "headline": "Jurus Fenomenal Anak Presiden Selamatkan Rupiah, Begini Hasilnya",
+   "url": "https://www.cnbcindonesia.com/market/20261220082515-17-795701/jurus-fenomenal-anak-presiden-selamatkan-rupiah-begini-hasilnya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-20T02:00:00.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "positive",
+   "score": 0.896,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "11e3717f3dcd2a56",
+   "date": "2026-12-20",
+   "headline": "Kapolri Tekankan Disiplin dan Kesiapan Perwira Remaja Akpol Layani Masyarakat",
+   "url": "https://news.detik.com/berita/d-8805887/kapolri-tekankan-disiplin-dan-kesiapan-perwira-remaja-akpol-layani-masyarakat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-20T03:50:28.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "neutral",
+   "score": 0.994,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5b931d977730e404",
+   "date": "2026-12-20",
+   "headline": "Babak Baru Kasus Bos Showroom Tewas, Enji Tersangka Senpi Ilegal",
+   "url": "https://news.detik.com/berita/d-8805827/babak-baru-kasus-bos-showroom-tewas-enji-tersangka-senpi-ilegal",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-20T03:07:58.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "negative",
+   "score": 0.718,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "3778814cd58bc980",
+   "date": "2026-12-20",
+   "headline": "Lampu Hijau Pemerintah untuk Dwi-kewarganegaraan Anak WNI Kawin Campur",
+   "url": "https://news.detik.com/berita/d-8805762/lampu-hijau-pemerintah-untuk-dwi-kewarganegaraan-anak-wni-kawin-campur",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-20T01:24:11.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "neutral",
+   "score": 0.996,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f29ec21c747b7999",
+   "date": "2026-12-20",
+   "headline": "Bos PPI Nilai Aneh Jika Pilpres Hanya Pilih Presiden: Kerja 2 Kali",
+   "url": "https://news.detik.com/berita/d-8805712/bos-ppi-nilai-aneh-jika-pilpres-hanya-pilih-presiden-kerja-2-kali",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-20T00:20:23.000Z",
+   "collected": "2026-12-20T03:58:00.079Z",
+   "label": "negative",
+   "score": 0.6,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
   {
    "id": "1aa2b9bd9de6e921",
    "date": "2026-12-20",
@@ -9895,198 +10072,33 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "f51354a5b0f51070",
-   "date": "2026-12-18",
-   "headline": "MKMK Nyatakan 9 Hakim yang Adili Gugatan Terkait Ijazah Gibran Tak Langgar Etik",
-   "url": "https://news.detik.com/berita/d-8802601/mkmk-nyatakan-9-hakim-yang-adili-gugatan-terkait-ijazah-gibran-tak-langgar-etik",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-17T10:02:28.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "negative",
-   "score": null,
-   "rule": "gugatan",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "c5d6053aea2131b3",
-   "date": "2026-12-18",
-   "headline": "Menjaga Kepercayaan Makan Bergizi Gratis",
-   "url": "https://news.detik.com/berita/d-8802579/menjaga-kepercayaan-makan-bergizi-gratis",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-17T09:53:55.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "positive",
-   "score": 0.991,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "88ed0edc22f22ccb",
-   "date": "2026-12-18",
-   "headline": "Anggota DPR yang Diviralkan Main Judi Buka Suara, Sebut Video Lama",
-   "url": "https://news.detik.com/berita/d-8802556/anggota-dpr-yang-diviralkan-main-judi-buka-suara-sebut-video-lama",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-17T09:44:18.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.986,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "5b4bfcaaad0c4b47",
-   "date": "2026-12-18",
-   "headline": "Perkuat Penegakan Hukum, Bareskrim Teken 12 Kerja Sama Lintas Sektor",
-   "url": "https://news.detik.com/berita/d-8802491/perkuat-penegakan-hukum-bareskrim-teken-12-kerja-sama-lintas-sektor",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-17T09:22:32.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.92,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "b487f7696a06232a",
-   "date": "2026-12-18",
-   "headline": "Komisi II DPR Kaji Wacana Syarat Capres-Caleg Minimal S1",
-   "url": "https://news.detik.com/berita/d-8802461/komisi-ii-dpr-kaji-wacana-syarat-capres-caleg-minimal-s1",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-17T09:13:13.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "c100eb21b842521b",
-   "date": "2026-12-18",
-   "headline": "Ini Tokoh Terpopuler untuk Pilkada Jateng Menurut Survei Parameter Politik",
-   "url": "https://news.republika.co.id/berita/se8ten409/ini-tokoh-terpopuler-untuk-pilkada-jateng-menurut-survei-parameter-politik",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T10:35:11.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.962,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "cc7daebed9e5f23a",
-   "date": "2026-12-18",
-   "headline": "PKB Akui Anies Masih Tertinggi di Survei",
-   "url": "https://news.republika.co.id/berita/se8ta1377/pkb-akui-anies-masih-tertinggi-di-survei",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T10:32:25.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.98,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "660836fdb1c4bcc5",
-   "date": "2026-12-18",
-   "headline": "Beberapa Orang Mengaku Keluarga Saksi dari Partai Demokrat Mengamuk di Gedung MK",
-   "url": "https://news.republika.co.id/berita/se8t4l409/beberapa-orang-mengaku-keluarga-saksi-dari-partai-demokrat-mengamuk-di-gedung-mk",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T10:29:09.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.57,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e09ab36e5e4678b7",
-   "date": "2026-12-18",
-   "headline": "PKB Bidik Marzuki Mustamar untuk Diusung Nyagub di Pilkada Jatim",
-   "url": "https://news.republika.co.id/berita/se8qr1377/pkb-bidik-marzuki-mustamar-untuk-diusung-nyagub-di-pilkada-jatim",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T09:37:49.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.993,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8ce12201470fef2e",
-   "date": "2026-12-18",
-   "headline": "Dibuntuti Densus 88, Jampidsus Febrie Adriansyah Akhirnya Angkat Bicara",
-   "url": "https://news.republika.co.id/berita/se8n9r377/dibuntuti-densus-88-jampidsus-febrie-adriansyah-akhirnya-angkat-bicara",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T08:22:39.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.994,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "531c8545e67579ac",
-   "date": "2026-12-18",
-   "headline": "PKB Komunikasi dengan Anies Baswedan Bahas Pilkada Jakarta",
-   "url": "https://news.republika.co.id/berita/se8kfl377/pkb-komunikasi-dengan-anies-baswedan-bahas-pilkada-jakarta",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T07:21:21.000Z",
-   "collected": "2026-12-17T20:59:04.815Z",
-   "label": "neutral",
-   "score": 0.948,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "tersangka",
-    28
-   ],
-   [
-    "kasus",
-    15
+    29
    ],
    [
     "bos",
-    15
+    17
+   ],
+   [
+    "kasus",
+    16
    ],
    [
     "bos showroom",
-    13
+    14
    ],
    [
     "enji",
-    13
+    14
    ],
    [
     "tewas",
-    11
+    12
    ],
    [
     "korupsi",
@@ -10094,7 +10106,7 @@
    ],
    [
     "showroom tewas",
-    8
+    9
    ],
    [
     "tetapkan",
@@ -10124,18 +10136,14 @@
    ],
    [
     "prabowo",
-    23
+    24
    ],
    [
     "naik",
-    22
+    23
    ],
    [
     "bupati",
-    20
-   ],
-   [
-    "dpr",
     20
    ],
    [
@@ -10143,11 +10151,15 @@
     19
    ],
    [
-    "danantara",
+    "dpr",
+    18
+   ],
+   [
+    "pemerintah",
     17
    ],
    [
-    "pilkada",
+    "danantara",
     17
    ],
    [
@@ -10155,12 +10167,12 @@
     17
    ],
    [
-    "pemerintah",
+    "kota",
     16
    ],
    [
-    "kota",
-    16
+    "bupati satria",
+    15
    ]
   ],
   "positive": [
@@ -10205,15 +10217,15 @@
     4
    ],
    [
-    "pulihkan",
+    "presiden",
     4
    ],
    [
-    "prabowo",
+    "pulihkan",
     4
    ]
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-19T20:57:54.076Z"
+ "gdeltBackfillAt": "2026-12-20T03:58:00.079Z"
 }
