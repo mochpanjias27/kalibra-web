@@ -877,11 +877,11 @@
   },
   {
    "date": "2026-12-21",
-   "raw": 68.1,
-   "n": 146,
-   "pos": 8,
-   "neu": 114,
-   "neg": 24,
+   "raw": 64,
+   "n": 156,
+   "pos": 9,
+   "neu": 120,
+   "neg": 27,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -895,14 +895,14 @@
      "neg": 0
     },
     "cnbcindonesia.com": {
-     "pos": 5,
-     "neu": 44,
-     "neg": 12
+     "pos": 6,
+     "neu": 47,
+     "neg": 13
     },
     "detik.com": {
      "pos": 1,
-     "neu": 34,
-     "neg": 8
+     "neu": 37,
+     "neg": 10
     },
     "republika.co.id": {
      "pos": 0,
@@ -935,8 +935,8 @@
      "neg": 0
     }
    },
-   "foreign": 7,
-   "value": 56.6
+   "foreign": 8,
+   "value": 55.3
   }
  ],
  "today": {
@@ -1094,23 +1094,34 @@
    "0455a2f2a8d0e29b",
    "a23a20d1d22b206a",
    "32813a4ea69db71b",
-   "f3ec88d08f641eae"
+   "f3ec88d08f641eae",
+   "a489beb2f88eb578",
+   "c3dad059ff286169",
+   "6fe97c11721fd357",
+   "caa034e3483ae377",
+   "484834047472dbf1",
+   "495c79a2458e49fc",
+   "10177856a0af77d7",
+   "6af8b080809bac94",
+   "36d366db4371d361",
+   "8306b87b79c0c4d3",
+   "d321f76c209f6d0c"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-20T23:09:15.526Z",
-  "latest": 56.6,
+  "updatedAt": "2026-12-21T02:29:27.163Z",
+  "latest": 55.3,
   "latestDate": "2026-12-21",
-  "articlesToday": 146,
-  "newThisRun": 19,
-  "ruleOverridesThisRun": 2,
-  "ruleOverridesToday": 18,
+  "articlesToday": 156,
+  "newThisRun": 11,
+  "ruleOverridesThisRun": 4,
+  "ruleOverridesToday": 22,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 15,
+   "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 13,
-   "cnbcindonesia.com": 65,
+   "cnbcindonesia.com": 61,
    "detik.com": 40,
    "republika.co.id": 14
   },
@@ -1118,11 +1129,11 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.164,
+   "pNeg": 0.173,
    "baselineMean": 0.153,
    "baselineSd": 0.043,
-   "zNeg": 0.26,
-   "zVol": 4.42,
+   "zNeg": 0.46,
+   "zVol": 2.82,
    "baselineDays": 15,
    "priorWeight": 0.32,
    "prior": {
@@ -1130,7 +1141,7 @@
     "pNegSd": 0.06
    }
   },
-  "foreignToday": 7,
+  "foreignToday": 8,
   "ceremonialSkipped": {
    "antaranews.com": 1,
    "tempo.co": 8,
@@ -1138,9 +1149,177 @@
    "detik.com": 0,
    "republika.co.id": 1
   },
-  "notes": []
+  "notes": [
+   "riwayat GDELT gagal (HTTP 429)",
+   "GDELT gagal (HTTP 429)"
+  ]
  },
  "items": [
+  {
+   "id": "a489beb2f88eb578",
+   "date": "2026-12-21",
+   "headline": "Geger! Senat AS Gagal Sahkan UU Pertahanan, Militer di Ujung Tanduk",
+   "url": "https://www.cnbcindonesia.com/news/20261221075733-4-795836/geger-senat-as-gagal-sahkan-uu-pertahanan-militer-di-ujung-tanduk",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-21T02:15:00.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "negative",
+   "score": 0.978,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "luar"
+  },
+  {
+   "id": "c3dad059ff286169",
+   "date": "2026-12-21",
+   "headline": "Hati-Hati Warga RI! Ada Potensi Siaga Cuaca Ekstrem di Libur Nataru",
+   "url": "https://www.cnbcindonesia.com/news/20261221074731-4-795832/hati-hati-warga-ri-ada-potensi-siaga-cuaca-ekstrem-di-libur-nataru",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-21T02:10:58.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "neutral",
+   "score": 0.979,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "6fe97c11721fd357",
+   "date": "2026-12-21",
+   "headline": "Harga BBM Pertalite Bakal Naik di 2027? Ini Kata Bahlil dan Pertamina",
+   "url": "https://www.cnbcindonesia.com/news/20261221080140-4-795838/harga-bbm-pertalite-bakal-naik-di-2027-ini-kata-bahlil-pertamina",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-21T01:45:02.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "neutral",
+   "score": 0.986,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "caa034e3483ae377",
+   "date": "2026-12-21",
+   "headline": "RI Berhasil Tekan Tarif AS dari 32% Jadi Maksimal 18%, Ini Detailnya",
+   "url": "https://www.cnbcindonesia.com/news/20261221072009-4-795828/ri-berhasil-tekan-tarif-as-dari-32-jadi-maksimal-18-ini-detailnya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-21T01:30:09.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "positive",
+   "score": null,
+   "rule": "berhasil",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "484834047472dbf1",
+   "date": "2026-12-21",
+   "headline": "Pemerintah Mulai Cairkan Bansos Digital April 2027, Penerima Bertambah",
+   "url": "https://www.cnbcindonesia.com/news/20261221054102-4-795800/pemerintah-mulai-cairkan-bansos-digital-april-2027-penerima-bertambah",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-20T23:40:00.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "495c79a2458e49fc",
+   "date": "2026-12-21",
+   "headline": "Bos NET89 Divonis 15 Tahun, Ini Peran Para Pengendali dan Exchanger",
+   "url": "https://www.cnbcindonesia.com/market/20261221062044-17-795807/bos-net89-divonis-15-tahun-ini-peran-para-pengendali-dan-exchanger",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-21T00:35:01.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "negative",
+   "score": null,
+   "rule": "divonis",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "10177856a0af77d7",
+   "date": "2026-12-21",
+   "headline": "Pikap Angkut 12 Motor Pajak Mati di Bogor, Asal-usul Diselidiki",
+   "url": "https://news.detik.com/berita/d-8806831/pikap-angkut-12-motor-pajak-mati-di-bogor-asal-usul-diselidiki",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-21T01:44:40.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "neutral",
+   "score": 0.949,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "6af8b080809bac94",
+   "date": "2026-12-21",
+   "headline": "Respons Sekjen Sarmuji soal Bendahara Golkar Kaltim Tersangka Tender Alkes",
+   "url": "https://news.detik.com/berita/d-8806806/respons-sekjen-sarmuji-soal-bendahara-golkar-kaltim-tersangka-tender-alkes",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-21T01:03:20.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "36d366db4371d361",
+   "date": "2026-12-21",
+   "headline": "Ragam Komentar Politisi soal Usulan Caleg Minimal Sarjana",
+   "url": "https://news.detik.com/berita/d-8806760/ragam-komentar-politisi-soal-usulan-caleg-minimal-sarjana",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-21T00:01:06.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "neutral",
+   "score": 0.987,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8306b87b79c0c4d3",
+   "date": "2026-12-21",
+   "headline": "5 Fakta Korupsi Alkes yang Jerat Adik Gubernur Kaltim Jadi Tersangka",
+   "url": "https://news.detik.com/berita/d-8806758/5-fakta-korupsi-alkes-yang-jerat-adik-gubernur-kaltim-jadi-tersangka",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-20T23:45:12.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "negative",
+   "score": null,
+   "rule": "korupsi, tersangka",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "d321f76c209f6d0c",
+   "date": "2026-12-21",
+   "headline": "Mardani PKS Usul Wacana Caleg Minimal S1 Ada 2 Opsi, Diatur di RUU Pemilu",
+   "url": "https://news.detik.com/berita/d-8806754/mardani-pks-usul-wacana-caleg-minimal-s1-ada-2-opsi-diatur-di-ruu-pemilu",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-20T23:15:27.000Z",
+   "collected": "2026-12-21T02:29:27.163Z",
+   "label": "neutral",
+   "score": 0.968,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "e2d2decef8a76431",
    "date": "2026-12-21",
@@ -9975,178 +10154,13 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "ba0e5fe1ef104516",
-   "date": "2026-12-18",
-   "headline": "Zulhas Sebut Pengolahan Sampah Jadi Listrik di Bantar Gebang Rampung 2028",
-   "url": "https://news.detik.com/berita/d-8804087/zulhas-sebut-pengolahan-sampah-jadi-listrik-di-bantar-gebang-rampung-2028",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T09:57:00.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.974,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "6ae3211d360d3c8c",
-   "date": "2026-12-18",
-   "headline": "Tito Apresiasi Gotong Royong Kementerian PU-TNI/Polri Pulihkan Tanah Datar",
-   "url": "https://news.detik.com/berita/d-8804051/tito-apresiasi-gotong-royong-kementerian-pu-tni-polri-pulihkan-tanah-datar",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T09:50:20.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "positive",
-   "score": null,
-   "rule": "apresiasi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "6973a49fd0df12a4",
-   "date": "2026-12-18",
-   "headline": "Pramono Kaji Bangun Flyover dan Pelebaran Jalan Atasi Macet di Mampang",
-   "url": "https://news.detik.com/berita/d-8804048/pramono-kaji-bangun-flyover-dan-pelebaran-jalan-atasi-macet-di-mampang",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T09:35:45.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.995,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "1757b4f388418dc0",
-   "date": "2026-12-18",
-   "headline": "Enji Diperiksa Polisi Terkait Bos Showroom Mobil Tewas Luka Tembak di Depok",
-   "url": "https://news.detik.com/berita/d-8804047/enji-diperiksa-polisi-terkait-bos-showroom-mobil-tewas-luka-tembak-di-depok",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T09:34:37.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "negative",
-   "score": null,
-   "rule": "diperiksa, tewas",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "2e4bc7d0bc1579a1",
-   "date": "2026-12-18",
-   "headline": "Legislator PKS Puji Kapolri Jenderal Suyudi Pecat Anggota Bermasalah",
-   "url": "https://news.detik.com/berita/d-8804022/legislator-pks-puji-kapolri-jenderal-suyudi-pecat-anggota-bermasalah",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T09:18:51.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.991,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "a5d34cbc8bcf9683",
-   "date": "2026-12-18",
-   "headline": "Anggaran MBG Disesuaikan, BGN Alihkan Rp 20,35 Triliun",
-   "url": "https://news.detik.com/berita/d-8804007/anggaran-mbg-disesuaikan-bgn-alihkan-rp-20-35-triliun",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T09:11:02.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.856,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "751c3b18b0d233b5",
-   "date": "2026-12-18",
-   "headline": "Polisi Ungkap Kronologi Bos Showroom Tewas Luka Tembak di Rumah Enji",
-   "url": "https://news.detik.com/berita/d-8804000/polisi-ungkap-kronologi-bos-showroom-tewas-luka-tembak-di-rumah-enji",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T09:07:03.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "negative",
-   "score": null,
-   "rule": "tewas",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "cc3a328d905a0556",
-   "date": "2026-12-18",
-   "headline": "Lewat Jumat Keliling, Polisi Tangkap Maling-Penadah Sound 7 Masjid Mojokerto",
-   "url": "https://news.detik.com/berita/d-8803997/lewat-jumat-keliling-polisi-tangkap-maling-penadah-sound-7-masjid-mojokerto",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T09:06:14.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.92,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "5b3f710aba428f75",
-   "date": "2026-12-18",
-   "headline": "Viral Prajurit Tolak Penempatan di Papua, Komisi I DPR Minta TNI Evaluasi",
-   "url": "https://news.detik.com/berita/d-8803996/viral-prajurit-tolak-penempatan-di-papua-komisi-i-dpr-minta-tni-evaluasi",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T09:05:51.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "negative",
-   "score": null,
-   "rule": "tolak",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "5490d3afa639dc59",
-   "date": "2026-12-18",
-   "headline": "Poliran Polres Jakut, 12 Warga Bekerja di Perusahaan Marunda",
-   "url": "https://news.detik.com/berita/d-8803974/poliran-polres-jakut-12-warga-bekerja-di-perusahaan-marunda",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T08:59:51.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8713e0ad209264e9",
-   "date": "2026-12-18",
-   "headline": "Bea Cukai Ungkap Penindakan Narkotika di 4 Jalur, Sita Barang Bukti 5,3 Ton",
-   "url": "https://news.detik.com/berita/d-8803953/bea-cukai-ungkap-penindakan-narkotika-di-4-jalur-sita-barang-bukti-5-3-ton",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-18T08:50:04.000Z",
-   "collected": "2026-12-18T12:08:56.130Z",
-   "label": "neutral",
-   "score": 0.98,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "tersangka",
-    31
+    33
    ],
    [
     "kasus",
@@ -10154,6 +10168,10 @@
    ],
    [
     "bos",
+    15
+   ],
+   [
+    "korupsi",
     14
    ],
    [
@@ -10161,16 +10179,12 @@
     13
    ],
    [
-    "korupsi",
+    "kaltim",
     13
    ],
    [
     "enji",
     12
-   ],
-   [
-    "kaltim",
-    11
    ],
    [
     "bos showroom",
@@ -10182,14 +10196,14 @@
    ],
    [
     "adik gubernur",
-    8
+    9
    ],
    [
-    "potret",
-    7
+    "alkes",
+    9
    ],
    [
-    "ilegal",
+    "gubernur kaltim",
     7
    ]
   ],
@@ -10223,6 +10237,10 @@
     17
    ],
    [
+    "bogor",
+    16
+   ],
+   [
     "bahas",
     16
    ],
@@ -10236,10 +10254,6 @@
    ],
    [
     "danantara",
-    15
-   ],
-   [
-    "kapolri",
     15
    ]
   ],
@@ -10295,5 +10309,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-20T19:50:20.645Z"
+ "gdeltBackfillAt": "2026-12-21T02:29:27.163Z"
 }
