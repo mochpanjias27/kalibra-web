@@ -950,11 +950,11 @@
   },
   {
    "date": "2026-12-22",
-   "raw": 61,
-   "n": 157,
-   "pos": 11,
-   "neu": 127,
-   "neg": 19,
+   "raw": 57.6,
+   "n": 169,
+   "pos": 12,
+   "neu": 135,
+   "neg": 22,
    "source": "live",
    "bySource": {
     "jpnn.com": {
@@ -1034,13 +1034,13 @@
     },
     "cnbcindonesia.com": {
      "pos": 5,
-     "neu": 46,
-     "neg": 9
+     "neu": 51,
+     "neg": 10
     },
     "detik.com": {
-     "pos": 3,
-     "neu": 30,
-     "neg": 7
+     "pos": 4,
+     "neu": 33,
+     "neg": 9
     },
     "republika.co.id": {
      "pos": 0,
@@ -1048,8 +1048,8 @@
      "neg": 0
     }
    },
-   "foreign": 2,
-   "value": 55.4
+   "foreign": 3,
+   "value": 54.4
   }
  ],
  "today": {
@@ -1213,23 +1213,36 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "f9573a94d1f44484",
+   "5e782f86b05fdf27",
+   "cc1a96e907d8e176",
+   "835155fa7f698186",
+   "95114c1610051416",
+   "86562a6174bc8075",
+   "8729205e2cc75261",
+   "f9c13bfec634a4b3",
+   "95f6e50c6ade18ed",
+   "a980730e5ea8917a",
+   "6461ad184197a1d8",
+   "256c5a00f4ffd311",
+   "d4c8218508ea03cb"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-21T19:42:17.265Z",
-  "latest": 55.4,
+  "updatedAt": "2026-12-22T01:59:27.903Z",
+  "latest": 54.4,
   "latestDate": "2026-12-22",
-  "articlesToday": 157,
-  "newThisRun": 159,
-  "ruleOverridesThisRun": 18,
-  "ruleOverridesToday": 18,
+  "articlesToday": 169,
+  "newThisRun": 13,
+  "ruleOverridesThisRun": 3,
+  "ruleOverridesToday": 21,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 29,
+   "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 13,
-   "cnbcindonesia.com": 61,
+   "cnbcindonesia.com": 60,
    "detik.com": 40,
    "republika.co.id": 14
   },
@@ -1237,11 +1250,11 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.121,
+   "pNeg": 0.13,
    "baselineMean": 0.154,
    "baselineSd": 0.042,
-   "zNeg": -0.78,
-   "zVol": 4.87,
+   "zNeg": -0.56,
+   "zVol": 3.41,
    "baselineDays": 16,
    "priorWeight": 0.3,
    "prior": {
@@ -1249,7 +1262,7 @@
     "pNegSd": 0.06
    }
   },
-  "foreignToday": 2,
+  "foreignToday": 3,
   "ceremonialSkipped": {
    "antaranews.com": 1,
    "tempo.co": 8,
@@ -1258,10 +1271,206 @@
    "republika.co.id": 1
   },
   "notes": [
-   "riwayat GDELT gagal (HTTP 429)"
+   "riwayat GDELT gagal (HTTP 429)",
+   "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "f9573a94d1f44484",
+   "date": "2026-12-22",
+   "headline": "Airlangga, Menkeu, Bos BI dan OJK Menghadap Prabowo, Ini Isi Rapatnya",
+   "url": "https://www.cnbcindonesia.com/news/20261222073407-4-796190/airlangga-menkeu-bos-bi-ojk-menghadap-prabowo-ini-isi-rapatnya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-22T01:45:09.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5e782f86b05fdf27",
+   "date": "2026-12-22",
+   "headline": "Pemerintah Perlonggar Operasional Truk Selama Nataru, Ini Jadwalnya",
+   "url": "https://www.cnbcindonesia.com/news/20261222072350-4-796187/pemerintah-perlonggar-operasional-truk-selama-nataru-ini-jadwalnya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-22T01:25:00.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "cc1a96e907d8e176",
+   "date": "2026-12-22",
+   "headline": "Animo Pelamar Tinggi, BKN Tambah Waktu Pendaftaran CPNS 2026",
+   "url": "https://www.cnbcindonesia.com/news/20261222061232-4-796174/animo-pelamar-tinggi-bkn-tambah-waktu-pendaftaran-cpns-2026",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-22T00:25:33.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "835155fa7f698186",
+   "date": "2026-12-22",
+   "headline": "Hakim Terbitkan Surat Penangkapan Mantan Presiden, Kasusnya Ngeri",
+   "url": "https://www.cnbcindonesia.com/news/20261222061952-4-796177/hakim-terbitkan-surat-penangkapan-mantan-presiden-kasusnya-ngeri",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-21T23:30:00.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "negative",
+   "score": null,
+   "rule": "penangkapan",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "95114c1610051416",
+   "date": "2026-12-22",
+   "headline": "Malaysia Memanas! Pemerintah Terguncang, Anwar Ibrahim Rombak Kabinet",
+   "url": "https://www.cnbcindonesia.com/news/20261222053024-4-796167/malaysia-memanas-pemerintah-terguncang-anwar-ibrahim-rombak-kabinet",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-21T22:33:28.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "neutral",
+   "score": 0.988,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "luar"
+  },
+  {
+   "id": "86562a6174bc8075",
+   "date": "2026-12-22",
+   "headline": "OJK Ingatkan Bank, Tanggung Jawab Siber Tak Bisa Dilempar ke Vendor",
+   "url": "https://www.cnbcindonesia.com/market/20261222071603-17-796189/ojk-ingatkan-bank-tanggung-jawab-siber-tak-bisa-dilempar-ke-vendor",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-22T01:50:36.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "neutral",
+   "score": 0.944,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8729205e2cc75261",
+   "date": "2026-12-22",
+   "headline": "Saham Teknologi Masih Jadi Sorotan, Bursa Asia Bergerak Beragam",
+   "url": "https://www.cnbcindonesia.com/market/20261222080134-17-796193/saham-teknologi-masih-jadi-sorotan-bursa-asia-bergerak-beragam",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-22T01:40:34.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "neutral",
+   "score": 0.986,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f9c13bfec634a4b3",
+   "date": "2026-12-22",
+   "headline": "Pesta Kembang Api di Medan Saat Malam Tahun Baru 2027 Ditiadakan",
+   "url": "https://news.detik.com/berita/d-8808497/pesta-kembang-api-di-medan-saat-malam-tahun-baru-2027-ditiadakan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-22T01:49:04.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "neutral",
+   "score": 0.981,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "95f6e50c6ade18ed",
+   "date": "2026-12-22",
+   "headline": "Kompolnas Pelototi Kasus Tewasnya Bos Showroom, Jamin Polri Transparan",
+   "url": "https://news.detik.com/berita/d-8808485/kompolnas-pelototi-kasus-tewasnya-bos-showroom-jamin-polri-transparan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-22T01:33:49.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "neutral",
+   "score": 0.964,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "a980730e5ea8917a",
+   "date": "2026-12-22",
+   "headline": "Eks Menag Yaqut Hadapi Sidang Vonis Kasus Korupsi Haji Hari Ini",
+   "url": "https://news.detik.com/berita/d-8808474/eks-menag-yaqut-hadapi-sidang-vonis-kasus-korupsi-haji-hari-ini",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-22T01:11:16.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "negative",
+   "score": null,
+   "rule": "korupsi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "6461ad184197a1d8",
+   "date": "2026-12-22",
+   "headline": "Perkara Syarat Ijazah Gibran Berujung KPU Kena Sanksi hingga Dipecat",
+   "url": "https://news.detik.com/berita/d-8808473/perkara-syarat-ijazah-gibran-berujung-kpu-kena-sanksi-hingga-dipecat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-22T01:10:59.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "negative",
+   "score": null,
+   "rule": "sanksi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "256c5a00f4ffd311",
+   "date": "2026-12-22",
+   "headline": "Menkomdigi Ajak Orang Tua Awasi Anak dalam Penggunaan Perangkat Digital",
+   "url": "https://news.detik.com/berita/d-8808467/menkomdigi-ajak-orang-tua-awasi-anak-dalam-penggunaan-perangkat-digital",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-22T00:53:14.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "d4c8218508ea03cb",
+   "date": "2026-12-22",
+   "headline": "Buka-bukaan Kapolri atas Kritikan, Serukan Semangat Tajam ke Atas",
+   "url": "https://news.detik.com/berita/d-8808440/buka-bukaan-kapolri-atas-kritikan-serukan-semangat-tajam-ke-atas",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-22T00:08:37.000Z",
+   "collected": "2026-12-22T01:59:27.903Z",
+   "label": "positive",
+   "score": 0.784,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
   {
    "id": "1c617529248ef5a8",
    "date": "2026-12-22",
@@ -10066,212 +10275,17 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "728205f4a7c1527f",
-   "date": "2026-12-20",
-   "headline": "Terima Ketua NPC China, Ketua MPR Bahas Semangat Dasasila Bandung",
-   "url": "https://news.detik.com/berita/d-8805009/terima-ketua-npc-china-ketua-mpr-bahas-semangat-dasasila-bandung",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T07:08:45.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "neutral",
-   "score": 0.989,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "ea4e4363e6dd8a44",
-   "date": "2026-12-20",
-   "headline": "Kapolri Jenderal Suyudi Terima Tanda Kehormatan Bintang Bhayangkara Utama",
-   "url": "https://news.detik.com/berita/d-8805005/kapolri-jenderal-suyudi-terima-tanda-kehormatan-bintang-bhayangkara-utama",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T07:05:05.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "neutral",
-   "score": 0.995,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "c8486c5109ef1733",
-   "date": "2026-12-20",
-   "headline": "Andre Roside: Jalan Lingkar Utara Solok 13 Tahun Mangkrak, Dibangun Lagi Era Prabowo",
-   "url": "https://news.detik.com/berita/d-8804995/andre-roside-jalan-lingkar-utara-solok-13-tahun-mangkrak-dibangun-lagi-era-prabowo",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T06:59:12.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "neutral",
-   "score": 0.883,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "c52e084fc7c9500b",
-   "date": "2026-12-20",
-   "headline": "Jadi Tersangka Pencemaran Nama Baik, Ibu Curhat 'Gluten Free Palsu' Buka Suara",
-   "url": "https://news.detik.com/berita/d-8804982/jadi-tersangka-pencemaran-nama-baik-ibu-curhat-gluten-free-palsu-buka-suara",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T06:46:54.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "negative",
-   "score": 0.877,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "2b39f6c0c8c3ccfa",
-   "date": "2026-12-20",
-   "headline": "Mendagri Ajak Wali Nagari Manfaatkan Program Pemerintah Pusat dan Daerah",
-   "url": "https://news.detik.com/berita/d-8804973/mendagri-ajak-wali-nagari-manfaatkan-program-pemerintah-pusat-dan-daerah",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T06:32:53.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "98b20b4db6bc340b",
-   "date": "2026-12-20",
-   "headline": "Tito Puji Kolaborasi Pusat dan Daerah untuk Pulihkan Nagari di Tanah Datar",
-   "url": "https://news.detik.com/berita/d-8804971/tito-puji-kolaborasi-pusat-dan-daerah-untuk-pulihkan-nagari-di-tanah-datar",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T06:29:57.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "positive",
-   "score": 0.503,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "ae9eca41b217e29b",
-   "date": "2026-12-20",
-   "headline": "Andre Rosiade: Pembangunan Jembatan Sikabu Dimulai, Target Rampung Oktober 2027",
-   "url": "https://news.detik.com/berita/d-8804963/andre-rosiade-pembangunan-jembatan-sikabu-dimulai-target-rampung-oktober-2027",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T06:20:22.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "499373907346e0b9",
-   "date": "2026-12-20",
-   "headline": "Bupati Siak Apresiasi Gerak Cepat Pemerintah Pusat Tangani Korban Banjir",
-   "url": "https://news.detik.com/berita/d-8804962/bupati-siak-apresiasi-gerak-cepat-pemerintah-pusat-tangani-korban-banjir",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T06:18:22.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "positive",
-   "score": null,
-   "rule": "apresiasi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d8dc6b4bedafcccd",
-   "date": "2026-12-20",
-   "headline": "Mensos Pesan 7 Hal Perkuat Sekolah Rakyat: Ini Titipan Pendiri Republik",
-   "url": "https://news.detik.com/berita/d-8804957/mensos-pesan-7-hal-perkuat-sekolah-rakyat-ini-titipan-pendiri-republik",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T06:14:13.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "neutral",
-   "score": 0.992,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "2ccf4dac5e2df516",
-   "date": "2026-12-20",
-   "headline": "Ribuan Guru dan Tendik Doakan Siswa Sekolah Rakyat Banyuwangi yang Wafat",
-   "url": "https://news.detik.com/berita/d-8804951/ribuan-guru-dan-tendik-doakan-siswa-sekolah-rakyat-banyuwangi-yang-wafat",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T06:06:38.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "neutral",
-   "score": 0.992,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "4c2598167ed06cf6",
-   "date": "2026-12-20",
-   "headline": "Tak Hanya Puncak, Jalur Timur dan Barat Bogor Jadi Fokus Pengamanan Nataru",
-   "url": "https://news.detik.com/berita/d-8804942/tak-hanya-puncak-jalur-timur-dan-barat-bogor-jadi-fokus-pengamanan-nataru",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T05:58:44.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "neutral",
-   "score": 0.943,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "72147cec91bf2a12",
-   "date": "2026-12-20",
-   "headline": "Dapat Bintang Bhayangkara Utama dari Kapolri, Habiburokhman Harap Polri Makin Baik",
-   "url": "https://news.detik.com/berita/d-8804923/dapat-bintang-bhayangkara-utama-dari-kapolri-habiburokhman-harap-polri-makin-baik",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T05:33:40.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "positive",
-   "score": 0.935,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "98b56069e78a9a78",
-   "date": "2026-12-20",
-   "headline": "Kabaharkam Sampaikan Pesan Kapolri ke Warga Meranti: Jaga Jempolmu",
-   "url": "https://news.detik.com/berita/d-8804918/kabaharkam-sampaikan-pesan-kapolri-ke-warga-meranti-jaga-jempolmu",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-19T05:28:11.000Z",
-   "collected": "2026-12-19T17:32:37.459Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "tersangka",
-    29
+    28
    ],
    [
     "kasus",
-    15
+    16
    ],
    [
     "kaltim",
@@ -10279,7 +10293,7 @@
    ],
    [
     "korupsi",
-    11
+    12
    ],
    [
     "bos",
@@ -10316,16 +10330,16 @@
   ],
   "neutral": [
    [
+    "ojk",
+    38
+   ],
+   [
     "prabowo",
     37
    ],
    [
-    "ojk",
-    36
-   ],
-   [
     "polri",
-    24
+    25
    ],
    [
     "nataru",
@@ -10333,10 +10347,6 @@
    ],
    [
     "bupati",
-    19
-   ],
-   [
-    "bahas",
     19
    ],
    [
@@ -10348,26 +10358,30 @@
     18
    ],
    [
+    "kasus",
+    18
+   ],
+   [
+    "bahas",
+    18
+   ],
+   [
     "pemerintah",
     17
    ],
    [
-    "kasus",
-    17
-   ],
-   [
-    "kapolri",
-    16
-   ],
-   [
     "bupati satria",
+    15
+   ],
+   [
+    "pramono",
     15
    ]
   ],
   "positive": [
    [
     "apresiasi",
-    10
+    9
    ],
    [
     "presiden",
@@ -10416,5 +10430,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-21T19:42:17.265Z"
+ "gdeltBackfillAt": "2026-12-22T01:59:27.903Z"
 }
