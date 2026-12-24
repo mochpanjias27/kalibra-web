@@ -1211,11 +1211,11 @@
   },
   {
    "date": "2026-12-24",
-   "raw": 62.7,
-   "n": 122,
-   "pos": 6,
-   "neu": 96,
-   "neg": 20,
+   "raw": 57.8,
+   "n": 131,
+   "pos": 7,
+   "neu": 103,
+   "neg": 21,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -1230,13 +1230,13 @@
     },
     "cnbcindonesia.com": {
      "pos": 1,
-     "neu": 45,
+     "neu": 48,
      "neg": 11
     },
     "detik.com": {
-     "pos": 3,
-     "neu": 24,
-     "neg": 9
+     "pos": 4,
+     "neu": 28,
+     "neg": 10
     },
     "republika.co.id": {
      "pos": 0,
@@ -1245,7 +1245,7 @@
     }
    },
    "foreign": 10,
-   "value": 57.8
+   "value": 56.3
   }
  ],
  "today": {
@@ -1382,35 +1382,44 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "34317ef22492aba6",
+   "7f24c3364fd569f4",
+   "3c3d424aea8e5f1c",
+   "edd89d27f167e2f4",
+   "32bfd844d8aa94f0",
+   "19c14f5ee11d1b98",
+   "59b8c2bf0f8ecbc3",
+   "875d2b3a1931defe",
+   "26f70ac767ea6266"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-23T21:27:38.583Z",
-  "latest": 57.8,
+  "updatedAt": "2026-12-24T01:45:25.878Z",
+  "latest": 56.3,
   "latestDate": "2026-12-24",
-  "articlesToday": 122,
-  "newThisRun": 132,
-  "ruleOverridesThisRun": 20,
-  "ruleOverridesToday": 20,
+  "articlesToday": 131,
+  "newThisRun": 9,
+  "ruleOverridesThisRun": 1,
+  "ruleOverridesToday": 21,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 13,
    "cnbcindonesia.com": 67,
-   "detik.com": 36,
+   "detik.com": 38,
    "republika.co.id": 14
   },
   "liveDays": 19,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.164,
+   "pNeg": 0.16,
    "baselineMean": 0.154,
    "baselineSd": 0.041,
-   "zNeg": 0.24,
-   "zVol": 2.98,
+   "zNeg": 0.15,
+   "zVol": 1.83,
    "baselineDays": 18,
    "priorWeight": 0.28,
    "prior": {
@@ -1423,14 +1432,150 @@
    "antaranews.com": 1,
    "tempo.co": 8,
    "cnbcindonesia.com": 0,
-   "detik.com": 4,
+   "detik.com": 3,
    "republika.co.id": 1
   },
   "notes": [
+   "riwayat GDELT gagal (HTTP 429)",
    "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "34317ef22492aba6",
+   "date": "2026-12-24",
+   "headline": "Eks \"Ketua Kabinet\" Ngaku Ditawari Rp5,9 M per Bulan Demi Sahkan UU",
+   "url": "https://www.cnbcindonesia.com/news/20261224075538-4-796973/eks-ketua-kabinet-ngaku-ditawari-rp59-m-per-bulan-demi-sahkan-uu",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-24T01:30:00.000Z",
+   "collected": "2026-12-24T01:45:25.878Z",
+   "label": "neutral",
+   "score": 0.502,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "7f24c3364fd569f4",
+   "date": "2026-12-24",
+   "headline": "Utang Pemerintah Indonesia Tembus Rp10.000 Triliun",
+   "url": "https://www.cnbcindonesia.com/news/20261223164333-4-796878/utang-pemerintah-indonesia-tembus-rp10000-triliun",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-24T00:00:18.000Z",
+   "collected": "2026-12-24T01:45:25.878Z",
+   "label": "neutral",
+   "score": 0.989,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "3c3d424aea8e5f1c",
+   "date": "2026-12-24",
+   "headline": "Resmi, Tarif Listrik 13 Golongan Pelanggan PLN per 24 Desember 2026",
+   "url": "https://www.cnbcindonesia.com/news/20261224063506-4-796967/resmi-tarif-listrik-13-golongan-pelanggan-pln-per-24-desember-2026",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-23T23:45:00.000Z",
+   "collected": "2026-12-24T01:45:25.878Z",
+   "label": "neutral",
+   "score": 0.995,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "edd89d27f167e2f4",
+   "date": "2026-12-24",
+   "headline": "Pengamat Minta Publik Objektif Sikapi Hubungan Wapres Amran dan Haji Isam",
+   "url": "https://news.detik.com/berita/d-8811704/pengamat-minta-publik-objektif-sikapi-hubungan-wapres-amran-dan-haji-isam",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-24T01:22:04.000Z",
+   "collected": "2026-12-24T01:45:25.878Z",
+   "label": "neutral",
+   "score": 0.993,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "32bfd844d8aa94f0",
+   "date": "2026-12-24",
+   "headline": "BGN Siapkan Skema Penyelesaian 315 SPPG yang Dibangun Pakai APBN 2025",
+   "url": "https://news.detik.com/berita/d-8811700/bgn-siapkan-skema-penyelesaian-315-sppg-yang-dibangun-pakai-apbn-2025",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-24T01:13:32.000Z",
+   "collected": "2026-12-24T01:45:25.878Z",
+   "label": "neutral",
+   "score": 0.915,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "19c14f5ee11d1b98",
+   "date": "2026-12-24",
+   "headline": "Waka Komisi III DPR Apresiasi Polri Berantas Sindikat Judol: Gas Terus",
+   "url": "https://news.detik.com/berita/d-8811695/waka-komisi-iii-dpr-apresiasi-polri-berantas-sindikat-judol-gas-terus",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-24T00:59:33.000Z",
+   "collected": "2026-12-24T01:45:25.878Z",
+   "label": "positive",
+   "score": null,
+   "rule": "apresiasi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "59b8c2bf0f8ecbc3",
+   "date": "2026-12-24",
+   "headline": "Saat Menteri Boleh Libur Akhir Tahun Asal Telepon Prabowo Diangkat",
+   "url": "https://news.detik.com/berita/d-8811686/saat-menteri-boleh-libur-akhir-tahun-asal-telepon-prabowo-diangkat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-24T00:46:52.000Z",
+   "collected": "2026-12-24T01:45:25.878Z",
+   "label": "neutral",
+   "score": 0.991,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "875d2b3a1931defe",
+   "date": "2026-12-24",
+   "headline": "Anggapan Kabinet Diisi 'Banyak Orang Jokowi' Ditepis Prabowo",
+   "url": "https://news.detik.com/berita/d-8811647/anggapan-kabinet-diisi-banyak-orang-jokowi-ditepis-prabowo",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-23T23:34:19.000Z",
+   "collected": "2026-12-24T01:45:25.878Z",
+   "label": "negative",
+   "score": 0.61,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "26f70ac767ea6266",
+   "date": "2026-12-24",
+   "headline": "Libur Natal, Ganjil Genap Jakarta Ditiadakan Hari Ini dan Besok",
+   "url": "https://news.detik.com/berita/d-8811641/libur-natal-ganjil-genap-jakarta-ditiadakan-hari-ini-dan-besok",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-23T23:18:38.000Z",
+   "collected": "2026-12-24T01:45:25.878Z",
+   "label": "neutral",
+   "score": 0.963,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "0c2ca3e884e80b1c",
    "date": "2026-12-24",
@@ -10295,152 +10440,17 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "78e8f4e0a6baed1e",
-   "date": "2026-12-22",
-   "headline": "Pimpinan KPK Bicara Opsi Pilkada Lewat DPRD: Kerugian Negara Semakin Kecil",
-   "url": "https://news.detik.com/berita/d-8809817/pimpinan-kpk-bicara-opsi-pilkada-lewat-dprd-kerugian-negara-semakin-kecil",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-22T13:10:07.000Z",
-   "collected": "2026-12-22T16:31:10.106Z",
-   "label": "negative",
-   "score": null,
-   "rule": "kerugian",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "25e2cf80ae68eb0a",
-   "date": "2026-12-22",
-   "headline": "Siasat Pemilik Mobil Mewah Ketahuan KPK",
-   "url": "https://news.detik.com/berita/d-8809816/siasat-pemilik-mobil-mewah-ketahuan-kpk",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-22T13:09:19.000Z",
-   "collected": "2026-12-22T16:31:10.106Z",
-   "label": "negative",
-   "score": 0.976,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "3c3586892b6d6db3",
-   "date": "2026-12-22",
-   "headline": "Prabowo: Korupsi di BGN Kejam, Keji, dan di Luar Kemanusiaan",
-   "url": "https://news.detik.com/berita/d-8809813/prabowo-korupsi-di-bgn-kejam-keji-dan-di-luar-kemanusiaan",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-22T13:08:47.000Z",
-   "collected": "2026-12-22T16:31:10.106Z",
-   "label": "negative",
-   "score": 0.841,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "35e2e4c306abc3d8",
-   "date": "2026-12-22",
-   "headline": "Waka MPR Eddy Dorong RUU Perubahan Iklim-Energi Terbarukan Segera Disahkan",
-   "url": "https://news.detik.com/berita/d-8809781/waka-mpr-eddy-dorong-ruu-perubahan-iklim-energi-terbarukan-segera-disahkan",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-22T12:46:25.000Z",
-   "collected": "2026-12-22T16:31:10.106Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "aecac9f653a5f445",
-   "date": "2026-12-22",
-   "headline": "Prabowo Bicara Dibenci dan Disadap, Ucapkan Terima Kasih ke Kapolri Suyudi",
-   "url": "https://news.detik.com/berita/d-8809768/prabowo-bicara-dibenci-dan-disadap-ucapkan-terima-kasih-ke-kapolri-suyudi",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-22T12:36:21.000Z",
-   "collected": "2026-12-22T16:31:10.106Z",
-   "label": "neutral",
-   "score": 0.941,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "7f3fde67697223d6",
-   "date": "2026-12-22",
-   "headline": "Kejagung Geledah Rumdin Rudy Mas'ud di Kaltim hingga Kediaman di Tebet",
-   "url": "https://news.detik.com/berita/d-8809759/kejagung-geledah-rumdin-rudy-masud-di-kaltim-hingga-kediaman-di-tebet",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-22T12:27:53.000Z",
-   "collected": "2026-12-22T16:31:10.106Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "4ddc506a54f32065",
-   "date": "2026-12-22",
-   "headline": "Prabowo: Belum Sebulan Jadi Presiden, Saya Mau Disogok 1 Miliar Dolar",
-   "url": "https://news.detik.com/berita/d-8809753/prabowo-belum-sebulan-jadi-presiden-saya-mau-disogok-1-miliar-dolar",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-22T12:25:04.000Z",
-   "collected": "2026-12-22T16:31:10.106Z",
-   "label": "negative",
-   "score": 0.937,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "3456bbb45154737e",
-   "date": "2026-12-22",
-   "headline": "Kumpulkan Katim PKH Jatim, Gus Ipul Tekankan Data Akurat-Percepatan Graduasi",
-   "url": "https://news.detik.com/berita/d-8809752/kumpulkan-katim-pkh-jatim-gus-ipul-tekankan-data-akurat-percepatan-graduasi",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-22T12:25:00.000Z",
-   "collected": "2026-12-22T16:31:10.106Z",
-   "label": "neutral",
-   "score": 0.987,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d1e4e4cf19ba84a9",
-   "date": "2026-12-22",
-   "headline": "Prabowo Tak Ada Perasaan Negatif ke Listyo: Kaget Dia Mau Turunin Saya",
-   "url": "https://news.detik.com/berita/d-8809737/prabowo-tak-ada-perasaan-negatif-ke-listyo-kaget-dia-mau-turunin-saya",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-22T12:16:57.000Z",
-   "collected": "2026-12-22T16:31:10.106Z",
-   "label": "neutral",
-   "score": 0.981,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "korupsi",
-    22
+    21
    ],
    [
     "kpk",
-    15
+    13
    ],
    [
     "kasus",
@@ -10475,30 +10485,30 @@
     6
    ],
    [
-    "denda",
+    "orang",
     6
    ],
    [
-    "silva",
+    "denda",
     6
    ]
   ],
   "neutral": [
    [
     "prabowo",
-    49
+    48
    ],
    [
     "ojk",
     30
    ],
    [
-    "subsidi",
+    "menteri",
     20
    ],
    [
-    "menteri",
-    19
+    "subsidi",
+    20
    ],
    [
     "aturan",
@@ -10530,13 +10540,13 @@
    ],
    [
     "siapkan",
-    14
+    15
    ]
   ],
   "positive": [
    [
     "apresiasi",
-    6
+    7
    ],
    [
     "prabowo",
@@ -10585,5 +10595,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-23T16:22:21.924Z"
+ "gdeltBackfillAt": "2026-12-24T01:45:25.878Z"
 }
