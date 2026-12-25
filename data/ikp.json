@@ -1264,11 +1264,11 @@
   },
   {
    "date": "2026-12-25",
-   "raw": 50.1,
-   "n": 176,
-   "pos": 15,
-   "neu": 136,
-   "neg": 25,
+   "raw": 48,
+   "n": 189,
+   "pos": 16,
+   "neu": 144,
+   "neg": 29,
    "source": "live",
    "bySource": {
     "viva.co.id": {
@@ -1318,13 +1318,13 @@
     },
     "cnbcindonesia.com": {
      "pos": 5,
-     "neu": 46,
+     "neu": 49,
      "neg": 15
     },
     "detik.com": {
-     "pos": 7,
-     "neu": 45,
-     "neg": 5
+     "pos": 8,
+     "neu": 50,
+     "neg": 9
     },
     "republika.co.id": {
      "pos": 0,
@@ -1333,7 +1333,7 @@
     }
    },
    "foreign": 20,
-   "value": 53.6
+   "value": 53
   }
  ],
  "today": {
@@ -1534,35 +1534,48 @@
    "8803202b0113e725",
    "6e33665a3800273b",
    "255615d1748286e0",
-   "0501bcdc1c0f27d3"
+   "0501bcdc1c0f27d3",
+   "4dc3e951645096dd",
+   "b173948b049e9ac4",
+   "71a599ab7728ce25",
+   "0340b961572a6689",
+   "27da79d68f239656",
+   "d0c8687fe81209ab",
+   "b3ab75b478747119",
+   "80d0241265ff3ef9",
+   "2ddb9a09ee5b9fe5",
+   "e4d20b5d3f0d436a",
+   "5f2f23f79d354ebe",
+   "20843c912cdf363f",
+   "a429a6a20f991cf8"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-25T08:41:14.530Z",
-  "latest": 53.6,
+  "updatedAt": "2026-12-25T16:19:04.000Z",
+  "latest": 53,
   "latestDate": "2026-12-25",
-  "articlesToday": 176,
-  "newThisRun": 35,
-  "ruleOverridesThisRun": 4,
-  "ruleOverridesToday": 27,
+  "articlesToday": 189,
+  "newThisRun": 13,
+  "ruleOverridesThisRun": 2,
+  "ruleOverridesToday": 29,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 14,
+   "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 13,
-   "cnbcindonesia.com": 66,
-   "detik.com": 40,
+   "cnbcindonesia.com": 62,
+   "detik.com": 35,
    "republika.co.id": 14
   },
   "liveDays": 20,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.142,
+   "pNeg": 0.153,
    "baselineMean": 0.155,
    "baselineSd": 0.04,
-   "zNeg": -0.33,
-   "zVol": 0.78,
+   "zNeg": -0.04,
+   "zVol": -0.45,
    "baselineDays": 19,
    "priorWeight": 0.27,
    "prior": {
@@ -1575,14 +1588,210 @@
    "antaranews.com": 1,
    "tempo.co": 8,
    "cnbcindonesia.com": 1,
-   "detik.com": 0,
+   "detik.com": 1,
    "republika.co.id": 1
   },
   "notes": [
-   "riwayat GDELT gagal (HTTP 429)"
+   "riwayat GDELT gagal (timeline kosong (tone 0, volume 0; kunci: -))",
+   "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "4dc3e951645096dd",
+   "date": "2026-12-25",
+   "headline": "Kantor, Rumah ASN, dan Toko Terbakar di Yalimo Akan Dibangun Kembali",
+   "url": "https://www.cnbcindonesia.com/news/20261225184334-4-797229/kantor-rumah-asn-dan-toko-terbakar-di-yalimo-akan-dibangun-kembali",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-25T14:20:00.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "neutral",
+   "score": 0.986,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "b173948b049e9ac4",
+   "date": "2026-12-25",
+   "headline": "Gempar Listyo Sigit Cs Lakukan Penyadapan dan Makar Terhadap Prabowo",
+   "url": "https://www.cnbcindonesia.com/news/20261224210611-4-797119/gempar-listyo-sigit-cs-lakukan-penyadapan-dan-makar-terhadap-prabowo",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-25T14:00:00.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "neutral",
+   "score": 0.844,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "71a599ab7728ce25",
+   "date": "2026-12-25",
+   "headline": "DJP Umumkan e-Faktur Web Tak Bisa Diakses 26 Desember, Ini Jadwalnya",
+   "url": "https://www.cnbcindonesia.com/news/20261225163512-4-797221/djp-umumkan-e-faktur-web-tak-bisa-diakses-26-desember-ini-jadwalnya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-25T13:30:12.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "neutral",
+   "score": 0.984,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "0340b961572a6689",
+   "date": "2026-12-25",
+   "headline": "Penyiram Air Keras di Tangerang Berkali-kali Menguntit Sebelum Bunuh Korban",
+   "url": "https://news.detik.com/berita/d-8814019/penyiram-air-keras-di-tangerang-berkali-kali-menguntit-sebelum-bunuh-korban",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T15:56:03.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "negative",
+   "score": 0.989,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "27da79d68f239656",
+   "date": "2026-12-25",
+   "headline": "Motif Mantan Pacar Siram Air Keras ke Remaja di Tangerang hingga Tewas",
+   "url": "https://news.detik.com/berita/d-8813942/motif-mantan-pacar-siram-air-keras-ke-remaja-di-tangerang-hingga-tewas",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T14:31:48.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "negative",
+   "score": 0.926,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "d0c8687fe81209ab",
+   "date": "2026-12-25",
+   "headline": "Ngakunya Bisa Urus Perkara Ternyata Cuma KPK Gadungan",
+   "url": "https://news.detik.com/berita/d-8813939/ngakunya-bisa-urus-perkara-ternyata-cuma-kpk-gadungan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T14:17:04.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "negative",
+   "score": 0.995,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "b3ab75b478747119",
+   "date": "2026-12-25",
+   "headline": "Gus Ipul Takziah ke Keluarga Siswa Sekolah Rakyat yang Tewas Tenggelam",
+   "url": "https://news.detik.com/berita/d-8813929/gus-ipul-takziah-ke-keluarga-siswa-sekolah-rakyat-yang-tewas-tenggelam",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T14:00:06.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tewas",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "80d0241265ff3ef9",
+   "date": "2026-12-25",
+   "headline": "Polisi dan TNI Amankan Pelaksanaan Misa Natal di Tambora Jakbar",
+   "url": "https://news.detik.com/berita/d-8813871/polisi-dan-tni-amankan-pelaksanaan-misa-natal-di-tambora-jakbar",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T12:57:33.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "neutral",
+   "score": 0.996,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2ddb9a09ee5b9fe5",
+   "date": "2026-12-25",
+   "headline": "Novita Gerindra Minta Semua Instansi Satu Komando Kawal Keselamatan Nataru",
+   "url": "https://news.detik.com/berita/d-8813781/novita-gerindra-minta-semua-instansi-satu-komando-kawal-keselamatan-nataru",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T11:22:55.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "e4d20b5d3f0d436a",
+   "date": "2026-12-25",
+   "headline": "Korban Lain Penyiraman Air Keras di Tangerang Alami Luka Bakar",
+   "url": "https://news.detik.com/berita/d-8813688/korban-lain-penyiraman-air-keras-di-tangerang-alami-luka-bakar",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T09:59:34.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "neutral",
+   "score": 0.928,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5f2f23f79d354ebe",
+   "date": "2026-12-25",
+   "headline": "Legislator PKB Angkat Topi Kapolri Bongkar Judol: Hukum Berat!",
+   "url": "https://news.detik.com/berita/d-8813637/legislator-pkb-angkat-topi-kapolri-bongkar-judol-hukum-berat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T09:28:34.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "neutral",
+   "score": 0.965,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "20843c912cdf363f",
+   "date": "2026-12-25",
+   "headline": "3 Jurus Pemerintah Perkuat Sektor Perikanan Lewat KNMP hingga 2029",
+   "url": "https://news.detik.com/berita/d-8813616/3-jurus-pemerintah-perkuat-sektor-perikanan-lewat-knmp-hingga-2029",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T09:09:18.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "neutral",
+   "score": 0.971,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "a429a6a20f991cf8",
+   "date": "2026-12-25",
+   "headline": "Legislator PAN Apresiasi Kapolri Berantas Judol: Luar Biasa, Kado Akhir Tahun",
+   "url": "https://news.detik.com/berita/d-8813567/legislator-pan-apresiasi-kapolri-berantas-judol-luar-biasa-kado-akhir-tahun",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T08:44:08.000Z",
+   "collected": "2026-12-25T16:19:04.000Z",
+   "label": "positive",
+   "score": null,
+   "rule": "apresiasi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "baeb8dd9aa58a3c0",
    "date": "2026-12-25",
@@ -10387,201 +10596,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "19815a8fe08158c7",
-   "date": "2026-12-23",
-   "headline": "Hari Ibu , Dirut BEI sebut pentingnya literasi keuangan bagi perempuan",
-   "url": "https://www.antaranews.com/berita/5932403/hari-ibu-dirut-bei-sebut-pentingnya-literasi-keuangan-bagi-perempuan",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "293576fc99796d4b",
-   "date": "2026-12-23",
-   "headline": "Irjen Dedy Murti , Jenderal Peraih Bhayangkara Nararya Terjerat Makar",
-   "url": "https://www.liputan6.com/news/read/8358377/irjen-dedy-murti-jenderal-peraih-bhayangkara-nararya-terjerat-makar",
-   "source": "liputan6.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "83bb7a314b2271e9",
-   "date": "2026-12-23",
-   "headline": "Polri Kerahkan 145 . 841 Personel Gabungan Amankan Nataru 2026 / 2027",
-   "url": "https://www.beritasatu.com/nasional/3050393/polri-kerahkan-145841-personel-gabungan-amankan-nataru-20262027",
-   "source": "beritasatu.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "dfd504df32bf4c11",
-   "date": "2026-12-23",
-   "headline": "Gunung Ibu erupsi , kolom abu capai 400 meter",
-   "url": "https://www.antaranews.com/berita/5932379/gunung-ibu-erupsi-kolom-abu-capai-400-meter",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "add95087aa0e66f1",
-   "date": "2026-12-23",
-   "headline": "NTT targetkan 1 . 000 desa jadi pusat pertumbuhan ekonomi baru pada 2027",
-   "url": "https://www.antaranews.com/berita/5932352/ntt-targetkan-1000-desa-jadi-pusat-pertumbuhan-ekonomi-baru-pada-2027",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "09baf2d6bad64ba8",
-   "date": "2026-12-23",
-   "headline": "Aturan Baru Pidana Mati , Jarak Tembak Eksekusi Ditetapkan 3 - 5 Meter",
-   "url": "https://www.beritasatu.com/nasional/3050407/aturan-baru-pidana-mati-jarak-tembak-eksekusi-ditetapkan-3-5-meter",
-   "source": "beritasatu.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e9c865c1d2270e3f",
-   "date": "2026-12-23",
-   "headline": "PM Greenland akui siap hadapi skenario penculikan AS seperti Maduro",
-   "url": "https://www.antaranews.com/berita/5932361/pm-greenland-akui-siap-hadapi-skenario-penculikan-as-seperti-maduro",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.991,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "5b7f1eee67df8824",
-   "date": "2026-12-23",
-   "headline": "23 Instansi Pusat yang Resmi Perpanjang Pendaftaran CPNS 2026",
-   "url": "https://www.beritasatu.com/nasional/3050403/23-instansi-pusat-yang-resmi-perpanjang-pendaftaran-cpns-2026",
-   "source": "beritasatu.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "892c20ca1cc889c4",
-   "date": "2026-12-23",
-   "headline": "3 Orang Tewas Usai Gudang PBB di Gaza Ditembaki Israel",
-   "url": "https://www.liputan6.com/global/read/8358340/3-orang-tewas-usai-gudang-pbb-di-gaza-ditembaki-israel",
-   "source": "liputan6.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "negative",
-   "score": null,
-   "rule": "tewas",
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "0da5d721318a239c",
-   "date": "2026-12-23",
-   "headline": "Deretan Hoaks Pembagian Bantuan Catut Amran Sulaiman , Simak Daftarnya",
-   "url": "https://www.liputan6.com/cek-fakta/read/8358325/deretan-hoaks-pembagian-bantuan-catut-amran-sulaiman-simak-daftarnya",
-   "source": "liputan6.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "14d81ae3c4a1c407",
-   "date": "2026-12-23",
-   "headline": "Anggota DPD harap 2027 jadi momentum perkuat fondasi ekonomi",
-   "url": "https://www.antaranews.com/berita/5932370/anggota-dpd-harap-2027-jadi-momentum-perkuat-fondasi-ekonomi",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "b50b4b771131627c",
-   "date": "2026-12-23",
-   "headline": "Siagakan Lebih dari 69 . 000 Personel dan 5 . 550 SPKLU , PLN Siap Kawal Kelistrikan serta Mobilitas Nataru",
-   "url": "https://www.beritasatu.com/ekonomi/3050411/siagakan-lebih-dari-69000-personel-dan-5550-spklu-pln-siap-kawal-kelistrikan-serta-mobilitas-nataru",
-   "source": "beritasatu.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.995,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "545a05e2c1e767ef",
-   "date": "2026-12-23",
-   "headline": "Destinasi wisata di Jakarta harus perketat keselamatan pengunjung",
-   "url": "https://www.antaranews.com/berita/5932343/destinasi-wisata-di-jakarta-harus-perketat-keselamatan-pengunjung",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-22T06:30:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -10619,11 +10633,11 @@
     8
    ],
    [
-    "dunia",
-    7
+    "kpk",
+    8
    ],
    [
-    "kpk",
+    "dunia",
     7
    ],
    [
@@ -10638,15 +10652,15 @@
   "neutral": [
    [
     "prabowo",
-    35
+    36
    ],
    [
     "natal",
-    33
+    34
    ],
    [
     "polri",
-    25
+    24
    ],
    [
     "ojk",
@@ -10654,22 +10668,22 @@
    ],
    [
     "pemerintah",
-    21
+    22
    ],
    [
     "nataru",
-    21
+    20
    ],
    [
     "perkuat",
     19
    ],
    [
-    "siapkan",
-    17
+    "judol",
+    18
    ],
    [
-    "judol",
+    "siapkan",
     17
    ],
    [
@@ -10688,19 +10702,19 @@
   "positive": [
    [
     "apresiasi",
-    17
+    18
    ],
    [
     "judol",
-    12
+    13
+   ],
+   [
+    "berantas",
+    9
    ],
    [
     "polri",
     9
-   ],
-   [
-    "berantas",
-    8
    ],
    [
     "apresiasi polri",
@@ -10711,8 +10725,16 @@
     6
    ],
    [
+    "kapolri",
+    6
+   ],
+   [
     "prabowo",
     6
+   ],
+   [
+    "berantas judol",
+    5
    ],
    [
     "polri berantas",
@@ -10723,19 +10745,11 @@
     5
    ],
    [
-    "kapolri",
-    5
-   ],
-   [
-    "berantas judol",
-    4
-   ],
-   [
     "sesuai",
     4
    ]
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-25T08:41:14.530Z"
+ "gdeltBackfillAt": "2026-12-25T16:19:04.000Z"
 }
