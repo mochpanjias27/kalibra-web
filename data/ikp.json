@@ -1264,10 +1264,10 @@
   },
   {
    "date": "2026-12-25",
-   "raw": 57.5,
-   "n": 139,
-   "pos": 12,
-   "neu": 109,
+   "raw": 52.2,
+   "n": 143,
+   "pos": 13,
+   "neu": 112,
    "neg": 18,
    "source": "live",
    "bySource": {
@@ -1318,12 +1318,12 @@
     },
     "cnbcindonesia.com": {
      "pos": 4,
-     "neu": 35,
+     "neu": 37,
      "neg": 12
     },
     "detik.com": {
-     "pos": 5,
-     "neu": 29,
+     "pos": 6,
+     "neu": 30,
      "neg": 1
     },
     "republika.co.id": {
@@ -1333,7 +1333,7 @@
     }
    },
    "foreign": 18,
-   "value": 55.8
+   "value": 54.3
   }
  ],
  "today": {
@@ -1495,35 +1495,39 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "3cd4c678b067ebe7",
+   "14bf828d0ec0936a",
+   "ba1a34a5c5f9639e",
+   "c72dcfa039ae4669"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-24T21:05:32.598Z",
-  "latest": 55.8,
+  "updatedAt": "2026-12-25T01:35:20.503Z",
+  "latest": 54.3,
   "latestDate": "2026-12-25",
-  "articlesToday": 139,
-  "newThisRun": 157,
-  "ruleOverridesThisRun": 22,
-  "ruleOverridesToday": 22,
+  "articlesToday": 143,
+  "newThisRun": 4,
+  "ruleOverridesThisRun": 1,
+  "ruleOverridesToday": 23,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 29,
+   "gdelt": 14,
    "antaranews.com": 2,
    "tempo.co": 13,
    "cnbcindonesia.com": 63,
-   "detik.com": 36,
+   "detik.com": 35,
    "republika.co.id": 14
   },
   "liveDays": 20,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.129,
+   "pNeg": 0.126,
    "baselineMean": 0.155,
    "baselineSd": 0.04,
-   "zNeg": -0.64,
-   "zVol": 3.58,
+   "zNeg": -0.73,
+   "zVol": 2.31,
    "baselineDays": 19,
    "priorWeight": 0.27,
    "prior": {
@@ -1539,9 +1543,71 @@
    "detik.com": 0,
    "republika.co.id": 1
   },
-  "notes": []
+  "notes": [
+   "riwayat GDELT gagal (HTTP 429)"
+  ]
  },
  "items": [
+  {
+   "id": "3cd4c678b067ebe7",
+   "date": "2026-12-25",
+   "headline": "Jakarta Bebas Ganjil Genap Saat Natal dan Tahun Baru, Catat Tanggalnya",
+   "url": "https://www.cnbcindonesia.com/news/20261225044921-4-797123/jakarta-bebas-ganjil-genap-saat-natal-tahun-baru-catat-tanggalnya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-25T01:30:00.000Z",
+   "collected": "2026-12-25T01:35:20.503Z",
+   "label": "neutral",
+   "score": 0.987,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "14bf828d0ec0936a",
+   "date": "2026-12-25",
+   "headline": "2 Menteri Keuangan RI di 2026: Purbaya Lengser, Suahasil Naik",
+   "url": "https://www.cnbcindonesia.com/news/20261225071346-4-797136/2-menteri-keuangan-ri-di-2026-purbaya-lengser-suahasil-naik",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-25T00:00:00.000Z",
+   "collected": "2026-12-25T01:35:20.503Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ba1a34a5c5f9639e",
+   "date": "2026-12-25",
+   "headline": "Puan Ucapkan Selamat Natal dan Tahun Baru, Ajak Perkuat Kepedulian Bangsa",
+   "url": "https://news.detik.com/berita/d-8813020/puan-ucapkan-selamat-natal-dan-tahun-baru-ajak-perkuat-kepedulian-bangsa",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T00:40:32.000Z",
+   "collected": "2026-12-25T01:35:20.503Z",
+   "label": "neutral",
+   "score": 0.842,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "c72dcfa039ae4669",
+   "date": "2026-12-25",
+   "headline": "IPW Apresiasi Polri Bongkar Sindikat Judol dan Pinjol Ilegal",
+   "url": "https://news.detik.com/berita/d-8812987/ipw-apresiasi-polri-bongkar-sindikat-judol-dan-pinjol-ilegal",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-24T22:10:48.000Z",
+   "collected": "2026-12-25T01:35:20.503Z",
+   "label": "positive",
+   "score": null,
+   "rule": "apresiasi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "66ae81097fa8feb2",
    "date": "2026-12-25",
@@ -10481,73 +10547,13 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "2bc625d667090c13",
-   "date": "2026-12-23",
-   "headline": "KPK Yakin Gus Yaqut Bakal Divonis Bersalah di Kasus Korupsi Kuota Haji",
-   "url": "https://www.jpnn.com/news/kpk-yakin-gus-yaqut-bakal-divonis-bersalah-di-kasus-korupsi-kuota-haji",
-   "source": "jpnn.com",
-   "via": "gdelt",
-   "published": "2026-12-22T01:15:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "negative",
-   "score": null,
-   "rule": "divonis, korupsi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "948d9f147c09fc66",
-   "date": "2026-12-23",
-   "headline": "Bupati Kembang Buka Suara Blokade Truk di Gilimanuk , Singgung Usulan ke AHY",
-   "url": "https://bali.jpnn.com/bali-terkini/46399/bupati-kembang-buka-suara-blokade-truk-di-gilimanuk-singgung-usulan-ke-ahy",
-   "source": "bali.jpnn.com",
-   "via": "gdelt",
-   "published": "2026-12-22T01:15:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "56161e75beb2cf20",
-   "date": "2026-12-23",
-   "headline": "Daftar libur nasional dan cuti bersama 2027 , simak dan tandai",
-   "url": "https://www.antaranews.com/berita/5931974/daftar-libur-nasional-dan-cuti-bersama-2027-simak-dan-tandai",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-22T01:15:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "33f7ac03b99c98be",
-   "date": "2026-12-23",
-   "headline": "Harga Rights Issue GIAA Lebih Mahal dari Pasar , Siapa Sebenarnya yang Diuntungkan ? ",
-   "url": "https://insight.kontan.co.id/news/harga-rights-issue-giaa-lebih-mahal-dari-pasar-siapa-sebenarnya-yang-diuntungkan",
-   "source": "insight.kontan.co.id",
-   "via": "gdelt",
-   "published": "2026-12-22T01:15:00Z",
-   "collected": "2026-12-22T21:50:18.923Z",
-   "label": "negative",
-   "score": 0.992,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "korupsi",
-    17
+    16
    ],
    [
     "ojk",
@@ -10558,15 +10564,15 @@
     11
    ],
    [
-    "kasus",
-    10
-   ],
-   [
     "sekuritas",
     9
    ],
    [
     "denda",
+    9
+   ],
+   [
+    "kasus",
     9
    ],
    [
@@ -10582,15 +10588,15 @@
     7
    ],
    [
-    "kpk",
-    7
-   ],
-   [
     "orang",
     6
    ],
    [
     "silva",
+    6
+   ],
+   [
+    "kpk",
     6
    ]
   ],
@@ -10601,7 +10607,7 @@
    ],
    [
     "natal",
-    25
+    27
    ],
    [
     "ojk",
@@ -10621,7 +10627,7 @@
    ],
    [
     "perkuat",
-    17
+    18
    ],
    [
     "kasus",
@@ -10647,11 +10653,11 @@
   "positive": [
    [
     "apresiasi",
-    14
+    15
    ],
    [
     "judol",
-    10
+    11
    ],
    [
     "berantas",
@@ -10659,22 +10665,22 @@
    ],
    [
     "polri",
-    7
+    8
+   ],
+   [
+    "apresiasi polri",
+    6
+   ],
+   [
+    "sindikat judol",
+    6
    ],
    [
     "prabowo",
     6
    ],
    [
-    "apresiasi polri",
-    5
-   ],
-   [
     "polri berantas",
-    5
-   ],
-   [
-    "sindikat judol",
     5
    ],
    [
@@ -10696,5 +10702,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-24T15:51:30.158Z"
+ "gdeltBackfillAt": "2026-12-25T01:35:20.503Z"
 }
