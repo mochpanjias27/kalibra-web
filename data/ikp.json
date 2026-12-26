@@ -1337,11 +1337,11 @@
   },
   {
    "date": "2026-12-26",
-   "raw": 54.5,
-   "n": 174,
+   "raw": 51.9,
+   "n": 192,
    "pos": 15,
-   "neu": 131,
-   "neg": 28,
+   "neu": 145,
+   "neg": 32,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -1401,12 +1401,12 @@
     },
     "cnbcindonesia.com": {
      "pos": 4,
-     "neu": 34,
-     "neg": 17
+     "neu": 39,
+     "neg": 21
     },
     "detik.com": {
      "pos": 5,
-     "neu": 35,
+     "neu": 44,
      "neg": 9
     },
     "republika.co.id": {
@@ -1416,7 +1416,7 @@
     }
    },
    "foreign": 16,
-   "value": 53.4
+   "value": 52.6
   }
  ],
  "today": {
@@ -1611,35 +1611,53 @@
    "8545ef81e6a5f980",
    "8e37c150e555dd3d",
    "45bc301ff6b0475f",
-   "5e945ac7a55b630e"
+   "5e945ac7a55b630e",
+   "48407150780966ef",
+   "0342853ca3554357",
+   "7ec1ffcca4f4e474",
+   "b40567e45323e081",
+   "9599e606e1fbc886",
+   "9f094cf3d6b994e7",
+   "561affba5e583e51",
+   "5ca42a248412ef10",
+   "5070e8ae368871c4",
+   "84880961d1d3b3c0",
+   "ba08977f8bb634e6",
+   "9461594e46eec46f",
+   "7d70fc93ae2bfeab",
+   "59089aadfe610289",
+   "b8298b4a1f254d21",
+   "838ac647aad954cc",
+   "e7f4da4c5a6eda7d",
+   "034c91bef2d9c6b3"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-26T08:16:46.335Z",
-  "latest": 53.4,
+  "updatedAt": "2026-12-26T15:06:02.590Z",
+  "latest": 52.6,
   "latestDate": "2026-12-26",
-  "articlesToday": 174,
-  "newThisRun": 15,
-  "ruleOverridesThisRun": 2,
-  "ruleOverridesToday": 25,
+  "articlesToday": 192,
+  "newThisRun": 18,
+  "ruleOverridesThisRun": 3,
+  "ruleOverridesToday": 28,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 13,
-   "cnbcindonesia.com": 55,
-   "detik.com": 26,
+   "cnbcindonesia.com": 49,
+   "detik.com": 29,
    "republika.co.id": 14
   },
   "liveDays": 21,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.161,
+   "pNeg": 0.167,
    "baselineMean": 0.155,
    "baselineSd": 0.039,
-   "zNeg": 0.15,
-   "zVol": 0.9,
+   "zNeg": 0.29,
+   "zVol": -0.16,
    "baselineDays": 20,
    "priorWeight": 0.26,
    "prior": {
@@ -1652,7 +1670,7 @@
    "antaranews.com": 1,
    "tempo.co": 8,
    "cnbcindonesia.com": 1,
-   "detik.com": 1,
+   "detik.com": 0,
    "republika.co.id": 1
   },
   "notes": [
@@ -1661,6 +1679,276 @@
   ]
  },
  "items": [
+  {
+   "id": "48407150780966ef",
+   "date": "2026-12-26",
+   "headline": "Mantan Gubernur Bank Sentral Ditahan Kejaksaan, Diduga Korupsi Rp14 T",
+   "url": "https://www.cnbcindonesia.com/news/20261226053927-4-797267/mantan-gubernur-bank-sentral-ditahan-kejaksaan-diduga-korupsi-rp14-t",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T15:00:00.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "negative",
+   "score": null,
+   "rule": "ditahan, korupsi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "0342853ca3554357",
+   "date": "2026-12-26",
+   "headline": "KPK Tetapkan Eks Menag Gus Yaqut Sebagai Tersangka Korupsi Kuota Haji!",
+   "url": "https://www.cnbcindonesia.com/news/20261226050154-4-797264/kpk-tetapkan-eks-menag-gus-yaqut-sebagai-tersangka-korupsi-kuota-haji",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T14:00:00.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka, korupsi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "7ec1ffcca4f4e474",
+   "date": "2026-12-26",
+   "headline": "Gebrakan Bahlil di Awal Tahun: Pangkas Produksi Batu Bara-Nikel RI",
+   "url": "https://www.cnbcindonesia.com/news/20261226080330-4-797283/gebrakan-bahlil-di-awal-tahun-pangkas-produksi-batu-bara-nikel-ri",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T13:00:01.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.976,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "b40567e45323e081",
+   "date": "2026-12-26",
+   "headline": "Ada Putusan Baru MK Soal Impor Pangan, Ini Respons Bos Pengusaha",
+   "url": "https://www.cnbcindonesia.com/news/20261226130908-4-797311/ada-putusan-baru-mk-soal-impor-pangan-ini-respons-bos-pengusaha",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T12:15:08.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.993,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "9599e606e1fbc886",
+   "date": "2026-12-26",
+   "headline": "Istana Bantah Kabar Prabowo Akan Pidato dan Buka Konser BTS di GBK",
+   "url": "https://www.cnbcindonesia.com/news/20261226183246-4-797401/istana-bantah-kabar-prabowo-akan-pidato-dan-buka-konser-bts-di-gbk",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T11:35:05.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "9f094cf3d6b994e7",
+   "date": "2026-12-26",
+   "headline": "Video: Ekonomi Kelas Menengah Tertekan, Pemerintah Punya Strategi Ini!",
+   "url": "https://www.cnbcindonesia.com/news/20261217160048-8-795143/video-ekonomi-kelas-menengah-tertekan-pemerintah-punya-strategi-ini",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T11:00:03.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "negative",
+   "score": 0.715,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "561affba5e583e51",
+   "date": "2026-12-26",
+   "headline": "Pemerintah Resmi Tawarkan 5 Proyek Tol Baru ke Investor, Ini Daftarnya",
+   "url": "https://www.cnbcindonesia.com/news/20261226125220-4-797308/pemerintah-resmi-tawarkan-5-proyek-tol-baru-ke-investor-ini-daftarnya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T10:15:00.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.984,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5ca42a248412ef10",
+   "date": "2026-12-26",
+   "headline": "Serangan Siber AI ke Bank Merajalela, Warga Ramai-Ramai Tarik Tunai",
+   "url": "https://www.cnbcindonesia.com/market/20261226181409-17-797392/serangan-siber-ai-ke-bank-merajalela-warga-ramai-ramai-tarik-tunai",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T11:52:00.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.98,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5070e8ae368871c4",
+   "date": "2026-12-26",
+   "headline": "Peristiwa Besar Pasar Modal 2026, 5 Petinggi BEI-OJK Mundur Serentak",
+   "url": "https://www.cnbcindonesia.com/market/20261226010118-17-797262/peristiwa-besar-pasar-modal-2026-5-petinggi-bei-ojk-mundur-serentak",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T09:00:01.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "negative",
+   "score": null,
+   "rule": "mundur",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "84880961d1d3b3c0",
+   "date": "2026-12-26",
+   "headline": "Bos NET89 Sembunyikan Aset Vila Uluwatu di Balik Kepemilikan PT",
+   "url": "https://news.detik.com/berita/d-8814923/bos-net89-sembunyikan-aset-vila-uluwatu-di-balik-kepemilikan-pt",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T14:03:50.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ba08977f8bb634e6",
+   "date": "2026-12-26",
+   "headline": "Prabowo Terima 20 Akademisi ITB hingga UI di Hambalang, Diskusi Isu Ekonomi",
+   "url": "https://news.detik.com/berita/d-8814890/prabowo-terima-20-akademisi-itb-hingga-ui-di-hambalang-diskusi-isu-ekonomi",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T13:23:36.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.993,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "9461594e46eec46f",
+   "date": "2026-12-26",
+   "headline": "Mensos Dorong Tenaga Kependidikan Sekolah Rakyat Jadi Kompas Moral Siswa",
+   "url": "https://news.detik.com/berita/d-8814858/mensos-dorong-tenaga-kependidikan-sekolah-rakyat-jadi-kompas-moral-siswa",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T12:57:28.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.984,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "7d70fc93ae2bfeab",
+   "date": "2026-12-26",
+   "headline": "Andre Rosiade Kirim 500 Sembako   Uang bagi Korban Puting Beliung Pessel",
+   "url": "https://news.detik.com/berita/d-8814753/andre-rosiade-kirim-500-sembako-uang-bagi-korban-puting-beliung-pessel",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T10:56:40.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "59089aadfe610289",
+   "date": "2026-12-26",
+   "headline": "Polri Beri Pengamanan Lalin Berlapis di Sekitar GBK Jelang Konser BTS",
+   "url": "https://news.detik.com/berita/d-8814721/polri-beri-pengamanan-lalin-berlapis-di-sekitar-gbk-jelang-konser-bts",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T10:30:44.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.99,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "b8298b4a1f254d21",
+   "date": "2026-12-26",
+   "headline": "153 Pilot dan Pramugari di Soetta Dites Urine, 5 Orang Positif Narkoba",
+   "url": "https://news.detik.com/berita/d-8814652/153-pilot-dan-pramugari-di-soetta-dites-urine-5-orang-positif-narkoba",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T09:58:26.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.978,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "838ac647aad954cc",
+   "date": "2026-12-26",
+   "headline": "Kakorlantas Prediksi Puncak Arus Balik Libur Natal Besok 27 Desember 2026",
+   "url": "https://news.detik.com/berita/d-8814639/kakorlantas-prediksi-puncak-arus-balik-libur-natal-besok-27-desember-2026",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T09:37:19.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "e7f4da4c5a6eda7d",
+   "date": "2026-12-26",
+   "headline": "Tamsil Linrung Sebut Amran Tak Akan Maju Bersaing dengan Prabowo di 2029",
+   "url": "https://news.detik.com/berita/d-8814589/tamsil-linrung-sebut-amran-tak-akan-maju-bersaing-dengan-prabowo-di-2029",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T08:42:14.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.942,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "034c91bef2d9c6b3",
+   "date": "2026-12-26",
+   "headline": "Legislator PKS Apresiasi Kerja Polri Sikat Judol: Ancam Masa Depan Rakyat",
+   "url": "https://news.detik.com/berita/d-8814577/legislator-pks-apresiasi-kerja-polri-sikat-judol-ancam-masa-depan-rakyat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T08:36:33.000Z",
+   "collected": "2026-12-26T15:06:02.590Z",
+   "label": "neutral",
+   "score": 0.985,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "f554ddf5e3f2abe2",
    "date": "2026-12-26",
@@ -10390,276 +10678,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "8f849e17860888b6",
-   "date": "2026-12-24",
-   "headline": "Le Minerale Raih Pengakuan atas Keberhasilan Pengelolaan Sampah dari KLH",
-   "url": "https://news.detik.com/berita/d-8811295/le-minerale-raih-pengakuan-atas-keberhasilan-pengelolaan-sampah-dari-klh",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T11:23:06.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "positive",
-   "score": 0.949,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "efcb011d67060c6d",
-   "date": "2026-12-24",
-   "headline": "Legislator Timbang Usul Koruptor Cukup Didenda, Singgung Hattrick Tersangka",
-   "url": "https://news.detik.com/berita/d-8811226/legislator-timbang-usul-koruptor-cukup-didenda-singgung-hattrick-tersangka",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T10:47:38.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "negative",
-   "score": null,
-   "rule": "tersangka",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "2b0f8aa125b766ba",
-   "date": "2026-12-24",
-   "headline": "Sambil Melotot, Bupati Sitaro Terdakwa Korupsi Cekcok dan Dorong Jaksa",
-   "url": "https://news.detik.com/berita/d-8811221/sambil-melotot-bupati-sitaro-terdakwa-korupsi-cekcok-dan-dorong-jaksa",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T10:44:03.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "negative",
-   "score": null,
-   "rule": "korupsi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d35a498796788719",
-   "date": "2026-12-24",
-   "headline": "Perkara Carry Over Numpuk Jadi Alasan KPK Tak Banyak Usut Kasus Baru",
-   "url": "https://news.detik.com/berita/d-8811178/perkara-carry-over-numpuk-jadi-alasan-kpk-tak-banyak-usut-kasus-baru",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T10:21:36.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.985,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "a6cde3fbe8854fd2",
-   "date": "2026-12-24",
-   "headline": "Kejagung Pastikan Tak Abaikan 6 Korban Lain di Kasus Pembunuhan Silva",
-   "url": "https://news.detik.com/berita/d-8811096/kejagung-pastikan-tak-abaikan-6-korban-lain-di-kasus-pembunuhan-silva",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T09:43:01.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "negative",
-   "score": null,
-   "rule": "pembunuhan",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "09f041ae6d400e8f",
-   "date": "2026-12-24",
-   "headline": "MAKI Kritik Waka KPK soal Koruptor Cukup Didenda Berlipat: Pemikiran Aneh",
-   "url": "https://news.detik.com/berita/d-8811073/maki-kritik-waka-kpk-soal-koruptor-cukup-didenda-berlipat-pemikiran-aneh",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T09:32:03.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "negative",
-   "score": 0.761,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "23ff7bc76352ec88",
-   "date": "2026-12-24",
-   "headline": "Soal Salinan Dakwaan Kasus Silva, Kejagung Bicara Perlindungan Identitas Anak",
-   "url": "https://news.detik.com/berita/d-8811071/soal-salinan-dakwaan-kasus-silva-kejagung-bicara-perlindungan-identitas-anak",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T09:31:38.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "negative",
-   "score": null,
-   "rule": "dakwaan",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "65b5faca4973c77d",
-   "date": "2026-12-24",
-   "headline": "Imigrasi Palembang Perkuat Pengawasan Kapal Asing di Perairan Sungai Musi",
-   "url": "https://news.detik.com/berita/d-8811067/imigrasi-palembang-perkuat-pengawasan-kapal-asing-di-perairan-sungai-musi",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T09:29:11.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e6c50688b201c068",
-   "date": "2026-12-24",
-   "headline": "Sidang Pembunuhan Silva Digelar Tertutup, Kejagung: Kewenangan Majelis Hakim",
-   "url": "https://news.detik.com/berita/d-8811057/sidang-pembunuhan-silva-digelar-tertutup-kejagung-kewenangan-majelis-hakim",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T09:27:55.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "negative",
-   "score": null,
-   "rule": "pembunuhan",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "085705f28ee3e996",
-   "date": "2026-12-24",
-   "headline": "103 Orang di Lebak Jadi Tersangka Kasus Narkoba Sepanjang 2026",
-   "url": "https://news.detik.com/berita/d-8810986/103-orang-di-lebak-jadi-tersangka-kasus-narkoba-sepanjang-2026",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T08:48:52.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "negative",
-   "score": null,
-   "rule": "tersangka",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "c22c09fb62db8510",
-   "date": "2026-12-24",
-   "headline": "Andra Soni Minta Warga Cilegon Sama-sama Jaga PSU yang Telah Dibangun",
-   "url": "https://news.detik.com/berita/d-8810980/andra-soni-minta-warga-cilegon-sama-sama-jaga-psu-yang-telah-dibangun",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T08:44:02.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.99,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "3aa6a53af33294d9",
-   "date": "2026-12-24",
-   "headline": "Kumpulkan Katim PKH Se-Jatim, Gus Ipul Tekankan Akurasi Data dan Graduasi",
-   "url": "https://news.detik.com/berita/d-8810873/kumpulkan-katim-pkh-se-jatim-gus-ipul-tekankan-akurasi-data-dan-graduasi",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T08:20:37.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.98,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "7d9f2def927300fb",
-   "date": "2026-12-24",
-   "headline": "10 Jaksa Ditunjuk Pelototi Berkas Kasus Senjata Api Ilegal Enji",
-   "url": "https://news.detik.com/berita/d-8810910/10-jaksa-ditunjuk-pelototi-berkas-kasus-senjata-api-ilegal-enji",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T08:16:03.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "f5ae508852bf334f",
-   "date": "2026-12-24",
-   "headline": "Rudy Mas'ud Tak Hadiri Panggilan Kejagung Terkait Kasus Korupsi Adiknya",
-   "url": "https://news.detik.com/berita/d-8810884/rudy-masud-tak-hadiri-panggilan-kejagung-terkait-kasus-korupsi-adiknya",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T08:01:41.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "negative",
-   "score": null,
-   "rule": "korupsi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "9628ff9da36808c8",
-   "date": "2026-12-24",
-   "headline": "Kejagung Sita Dokumen dari Rumah Gubernur Kaltim Rudy Mas'ud",
-   "url": "https://news.detik.com/berita/d-8810879/kejagung-sita-dokumen-dari-rumah-gubernur-kaltim-rudy-masud",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T08:00:18.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "9cec3aebf6dc3fc8",
-   "date": "2026-12-24",
-   "headline": "Pemkab Bantul Terbitkan Izin Ibadah Gereja GMS Selama 2 Tahun, Ini Alasannya",
-   "url": "https://news.detik.com/berita/d-8810874/pemkab-bantul-terbitkan-izin-ibadah-gereja-gms-selama-2-tahun-ini-alasannya",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T07:57:09.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.943,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "84f06369c273a49f",
-   "date": "2026-12-24",
-   "headline": "Gus Ipul Apresiasi Ribuan Relawan yang Bantu Akses Perlinsos Digital",
-   "url": "https://news.detik.com/berita/d-8810866/gus-ipul-apresiasi-ribuan-relawan-yang-bantu-akses-perlinsos-digital",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T07:53:49.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "positive",
-   "score": null,
-   "rule": "apresiasi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "adc0510fa8732f42",
-   "date": "2026-12-24",
-   "headline": "Waka KPK Usul Koruptor Cukup Denda, Anggota DPR: Kesannya Keadilan Bisa Dibeli",
-   "url": "https://news.detik.com/berita/d-8810781/waka-kpk-usul-koruptor-cukup-denda-anggota-dpr-kesannya-keadilan-bisa-dibeli",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T07:15:31.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.966,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -10674,7 +10692,7 @@
    ],
    [
     "tersangka",
-    10
+    9
    ],
    [
     "sekuritas",
@@ -10697,61 +10715,61 @@
     7
    ],
    [
-    "kasus",
-    7
-   ],
-   [
     "tangerang",
-    6
-   ],
-   [
-    "orang",
     6
    ],
    [
     "dunia",
     6
+   ],
+   [
+    "kpk",
+    6
+   ],
+   [
+    "pelanggaran",
+    5
    ]
   ],
   "neutral": [
    [
     "natal",
-    53
+    54
+   ],
+   [
+    "polri",
+    27
+   ],
+   [
+    "prabowo",
+    26
    ],
    [
     "ojk",
     26
    ],
    [
-    "polri",
-    25
+    "pemerintah",
+    24
    ],
    [
     "nataru",
     24
    ],
    [
-    "pemerintah",
-    23
-   ],
-   [
-    "prabowo",
-    23
-   ],
-   [
     "perkuat",
-    22
+    21
    ],
    [
     "bank",
+    21
+   ],
+   [
+    "judol",
     20
    ],
    [
     "jakarta",
-    19
-   ],
-   [
-    "judol",
     19
    ],
    [
@@ -10766,7 +10784,7 @@
   "positive": [
    [
     "apresiasi",
-    23
+    22
    ],
    [
     "judol",
@@ -10815,5 +10833,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-26T08:16:46.335Z"
+ "gdeltBackfillAt": "2026-12-26T15:06:02.590Z"
 }
