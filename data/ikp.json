@@ -1337,11 +1337,11 @@
   },
   {
    "date": "2026-12-26",
-   "raw": 66.1,
-   "n": 155,
-   "pos": 13,
-   "neu": 117,
-   "neg": 25,
+   "raw": 61.9,
+   "n": 159,
+   "pos": 14,
+   "neu": 119,
+   "neg": 26,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -1402,11 +1402,11 @@
     "cnbcindonesia.com": {
      "pos": 4,
      "neu": 33,
-     "neg": 15
+     "neg": 16
     },
     "detik.com": {
-     "pos": 3,
-     "neu": 22,
+     "pos": 4,
+     "neu": 24,
      "neg": 8
     },
     "republika.co.id": {
@@ -1416,7 +1416,7 @@
     }
    },
    "foreign": 16,
-   "value": 56.8
+   "value": 55.6
   }
  ],
  "today": {
@@ -1592,23 +1592,27 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "aae83a8ec4f34ade",
+   "8d40958e32a5ab12",
+   "a5b894ea390769cb",
+   "f6742dacb9232106"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-25T21:28:08.265Z",
-  "latest": 56.8,
+  "updatedAt": "2026-12-26T01:33:51.282Z",
+  "latest": 55.6,
   "latestDate": "2026-12-26",
-  "articlesToday": 155,
-  "newThisRun": 171,
-  "ruleOverridesThisRun": 22,
-  "ruleOverridesToday": 22,
+  "articlesToday": 159,
+  "newThisRun": 4,
+  "ruleOverridesThisRun": 1,
+  "ruleOverridesToday": 23,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 47,
    "antaranews.com": 2,
    "tempo.co": 13,
-   "cnbcindonesia.com": 62,
+   "cnbcindonesia.com": 59,
    "detik.com": 33,
    "republika.co.id": 14
   },
@@ -1616,11 +1620,11 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.161,
+   "pNeg": 0.164,
    "baselineMean": 0.155,
    "baselineSd": 0.039,
-   "zNeg": 0.16,
-   "zVol": 4.11,
+   "zNeg": 0.21,
+   "zVol": 2.81,
    "baselineDays": 20,
    "priorWeight": 0.26,
    "prior": {
@@ -1636,9 +1640,71 @@
    "detik.com": 1,
    "republika.co.id": 1
   },
-  "notes": []
+  "notes": [
+   "riwayat GDELT gagal (HTTP 429)"
+  ]
  },
  "items": [
+  {
+   "id": "aae83a8ec4f34ade",
+   "date": "2026-12-26",
+   "headline": "Kilas Balik Perry Mundur dari BI, Destry Kini Pegang Kendali",
+   "url": "https://www.cnbcindonesia.com/market/20261226070230-17-797277/kilas-balik-perry-mundur-dari-bi-destry-kini-pegang-kendali",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T00:05:59.000Z",
+   "collected": "2026-12-26T01:33:51.282Z",
+   "label": "negative",
+   "score": null,
+   "rule": "mundur",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8d40958e32a5ab12",
+   "date": "2026-12-26",
+   "headline": "Gus Fahrur Apresiasi Kapolri Bongkar Judol: Para Ulama Siap Dukung",
+   "url": "https://news.detik.com/berita/d-8814144/gus-fahrur-apresiasi-kapolri-bongkar-judol-para-ulama-siap-dukung",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T01:25:47.000Z",
+   "collected": "2026-12-26T01:33:51.282Z",
+   "label": "positive",
+   "score": 0.937,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "a5b894ea390769cb",
+   "date": "2026-12-26",
+   "headline": "Pelaku Penyiraman Air Keras Maut di Tangerang Siapkan Cairan di Plastik",
+   "url": "https://news.detik.com/berita/d-8814091/pelaku-penyiraman-air-keras-maut-di-tangerang-siapkan-cairan-di-plastik",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T23:28:32.000Z",
+   "collected": "2026-12-26T01:33:51.282Z",
+   "label": "neutral",
+   "score": 0.995,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f6742dacb9232106",
+   "date": "2026-12-26",
+   "headline": "Teganya Pria di Lampung Bunuh Pelajar Saat Tagih Rp 75 Ribu",
+   "url": "https://news.detik.com/berita/d-8814084/teganya-pria-di-lampung-bunuh-pelajar-saat-tagih-rp-75-ribu",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-25T22:48:06.000Z",
+   "collected": "2026-12-26T01:33:51.282Z",
+   "label": "neutral",
+   "score": 0.859,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "a333dd945e274530",
    "date": "2026-12-26",
@@ -10578,66 +10644,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "31dc269dd812d160",
-   "date": "2026-12-24",
-   "headline": "Golkar Solo Resmi Usung Sekar Tanjung di Pilkada Mendatang",
-   "url": "https://news.republika.co.id/berita/se8jqb377/golkar-solo-resmi-usung-sekar-tanjung-di-pilkada-mendatang",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T07:06:11.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.986,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "9a59f02432a35d46",
-   "date": "2026-12-24",
-   "headline": "KPU Depok: Hanya PKS yang Bisa Majukan Calon Sendiri tanpa Koalisi",
-   "url": "https://news.republika.co.id/berita/se8j2b377/kpu-depok-hanya-pks-yang-bisa-majukan-calon-sendiri-tanpa-koalisi",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T06:51:47.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e70fa566affe831b",
-   "date": "2026-12-24",
-   "headline": "Didukung PKS, Istri Eks Wali Kota Bandung Oded M Danial Maju di Pilkada Bandung",
-   "url": "https://news.republika.co.id/berita/se8i1u377/didukung-pks-istri-eks-wali-kota-bandung-oded-m-danial-maju-di-pilkada-bandung",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T06:29:54.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.89,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8a650517a422d3b7",
-   "date": "2026-12-24",
-   "headline": "Berdiskusi Intens dengan Taj Yasin, Sudaryono: Kalau Ada Jalannya, Why Not?",
-   "url": "https://news.republika.co.id/berita/se8fp6484/berdiskusi-intens-dengan-taj-yasin-sudaryono-kalau-ada-jalannya-why-not",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T05:39:06.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.991,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -10725,12 +10731,8 @@
     20
    ],
    [
-    "pilkada",
-    19
-   ],
-   [
-    "kota",
-    19
+    "siapkan",
+    18
    ],
    [
     "jakarta",
@@ -10739,16 +10741,20 @@
    [
     "bupati",
     18
+   ],
+   [
+    "kota",
+    18
    ]
   ],
   "positive": [
    [
     "apresiasi",
-    22
+    23
    ],
    [
     "judol",
-    16
+    17
    ],
    [
     "polri",
@@ -10757,6 +10763,10 @@
    [
     "berantas",
     10
+   ],
+   [
+    "kapolri",
+    8
    ],
    [
     "apresiasi polri",
@@ -10768,10 +10778,6 @@
    ],
    [
     "prabowo",
-    7
-   ],
-   [
-    "kapolri",
     7
    ],
    [
@@ -10793,5 +10799,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-25T16:19:04.000Z"
+ "gdeltBackfillAt": "2026-12-26T01:33:51.282Z"
 }
