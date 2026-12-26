@@ -1337,11 +1337,11 @@
   },
   {
    "date": "2026-12-26",
-   "raw": 61.9,
-   "n": 159,
-   "pos": 14,
-   "neu": 119,
-   "neg": 26,
+   "raw": 54.5,
+   "n": 174,
+   "pos": 15,
+   "neu": 131,
+   "neg": 28,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -1401,13 +1401,13 @@
     },
     "cnbcindonesia.com": {
      "pos": 4,
-     "neu": 33,
-     "neg": 16
+     "neu": 34,
+     "neg": 17
     },
     "detik.com": {
-     "pos": 4,
-     "neu": 24,
-     "neg": 8
+     "pos": 5,
+     "neu": 35,
+     "neg": 9
     },
     "republika.co.id": {
      "pos": 0,
@@ -1416,7 +1416,7 @@
     }
    },
    "foreign": 16,
-   "value": 55.6
+   "value": 53.4
   }
  ],
  "today": {
@@ -1596,35 +1596,50 @@
    "aae83a8ec4f34ade",
    "8d40958e32a5ab12",
    "a5b894ea390769cb",
-   "f6742dacb9232106"
+   "f6742dacb9232106",
+   "f554ddf5e3f2abe2",
+   "7e74c171a7b64c4d",
+   "ff1adb7d1986f100",
+   "fa568167596cfe68",
+   "2fc2cf8dd0ffc7ed",
+   "1b0dd083d5212879",
+   "3b5618713c80ad73",
+   "086f2f41f6501f3a",
+   "15a28b275c9fe8e6",
+   "636cbb8563617472",
+   "2a9e6db3919d61fe",
+   "8545ef81e6a5f980",
+   "8e37c150e555dd3d",
+   "45bc301ff6b0475f",
+   "5e945ac7a55b630e"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-26T01:33:51.282Z",
-  "latest": 55.6,
+  "updatedAt": "2026-12-26T08:16:46.335Z",
+  "latest": 53.4,
   "latestDate": "2026-12-26",
-  "articlesToday": 159,
-  "newThisRun": 4,
-  "ruleOverridesThisRun": 1,
-  "ruleOverridesToday": 23,
+  "articlesToday": 174,
+  "newThisRun": 15,
+  "ruleOverridesThisRun": 2,
+  "ruleOverridesToday": 25,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 47,
+   "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 13,
-   "cnbcindonesia.com": 59,
-   "detik.com": 33,
+   "cnbcindonesia.com": 55,
+   "detik.com": 26,
    "republika.co.id": 14
   },
   "liveDays": 21,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.164,
+   "pNeg": 0.161,
    "baselineMean": 0.155,
    "baselineSd": 0.039,
-   "zNeg": 0.21,
-   "zVol": 2.81,
+   "zNeg": 0.15,
+   "zVol": 0.9,
    "baselineDays": 20,
    "priorWeight": 0.26,
    "prior": {
@@ -1641,10 +1656,236 @@
    "republika.co.id": 1
   },
   "notes": [
-   "riwayat GDELT gagal (HTTP 429)"
+   "riwayat GDELT gagal (HTTP 429)",
+   "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "f554ddf5e3f2abe2",
+   "date": "2026-12-26",
+   "headline": "Pramono Restui Pesta Kembang Api Malam Tahun Baru 2027, Ini Syaratnya",
+   "url": "https://www.cnbcindonesia.com/news/20261226103259-4-797295/pramono-restui-pesta-kembang-api-malam-tahun-baru-2027-ini-syaratnya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T06:30:00.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.994,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "7e74c171a7b64c4d",
+   "date": "2026-12-26",
+   "headline": "Darurat! Paraguay Tetapkan Status Bencana Iklim Selama 120 Hari",
+   "url": "https://www.cnbcindonesia.com/news/20261225202540-7-797249/darurat-paraguay-tetapkan-status-bencana-iklim-selama-120-hari",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-26T03:30:01.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "negative",
+   "score": null,
+   "rule": "darurat",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ff1adb7d1986f100",
+   "date": "2026-12-26",
+   "headline": "Sudaryono Ajak Kiai dan Santri Banyuwangi Dukung Perbaikan MBG",
+   "url": "https://news.detik.com/berita/d-8814528/sudaryono-ajak-kiai-dan-santri-banyuwangi-dukung-perbaikan-mbg",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T07:59:22.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.658,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "fa568167596cfe68",
+   "date": "2026-12-26",
+   "headline": "Volume Kendaraan Naik, One Way Berlaku di Jalur Puncak dan Lembang",
+   "url": "https://news.detik.com/berita/d-8814522/volume-kendaraan-naik-one-way-berlaku-di-jalur-puncak-dan-lembang",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T07:52:45.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.988,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2fc2cf8dd0ffc7ed",
+   "date": "2026-12-26",
+   "headline": "Istana Tegaskan Tak Ada Rencana Presiden Prabowo Buka Konser BTS di GBK",
+   "url": "https://news.detik.com/berita/d-8814468/istana-tegaskan-tak-ada-rencana-presiden-prabowo-buka-konser-bts-di-gbk",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T07:07:44.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "1b0dd083d5212879",
+   "date": "2026-12-26",
+   "headline": "Legislator NasDem Puji Polri Sikat Jaringan Judol, Yakin Tak Akan Kalah",
+   "url": "https://news.detik.com/berita/d-8814441/legislator-nasdem-puji-polri-sikat-jaringan-judol-yakin-tak-akan-kalah",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T06:54:00.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.98,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "3b5618713c80ad73",
+   "date": "2026-12-26",
+   "headline": "Perlinsos Digital Ungkap Anomali Data Penerima Bansos",
+   "url": "https://news.detik.com/berita/d-8814399/perlinsos-digital-ungkap-anomali-data-penerima-bansos",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T06:16:15.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.994,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "086f2f41f6501f3a",
+   "date": "2026-12-26",
+   "headline": "Kala Pidato Jaksa Agung Disanjung Prabowo",
+   "url": "https://news.detik.com/berita/d-8814364/kala-pidato-jaksa-agung-disanjung-prabowo",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T05:37:23.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.734,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "15a28b275c9fe8e6",
+   "date": "2026-12-26",
+   "headline": "Kapolres dan 17 Anggota Polres Jambi Diperiksa Propam Terkait Barbuk Narkoba",
+   "url": "https://news.detik.com/berita/d-8814360/kapolres-dan-17-anggota-polres-jambi-diperiksa-propam-terkait-barbuk-narkoba",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T05:33:19.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "negative",
+   "score": null,
+   "rule": "diperiksa",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "636cbb8563617472",
+   "date": "2026-12-26",
+   "headline": "386 Ribu Kendaraan Tinggalkan Jakarta, 323 Ribu Masuk via Tol saat Natal",
+   "url": "https://news.detik.com/berita/d-8814319/386-ribu-kendaraan-tinggalkan-jakarta-323-ribu-masuk-via-tol-saat-natal",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T05:02:11.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.986,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2a9e6db3919d61fe",
+   "date": "2026-12-26",
+   "headline": "Kaleidoskop 2026: Heboh Kasus Listyo Sigit dari Penyadapan Hingga Makar",
+   "url": "https://news.detik.com/berita/d-8814307/kaleidoskop-2026-heboh-kasus-listyo-sigit-dari-penyadapan-hingga-makar",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T04:52:29.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8545ef81e6a5f980",
+   "date": "2026-12-26",
+   "headline": "Libur Natal, Museum di Jakarta Diserbu 17 Ribu Pengunjung",
+   "url": "https://news.detik.com/berita/d-8814281/libur-natal-museum-di-jakarta-diserbu-17-ribu-pengunjung",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T04:17:51.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.799,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8e37c150e555dd3d",
+   "date": "2026-12-26",
+   "headline": "Program MBG Dinilai Sejalan dengan Semangat Dakwah Syaikhona Kholil",
+   "url": "https://news.detik.com/berita/d-8814213/program-mbg-dinilai-sejalan-dengan-semangat-dakwah-syaikhona-kholil",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T03:02:14.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "positive",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "45bc301ff6b0475f",
+   "date": "2026-12-26",
+   "headline": "Said Iqbal Puji Polri Bongkar Sindikat Judol: Sengsarakan Rakyat Kecil",
+   "url": "https://news.detik.com/berita/d-8814210/said-iqbal-puji-polri-bongkar-sindikat-judol-sengsarakan-rakyat-kecil",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T02:55:39.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.872,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5e945ac7a55b630e",
+   "date": "2026-12-26",
+   "headline": "Pro Kontra Usulan Koruptor Cuma Dihukum Denda Berlipat",
+   "url": "https://news.detik.com/berita/d-8814161/pro-kontra-usulan-koruptor-cuma-dihukum-denda-berlipat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T01:47:25.000Z",
+   "collected": "2026-12-26T08:16:46.335Z",
+   "label": "neutral",
+   "score": 0.89,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "aae83a8ec4f34ade",
    "date": "2026-12-26",
@@ -10419,231 +10660,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "140aaa1716d8aca9",
-   "date": "2026-12-24",
-   "headline": "Prabowo Izinkan Menteri Libur Akhir Tahun 2 Hari Asal Bisa Dihubungi",
-   "url": "https://news.detik.com/berita/d-8810775/prabowo-izinkan-menteri-libur-akhir-tahun-2-hari-asal-bisa-dihubungi",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T07:13:08.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8e70e4e1cf1fe9ad",
-   "date": "2026-12-24",
-   "headline": "Prabowo Bicara Kans Sugiono Jadi Wapres: Mungkin Saingannya Sesama Lulusan TN",
-   "url": "https://news.detik.com/berita/d-8810756/prabowo-bicara-kans-sugiono-jadi-wapres-mungkin-saingannya-sesama-lulusan-tn",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T06:59:10.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.977,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "ad335676a5e57ea2",
-   "date": "2026-12-24",
-   "headline": "Terminal Lebak Bulus Akan Direvitalisasi 2027, Anggaran Rp 6,7 Miliar",
-   "url": "https://news.detik.com/berita/d-8810744/terminal-lebak-bulus-akan-direvitalisasi-2027-anggaran-rp-6-7-miliar",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T06:54:15.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.796,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d65e7481869813f9",
-   "date": "2026-12-24",
-   "headline": "Membaca Gejala Perombakan Kabinet Kesekian Kalinya",
-   "url": "https://news.detik.com/berita/d-8810667/membaca-gejala-perombakan-kabinet-kesekian-kalinya",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T06:46:55.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.995,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8be6d7f7be36238f",
-   "date": "2026-12-24",
-   "headline": "Prabowo Singgung 'Banyak Orang Jokowi' di Kabinet: Bukan, Mereka Merah Putih",
-   "url": "https://news.detik.com/berita/d-8810729/prabowo-singgung-banyak-orang-jokowi-di-kabinet-bukan-mereka-merah-putih",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T06:43:51.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.846,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "c2dd32915d35f20e",
-   "date": "2026-12-24",
-   "headline": "Pemprov DKI Kerahkan 3.445 Petugas Kebersihan di Malam Tahun Baru 2027",
-   "url": "https://news.detik.com/berita/d-8810710/pemprov-dki-kerahkan-3-445-petugas-kebersihan-di-malam-tahun-baru-2027",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T06:36:49.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "46d18edba757bbdb",
-   "date": "2026-12-24",
-   "headline": "Andre Rosiade Bantu Perbaikan Jalan 2 Km di Simanau Solok, Perjuangkan Jaringan BTS",
-   "url": "https://news.detik.com/berita/d-8810699/andre-rosiade-bantu-perbaikan-jalan-2-km-di-simanau-solok-perjuangkan-jaringan-bts",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T06:34:11.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.99,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "6682d25198391ea1",
-   "date": "2026-12-24",
-   "headline": "Legislator Tak Setuju Koruptor Cukup Denda Berlipat: Harus Ada Efek Jera",
-   "url": "https://news.detik.com/berita/d-8810612/legislator-tak-setuju-koruptor-cukup-denda-berlipat-harus-ada-efek-jera",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T05:57:25.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.993,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "58dab5c2199bc82a",
-   "date": "2026-12-24",
-   "headline": "Teriakan '2 Periode' Muncul di Acara Rumah Subsidi, Prabowo Respons Begini",
-   "url": "https://news.detik.com/berita/d-8810564/teriakan-2-periode-muncul-di-acara-rumah-subsidi-prabowo-respons-begini",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-23T05:30:28.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "positive",
-   "score": 0.459,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "c100eb21b842521b",
-   "date": "2026-12-24",
-   "headline": "Ini Tokoh Terpopuler untuk Pilkada Jateng Menurut Survei Parameter Politik",
-   "url": "https://news.republika.co.id/berita/se8ten409/ini-tokoh-terpopuler-untuk-pilkada-jateng-menurut-survei-parameter-politik",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T10:35:11.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.962,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "cc7daebed9e5f23a",
-   "date": "2026-12-24",
-   "headline": "PKB Akui Anies Masih Tertinggi di Survei",
-   "url": "https://news.republika.co.id/berita/se8ta1377/pkb-akui-anies-masih-tertinggi-di-survei",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T10:32:25.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.98,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "660836fdb1c4bcc5",
-   "date": "2026-12-24",
-   "headline": "Beberapa Orang Mengaku Keluarga Saksi dari Partai Demokrat Mengamuk di Gedung MK",
-   "url": "https://news.republika.co.id/berita/se8t4l409/beberapa-orang-mengaku-keluarga-saksi-dari-partai-demokrat-mengamuk-di-gedung-mk",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T10:29:09.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.57,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e09ab36e5e4678b7",
-   "date": "2026-12-24",
-   "headline": "PKB Bidik Marzuki Mustamar untuk Diusung Nyagub di Pilkada Jatim",
-   "url": "https://news.republika.co.id/berita/se8qr1377/pkb-bidik-marzuki-mustamar-untuk-diusung-nyagub-di-pilkada-jatim",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T09:37:49.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.993,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8ce12201470fef2e",
-   "date": "2026-12-24",
-   "headline": "Dibuntuti Densus 88, Jampidsus Febrie Adriansyah Akhirnya Angkat Bicara",
-   "url": "https://news.republika.co.id/berita/se8n9r377/dibuntuti-densus-88-jampidsus-febrie-adriansyah-akhirnya-angkat-bicara",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T08:22:39.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.994,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "531c8545e67579ac",
-   "date": "2026-12-24",
-   "headline": "PKB Komunikasi dengan Anies Baswedan Bahas Pilkada Jakarta",
-   "url": "https://news.republika.co.id/berita/se8kfl377/pkb-komunikasi-dengan-anies-baswedan-bahas-pilkada-jakarta",
-   "source": "republika.co.id",
-   "via": "rss",
-   "published": "2024-05-29T07:21:21.000Z",
-   "collected": "2026-12-23T21:27:38.583Z",
-   "label": "neutral",
-   "score": 0.948,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -10700,15 +10716,15 @@
   "neutral": [
    [
     "natal",
-    51
+    53
    ],
    [
     "ojk",
     26
    ],
    [
-    "prabowo",
-    24
+    "polri",
+    25
    ],
    [
     "nataru",
@@ -10719,7 +10735,7 @@
     23
    ],
    [
-    "polri",
+    "prabowo",
     23
    ],
    [
@@ -10731,19 +10747,19 @@
     20
    ],
    [
+    "jakarta",
+    19
+   ],
+   [
+    "judol",
+    19
+   ],
+   [
     "siapkan",
     18
    ],
    [
-    "jakarta",
-    18
-   ],
-   [
     "bupati",
-    18
-   ],
-   [
-    "kota",
     18
    ]
   ],
@@ -10777,11 +10793,11 @@
     7
    ],
    [
-    "prabowo",
-    7
+    "berantas judol",
+    6
    ],
    [
-    "berantas judol",
+    "prabowo",
     6
    ],
    [
@@ -10799,5 +10815,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-26T01:33:51.282Z"
+ "gdeltBackfillAt": "2026-12-26T08:16:46.335Z"
 }
