@@ -1420,10 +1420,10 @@
   },
   {
    "date": "2026-12-27",
-   "raw": 62,
-   "n": 100,
-   "pos": 5,
-   "neu": 78,
+   "raw": 59.7,
+   "n": 106,
+   "pos": 6,
+   "neu": 83,
    "neg": 17,
    "source": "live",
    "bySource": {
@@ -1444,17 +1444,22 @@
     },
     "detik.com": {
      "pos": 2,
-     "neu": 23,
+     "neu": 24,
      "neg": 1
     },
     "republika.co.id": {
      "pos": 0,
      "neu": 14,
      "neg": 0
+    },
+    "koran-jakarta.com": {
+     "pos": 1,
+     "neu": 4,
+     "neg": 0
     }
    },
-   "foreign": 7,
-   "value": 55.2
+   "foreign": 9,
+   "value": 54.5
   }
  ],
  "today": {
@@ -1566,23 +1571,31 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "c8608fd48476280c",
+   "330ea73d34632b7c",
+   "d47b6d1b562b8300",
+   "04b14c37b72d7305",
+   "85216002a88245f7",
+   "5edfaceaf51895ba",
+   "ae5640b449a1fe35",
+   "649db9122cb126ea"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-26T19:34:55.334Z",
-  "latest": 55.2,
+  "updatedAt": "2026-12-26T23:26:14.523Z",
+  "latest": 54.5,
   "latestDate": "2026-12-27",
-  "articlesToday": 100,
-  "newThisRun": 107,
-  "ruleOverridesThisRun": 11,
-  "ruleOverridesToday": 11,
+  "articlesToday": 106,
+  "newThisRun": 8,
+  "ruleOverridesThisRun": 2,
+  "ruleOverridesToday": 13,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 3,
+   "gdelt": 10,
    "antaranews.com": 2,
    "tempo.co": 13,
-   "cnbcindonesia.com": 49,
+   "cnbcindonesia.com": 48,
    "detik.com": 26,
    "republika.co.id": 14
   },
@@ -1590,11 +1603,11 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.17,
+   "pNeg": 0.16,
    "baselineMean": 0.156,
    "baselineSd": 0.039,
-   "zNeg": 0.38,
-   "zVol": 2.46,
+   "zNeg": 0.13,
+   "zVol": 2.4,
    "baselineDays": 21,
    "priorWeight": 0.25,
    "prior": {
@@ -1602,7 +1615,7 @@
     "pNegSd": 0.06
    }
   },
-  "foreignToday": 7,
+  "foreignToday": 9,
   "ceremonialSkipped": {
    "antaranews.com": 1,
    "tempo.co": 8,
@@ -1610,9 +1623,131 @@
    "detik.com": 0,
    "republika.co.id": 1
   },
-  "notes": []
+  "notes": [
+   "riwayat GDELT gagal (HTTP 429)"
+  ]
  },
  "items": [
+  {
+   "id": "c8608fd48476280c",
+   "date": "2026-12-27",
+   "headline": "Liga Inggris : Aston Villa Awali Boxing Day 2026 dengan Taklukkan Leeds United 2 - 0",
+   "url": "https://koran-jakarta.com/2026-12-27/liga-inggris-aston-villa-awali-boxing-day-2026-dengan-taklukkan-leeds-united-2-0",
+   "source": "koran-jakarta.com",
+   "via": "gdelt",
+   "published": "2026-12-26T23:00:00Z",
+   "collected": "2026-12-26T23:26:14.523Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "luar"
+  },
+  {
+   "id": "330ea73d34632b7c",
+   "date": "2026-12-27",
+   "headline": "Kapal Perang AS Muncul Dekat Kuba saat Natal , Ancaman Serangan Militer Trump Kian Nyata ? ",
+   "url": "https://koran-jakarta.com/2026-12-27/kapal-perang-as-muncul-dekat-kuba-saat-natal-ancaman-serangan-militer-trump-kian-nyata",
+   "source": "koran-jakarta.com",
+   "via": "gdelt",
+   "published": "2026-12-26T23:00:00Z",
+   "collected": "2026-12-26T23:26:14.523Z",
+   "label": "negative",
+   "score": null,
+   "rule": "perang, ancaman",
+   "modelLabel": "neutral",
+   "scope": "luar"
+  },
+  {
+   "id": "d47b6d1b562b8300",
+   "date": "2026-12-27",
+   "headline": "Polda Sulut Deteksi Dini Narkoba Kru Pesawat di Bandara Sam Ratulangi",
+   "url": "https://koran-jakarta.com/2026-12-27/polda-sulut-deteksi-dini-narkoba-kru-pesawat-di-bandara-sam-ratulangi",
+   "source": "koran-jakarta.com",
+   "via": "gdelt",
+   "published": "2026-12-26T23:00:00Z",
+   "collected": "2026-12-26T23:26:14.523Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "04b14c37b72d7305",
+   "date": "2026-12-27",
+   "headline": "Salurkan Kebutuhan Dasar , Titiek Soeharto Dukung Pemulihan Wamena",
+   "url": "https://koran-jakarta.com/2026-12-27/salurkan-kebutuhan-dasar-titiek-soeharto-dukung-pemulihan-wamena",
+   "source": "koran-jakarta.com",
+   "via": "gdelt",
+   "published": "2026-12-26T23:00:00Z",
+   "collected": "2026-12-26T23:26:14.523Z",
+   "label": "positive",
+   "score": null,
+   "rule": "pemulihan",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "85216002a88245f7",
+   "date": "2026-12-27",
+   "headline": "Dirut ASDP : Arus Penyeberangan Sumatera – Jawa Terpantau Ramai Lancar",
+   "url": "https://koran-jakarta.com/2026-12-27/dirut-asdp-arus-penyeberangan-sumaterajawa-terpantau-ramai-lancar",
+   "source": "koran-jakarta.com",
+   "via": "gdelt",
+   "published": "2026-12-26T23:00:00Z",
+   "collected": "2026-12-26T23:26:14.523Z",
+   "label": "neutral",
+   "score": 0.996,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "5edfaceaf51895ba",
+   "date": "2026-12-27",
+   "headline": "Kementrans Nilai Program Transmigrasi Perlu Sinergi dengan Pemda",
+   "url": "https://koran-jakarta.com/2026-12-27/kementrans-nilai-program-transmigrasi-perlu-sinergi-dengan-pemda",
+   "source": "koran-jakarta.com",
+   "via": "gdelt",
+   "published": "2026-12-26T23:00:00Z",
+   "collected": "2026-12-26T23:26:14.523Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ae5640b449a1fe35",
+   "date": "2026-12-27",
+   "headline": "Bukan Sekadar Pindah Domisili ! Kementrans Dorong Pemda Bersinergi Sukseskan Program Transmigrasi",
+   "url": "https://koran-jakarta.com/2026-12-27/bukan-sekadar-pindah-domisili-kementrans-dorong-pemda-bersinergi-sukseskan-program-transmigrasi",
+   "source": "koran-jakarta.com",
+   "via": "gdelt",
+   "published": "2026-12-26T23:00:00Z",
+   "collected": "2026-12-26T23:26:14.523Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "649db9122cb126ea",
+   "date": "2026-12-27",
+   "headline": "Johanis Tanak Klarifikasi soal Usulan Koruptor Cukup Didenda Berlipat",
+   "url": "https://news.detik.com/berita/d-8815129/johanis-tanak-klarifikasi-soal-usulan-koruptor-cukup-didenda-berlipat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T23:05:07.000Z",
+   "collected": "2026-12-26T23:26:14.523Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "7bf78e5230451397",
    "date": "2026-12-27",
@@ -10492,126 +10627,6 @@
    "rule": "apresiasi",
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "3773418d7e08896d",
-   "date": "2026-12-24",
-   "headline": "Muhammadiyah Apresiasi Polri Sikat Sindikat Judol: Bikin Rakyat Susah",
-   "url": "https://news.detik.com/berita/d-8812119/muhammadiyah-apresiasi-polri-sikat-sindikat-judol-bikin-rakyat-susah",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T07:18:11.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "positive",
-   "score": 0.582,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "87bd3b32ffd7504c",
-   "date": "2026-12-24",
-   "headline": "Legislator PAN Apresiasi Ketegasan Kapolri Berantas Sindikat Judol",
-   "url": "https://news.detik.com/berita/d-8812118/legislator-pan-apresiasi-ketegasan-kapolri-berantas-sindikat-judol",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T07:14:58.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "positive",
-   "score": null,
-   "rule": "apresiasi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "b045d6052a065397",
-   "date": "2026-12-24",
-   "headline": "Anggota DPR Dukung Polri Berantas Sindikat Judol: Resahkan Masyarakat",
-   "url": "https://news.detik.com/berita/d-8812112/anggota-dpr-dukung-polri-berantas-sindikat-judol-resahkan-masyarakat",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T07:09:20.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.985,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "b513c7857736e9c5",
-   "date": "2026-12-24",
-   "headline": "Dikritik ICJR soal Dorong ABH Sidang Terbuka, Habiburokhman: Keadilan Bagi Silva",
-   "url": "https://news.detik.com/berita/d-8812074/dikritik-icjr-soal-dorong-abh-sidang-terbuka-habiburokhman-keadilan-bagi-silva",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T06:47:22.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.993,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "1750628e575a2e3c",
-   "date": "2026-12-24",
-   "headline": "Kapolri dan Panglima Cek Pelabuhan Ketapang, Pastikan Libur Nataru Aman",
-   "url": "https://news.detik.com/berita/d-8812048/kapolri-dan-panglima-cek-pelabuhan-ketapang-pastikan-libur-nataru-aman",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T06:29:18.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.994,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "a869e97310886b63",
-   "date": "2026-12-24",
-   "headline": "Gubernur Kaltim Rudy Mas'ud Minta Pemeriksaan di Kejagung Diundur 6 Januari",
-   "url": "https://news.detik.com/berita/d-8812008/gubernur-kaltim-rudy-masud-minta-pemeriksaan-di-kejagung-diundur-6-januari",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T05:52:57.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "155eb2d266c9bd90",
-   "date": "2026-12-24",
-   "headline": "Legislator PDIP Puji Polri Bongkar 5 Kasus Judol Internasional dalam 3 Bulan",
-   "url": "https://news.detik.com/berita/d-8811951/legislator-pdip-puji-polri-bongkar-5-kasus-judol-internasional-dalam-3-bulan",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T05:01:28.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.982,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "634ef0f0c67cd18f",
-   "date": "2026-12-24",
-   "headline": "Said Abdullah: Berani Berkomedi Ruang Kreatif Anak Muda Sampaikan Kritik",
-   "url": "https://news.detik.com/berita/d-8811948/said-abdullah-berani-berkomedi-ruang-kreatif-anak-muda-sampaikan-kritik",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T05:00:16.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.945,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -10767,5 +10782,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-26T15:06:02.590Z"
+ "gdeltBackfillAt": "2026-12-26T23:26:14.523Z"
 }
