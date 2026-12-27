@@ -1420,10 +1420,10 @@
   },
   {
    "date": "2026-12-27",
-   "raw": 59.7,
-   "n": 106,
-   "pos": 6,
-   "neu": 83,
+   "raw": 52.7,
+   "n": 112,
+   "pos": 8,
+   "neu": 87,
    "neg": 17,
    "source": "live",
    "bySource": {
@@ -1443,8 +1443,8 @@
      "neg": 16
     },
     "detik.com": {
-     "pos": 2,
-     "neu": 24,
+     "pos": 4,
+     "neu": 28,
      "neg": 1
     },
     "republika.co.id": {
@@ -1459,7 +1459,7 @@
     }
    },
    "foreign": 9,
-   "value": 54.5
+   "value": 52.4
   }
  ],
  "today": {
@@ -1579,35 +1579,41 @@
    "85216002a88245f7",
    "5edfaceaf51895ba",
    "ae5640b449a1fe35",
-   "649db9122cb126ea"
+   "649db9122cb126ea",
+   "cbb6ec1c4f234a1c",
+   "acc4dcceba0cb371",
+   "ccbfc65b44510cdb",
+   "14e7824b4554b643",
+   "1dedc2be16766556",
+   "74d03ed038ce49c4"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-26T23:26:14.523Z",
-  "latest": 54.5,
+  "updatedAt": "2026-12-27T02:45:00.189Z",
+  "latest": 52.4,
   "latestDate": "2026-12-27",
-  "articlesToday": 106,
-  "newThisRun": 8,
-  "ruleOverridesThisRun": 2,
-  "ruleOverridesToday": 13,
+  "articlesToday": 112,
+  "newThisRun": 6,
+  "ruleOverridesThisRun": 1,
+  "ruleOverridesToday": 14,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 10,
+   "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 13,
-   "cnbcindonesia.com": 48,
-   "detik.com": 26,
+   "cnbcindonesia.com": 45,
+   "detik.com": 28,
    "republika.co.id": 14
   },
   "liveDays": 22,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.16,
+   "pNeg": 0.152,
    "baselineMean": 0.156,
    "baselineSd": 0.039,
-   "zNeg": 0.13,
-   "zVol": 2.4,
+   "zNeg": -0.1,
+   "zVol": 0.97,
    "baselineDays": 21,
    "priorWeight": 0.25,
    "prior": {
@@ -1624,10 +1630,100 @@
    "republika.co.id": 1
   },
   "notes": [
-   "riwayat GDELT gagal (HTTP 429)"
+   "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "cbb6ec1c4f234a1c",
+   "date": "2026-12-27",
+   "headline": "Legislator Puji Program 'Poliran' hingga Pengamanan Natal Polda Jatim",
+   "url": "https://news.detik.com/berita/d-8815233/legislator-puji-program-poliran-hingga-pengamanan-natal-polda-jatim",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T02:39:55.000Z",
+   "collected": "2026-12-27T02:45:00.189Z",
+   "label": "positive",
+   "score": 0.923,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "acc4dcceba0cb371",
+   "date": "2026-12-27",
+   "headline": "Polda Kaltara Komitmen Sukseskan Poliran, Kolaborasi dengan Pemda-Pengusaha",
+   "url": "https://news.detik.com/berita/d-8814418/polda-kaltara-komitmen-sukseskan-poliran-kolaborasi-dengan-pemda-pengusaha",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T02:01:34.000Z",
+   "collected": "2026-12-27T02:45:00.189Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ccbfc65b44510cdb",
+   "date": "2026-12-27",
+   "headline": "Komisi III DPR Apresiasi Polda Metro Terbuka soal Enji Positif Amphetamine",
+   "url": "https://news.detik.com/berita/d-8815156/komisi-iii-dpr-apresiasi-polda-metro-terbuka-soal-enji-positif-amphetamine",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T00:44:39.000Z",
+   "collected": "2026-12-27T02:45:00.189Z",
+   "label": "positive",
+   "score": null,
+   "rule": "apresiasi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "14e7824b4554b643",
+   "date": "2026-12-27",
+   "headline": "Benny PD Kritik Waka KPK soal Koruptor Cukup Didenda Berlipat: Usulan Sesat!",
+   "url": "https://news.detik.com/berita/d-8815142/benny-pd-kritik-waka-kpk-soal-koruptor-cukup-didenda-berlipat-usulan-sesat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T00:04:24.000Z",
+   "collected": "2026-12-27T02:45:00.189Z",
+   "label": "neutral",
+   "score": 0.925,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "1dedc2be16766556",
+   "date": "2026-12-27",
+   "headline": "Yang Diketahui soal Tarif Baru Transjakarta Berlaku Tahun Depan",
+   "url": "https://news.detik.com/berita/d-8815139/yang-diketahui-soal-tarif-baru-transjakarta-berlaku-tahun-depan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T23:58:08.000Z",
+   "collected": "2026-12-27T02:45:00.189Z",
+   "label": "neutral",
+   "score": 0.938,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "74d03ed038ce49c4",
+   "date": "2026-12-27",
+   "headline": "Andre Rosiade Kirim 1.000 Sembako   Uang bagi Korban Puting Beliung Pessel",
+   "url": "https://news.detik.com/berita/d-8814753/andre-rosiade-kirim-1-000-sembako-uang-bagi-korban-puting-beliung-pessel",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-26T10:56:40.000Z",
+   "collected": "2026-12-27T02:45:00.189Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "c8608fd48476280c",
    "date": "2026-12-27",
@@ -10537,96 +10633,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "6bb3abb4105e037d",
-   "date": "2026-12-24",
-   "headline": "Kado Natal Trump Ketemu PM Baru Israel: Ada Bocoran soal Perang Iran",
-   "url": "https://www.cnbcindonesia.com/news/20261223161842-4-796858/kado-natal-trump-ketemu-pm-baru-israel-ada-bocoran-soal-perang-iran",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T03:15:00.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": null,
-   "rule": "perang",
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "249067fbbce2dcac",
-   "date": "2026-12-24",
-   "headline": "OJK Warning Modus Penipuan Baru Nonton Iklan Sampai Dracin, Waspada!",
-   "url": "https://www.cnbcindonesia.com/market/20261224103353-17-796996/ojk-warning-modus-penipuan-baru-nonton-iklan-sampai-dracin-waspada",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T06:50:00.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": 0.733,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "7ed80613a1929ea9",
-   "date": "2026-12-24",
-   "headline": "Joki Galbay Pinjol Makin Marak, Jangan Tergiur Iming-iming Ini",
-   "url": "https://www.cnbcindonesia.com/market/20261224095039-17-796985/joki-galbay-pinjol-makin-marak-jangan-tergiur-iming-iming-ini",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T04:40:00.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": 0.988,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "4ee6493778e40e70",
-   "date": "2026-12-24",
-   "headline": "BI Umumkan Jadwal Rapat Dewan Gubernur 2027, Cek di Sini",
-   "url": "https://www.cnbcindonesia.com/market/20261224083710-17-796974/bi-umumkan-jadwal-rapat-dewan-gubernur-2027-cek-di-sini",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T02:45:00.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "3243911e21872393",
-   "date": "2026-12-24",
-   "headline": "Pelanggaran Etik Personel Polda Metro Turun di 2026, 91% Aduan Tuntas",
-   "url": "https://news.detik.com/berita/d-8812198/pelanggaran-etik-personel-polda-metro-turun-di-2026-91-aduan-tuntas",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T08:01:55.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": null,
-   "rule": "pelanggaran",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8632dfcba7f19594",
-   "date": "2026-12-24",
-   "headline": "Ketum MUI Apresiasi Polri Berantas Judol, Doakan Kapolri Dilindungi Allah",
-   "url": "https://news.detik.com/berita/d-8812196/ketum-mui-apresiasi-polri-berantas-judol-doakan-kapolri-dilindungi-allah",
-   "source": "detik.com",
-   "via": "rss",
-   "published": "2026-12-24T07:59:58.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "positive",
-   "score": null,
-   "rule": "apresiasi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -10733,7 +10739,7 @@
   "positive": [
    [
     "apresiasi",
-    19
+    20
    ],
    [
     "judol",
