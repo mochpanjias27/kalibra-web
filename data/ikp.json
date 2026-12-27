@@ -1420,11 +1420,11 @@
   },
   {
    "date": "2026-12-27",
-   "raw": 52.7,
-   "n": 112,
-   "pos": 8,
-   "neu": 87,
-   "neg": 17,
+   "raw": 43.5,
+   "n": 134,
+   "pos": 12,
+   "neu": 104,
+   "neg": 18,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -1433,19 +1433,19 @@
      "neg": 0
     },
     "tempo.co": {
-     "pos": 2,
+     "pos": 3,
      "neu": 11,
      "neg": 0
     },
     "cnbcindonesia.com": {
      "pos": 1,
-     "neu": 28,
+     "neu": 33,
      "neg": 16
     },
     "detik.com": {
-     "pos": 4,
-     "neu": 28,
-     "neg": 1
+     "pos": 7,
+     "neu": 40,
+     "neg": 2
     },
     "republika.co.id": {
      "pos": 0,
@@ -1459,7 +1459,7 @@
     }
    },
    "foreign": 9,
-   "value": 52.4
+   "value": 49.6
   }
  ],
  "today": {
@@ -1585,35 +1585,57 @@
    "ccbfc65b44510cdb",
    "14e7824b4554b643",
    "1dedc2be16766556",
-   "74d03ed038ce49c4"
+   "74d03ed038ce49c4",
+   "eab06d4bff4ea1c3",
+   "49d9d8cb9b66a783",
+   "8a886fd32faf42ed",
+   "bca61ea173fd5bbe",
+   "00243625b7a6389b",
+   "50a960f773ce207d",
+   "17d145ff70dd97ed",
+   "9290fe5d257e5a98",
+   "c85eebd8e3826bea",
+   "6c74eb32b92e499d",
+   "f9c4ab9eef767ca8",
+   "c7d2f9c385618100",
+   "2388b15065dba358",
+   "1c4b87889b0b1cd8",
+   "faa623b2ac52c60c",
+   "b02219914b0065e7",
+   "807e3d0130785621",
+   "8ed36ce606b8fe66",
+   "0c5c4867f1efd1fc",
+   "78368f13a73214fc",
+   "31a32945268dfe58",
+   "3a9a1191b7df8955"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-27T02:45:00.189Z",
-  "latest": 52.4,
+  "updatedAt": "2026-12-27T09:54:01.178Z",
+  "latest": 49.6,
   "latestDate": "2026-12-27",
-  "articlesToday": 112,
-  "newThisRun": 6,
+  "articlesToday": 134,
+  "newThisRun": 22,
   "ruleOverridesThisRun": 1,
-  "ruleOverridesToday": 14,
+  "ruleOverridesToday": 15,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
    "antaranews.com": 2,
-   "tempo.co": 13,
-   "cnbcindonesia.com": 45,
-   "detik.com": 28,
+   "tempo.co": 14,
+   "cnbcindonesia.com": 38,
+   "detik.com": 34,
    "republika.co.id": 14
   },
   "liveDays": 22,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.152,
+   "pNeg": 0.134,
    "baselineMean": 0.156,
    "baselineSd": 0.039,
-   "zNeg": -0.1,
-   "zVol": 0.97,
+   "zNeg": -0.55,
+   "zVol": -0.52,
    "baselineDays": 21,
    "priorWeight": 0.25,
    "prior": {
@@ -1630,10 +1652,341 @@
    "republika.co.id": 1
   },
   "notes": [
+   "riwayat GDELT gagal (HTTP 429)",
    "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "eab06d4bff4ea1c3",
+   "date": "2026-12-27",
+   "headline": "Survei LSI: 76 Persen Warga Puas dengan Kinerja Pemkot Cilegon di Bawah Kepemimpinan Robinsar",
+   "url": "https://nasional.tempo.co/read/2126410/survei-lsi-76-persen-warga-puas-dengan-kinerja-pemkot-cilegon-di-bawah-kepemimpinan-robinsar",
+   "source": "tempo.co",
+   "via": "rss",
+   "published": "2026-12-27T08:59:54.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "positive",
+   "score": 0.917,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "49d9d8cb9b66a783",
+   "date": "2026-12-27",
+   "headline": "Video: 2027, Pemerintah Perkuat Program Unggulan MBG - Kopdes",
+   "url": "https://www.cnbcindonesia.com/news/20261217160052-8-795149/video-2027-pemerintah-perkuat-program-unggulan-mbg--kopdes",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-27T06:00:28.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.967,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8a886fd32faf42ed",
+   "date": "2026-12-27",
+   "headline": "RI Tahan Harga BBM Subsidi di Saat Harga Minyak Dunia Melejit!",
+   "url": "https://www.cnbcindonesia.com/news/20261226123214-4-797305/ri-tahan-harga-bbm-subsidi-di-saat-harga-minyak-dunia-melejit",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-27T04:00:03.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.984,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "bca61ea173fd5bbe",
+   "date": "2026-12-27",
+   "headline": "Prabowo Kumpulkan Akademisi Ekonomi di Hambalang, Ini yang Dibahas",
+   "url": "https://www.cnbcindonesia.com/news/20261227090938-4-797468/prabowo-kumpulkan-akademisi-ekonomi-di-hambalang-ini-yang-dibahas",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-27T03:45:38.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "00243625b7a6389b",
+   "date": "2026-12-27",
+   "headline": "Video: Alasan MI Minta BEI Kaji Ulang Kebijakan Haircut 100% Saham HSC",
+   "url": "https://www.cnbcindonesia.com/market/20261218112358-19-795364/video-alasan-mi-minta-bei-kaji-ulang-kebijakan-haircut-100-saham-hsc",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-27T08:00:03.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.994,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "50a960f773ce207d",
+   "date": "2026-12-27",
+   "headline": "Waspada Modus Penipuan QRIS, Uang di Rekening Bisa Ludes!",
+   "url": "https://www.cnbcindonesia.com/market/20261227113016-17-797485/waspada-modus-penipuan-qris-uang-di-rekening-bisa-ludes",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-27T06:30:16.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.549,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "17d145ff70dd97ed",
+   "date": "2026-12-27",
+   "headline": "Bandar Ledi Sulap Uang Jual Narkoba Jadi Rumah hingga Kebun Sawit",
+   "url": "https://news.detik.com/berita/d-8815681/bandar-ledi-sulap-uang-jual-narkoba-jadi-rumah-hingga-kebun-sawit",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T09:19:18.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.965,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "9290fe5d257e5a98",
+   "date": "2026-12-27",
+   "headline": "Korlantas Siapkan Rekayasa Lalin Antisipasi Kepadatan Arus Balik Natal",
+   "url": "https://news.detik.com/berita/d-8815643/korlantas-siapkan-rekayasa-lalin-antisipasi-kepadatan-arus-balik-natal",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T08:39:20.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "c85eebd8e3826bea",
+   "date": "2026-12-27",
+   "headline": "Ledi Bandar Narkoba Air Itam Sumsel Dulunya Pilot Remix 'Sikok Bagi Duo'",
+   "url": "https://news.detik.com/berita/d-8815618/ledi-bandar-narkoba-air-itam-sumsel-dulunya-pilot-remix-sikok-bagi-duo",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T08:23:07.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "negative",
+   "score": 0.568,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "6c74eb32b92e499d",
+   "date": "2026-12-27",
+   "headline": "Penampakan Rumah Mewah Bandar Narkoba Air Itam Ledi di Palembang",
+   "url": "https://news.detik.com/berita/d-8815530/penampakan-rumah-mewah-bandar-narkoba-air-itam-ledi-di-palembang",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T07:00:19.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.984,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f9c4ab9eef767ca8",
+   "date": "2026-12-27",
+   "headline": "Polri Amankan 30 Orang Sindikat Narkoba Air Itam, 20 di Antaranya Napi",
+   "url": "https://news.detik.com/berita/d-8815514/polri-amankan-30-orang-sindikat-narkoba-air-itam-20-di-antaranya-napi",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T06:40:17.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.995,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "c7d2f9c385618100",
+   "date": "2026-12-27",
+   "headline": "Said Abdullah Pertimbangkan Gelaran Berani Berkomedi Jadi Agenda Tahunan",
+   "url": "https://news.detik.com/berita/d-8815470/said-abdullah-pertimbangkan-gelaran-berani-berkomedi-jadi-agenda-tahunan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T06:15:44.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.535,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2388b15065dba358",
+   "date": "2026-12-27",
+   "headline": "Kapolri Apresiasi Tim Gabungan Bongkar Jaringan Narkoba Air Itam Ledi",
+   "url": "https://news.detik.com/berita/d-8815493/kapolri-apresiasi-tim-gabungan-bongkar-jaringan-narkoba-air-itam-ledi",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T06:05:45.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "positive",
+   "score": null,
+   "rule": "apresiasi",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "1c4b87889b0b1cd8",
+   "date": "2026-12-27",
+   "headline": "Mensos Tegaskan Akurasi Data Penerima Bansos Harus Dimulai dari RT/RW",
+   "url": "https://news.detik.com/berita/d-8815438/mensos-tegaskan-akurasi-data-penerima-bansos-harus-dimulai-dari-rt-rw",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T06:00:17.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "faa623b2ac52c60c",
+   "date": "2026-12-27",
+   "headline": "Kapolri: Pengembangan Kasus Jaringan Narkoba Air Itam Jangkau 4 Lapas",
+   "url": "https://news.detik.com/berita/d-8815474/kapolri-pengembangan-kasus-jaringan-narkoba-air-itam-jangkau-4-lapas",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T05:52:49.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.994,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "b02219914b0065e7",
+   "date": "2026-12-27",
+   "headline": "Wapres Amran Tunjuk Eks Mendes Eko Putro Sandjodo Jadi Plt Seswapres",
+   "url": "https://news.detik.com/berita/d-8815473/wapres-amran-tunjuk-eks-mendes-eko-putro-sandjodo-jadi-plt-seswapres",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T05:52:41.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "807e3d0130785621",
+   "date": "2026-12-27",
+   "headline": "Said Abdullah Siap Kawal Komika Jatim Berkembang ke Panggung Nasional",
+   "url": "https://news.detik.com/berita/d-8815461/said-abdullah-siap-kawal-komika-jatim-berkembang-ke-panggung-nasional",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T05:46:29.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "positive",
+   "score": 0.944,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "8ed36ce606b8fe66",
+   "date": "2026-12-27",
+   "headline": "Kapolri Bongkar Kartel Narkoba Sumsel: Jika Ada Oknum Terlibat, Saya Tindak!",
+   "url": "https://news.detik.com/berita/d-8815458/kapolri-bongkar-kartel-narkoba-sumsel-jika-ada-oknum-terlibat-saya-tindak",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T05:44:27.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.982,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "0c5c4867f1efd1fc",
+   "date": "2026-12-27",
+   "headline": "Kapolri Beber Jaringan Narkoba Air Itam Ledi dapat Pasokan dari Aceh",
+   "url": "https://news.detik.com/berita/d-8815435/kapolri-beber-jaringan-narkoba-air-itam-ledi-dapat-pasokan-dari-aceh",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T05:23:16.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.995,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "78368f13a73214fc",
+   "date": "2026-12-27",
+   "headline": "Mensos Targetkan Registrasi Perlinsos Digital di Jember 50% dalam Sepekan",
+   "url": "https://news.detik.com/berita/d-8815430/mensos-targetkan-registrasi-perlinsos-digital-di-jember-50-dalam-sepekan",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T05:19:33.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.987,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "31a32945268dfe58",
+   "date": "2026-12-27",
+   "headline": "Kapolri Ungkap Operasi Gabungan Bongkar Kartel Narkoba Air Itam Sumsel",
+   "url": "https://news.detik.com/berita/d-8815429/kapolri-ungkap-operasi-gabungan-bongkar-kartel-narkoba-air-itam-sumsel",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T05:19:00.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "neutral",
+   "score": 0.996,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "3a9a1191b7df8955",
+   "date": "2026-12-27",
+   "headline": "Pencapaian Satgas PKH Selamatkan Duit Negara Rp 80,2 T hingga Bikin Prabowo Bangga",
+   "url": "https://news.detik.com/berita/d-8814527/pencapaian-satgas-pkh-selamatkan-duit-negara-rp-80-2-t-hingga-bikin-prabowo-bangga",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T03:00:54.000Z",
+   "collected": "2026-12-27T09:54:01.178Z",
+   "label": "positive",
+   "score": 0.975,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
   {
    "id": "cbb6ec1c4f234a1c",
    "date": "2026-12-27",
@@ -10303,336 +10656,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "luar"
-  },
-  {
-   "id": "fc1266ff789c3816",
-   "date": "2026-12-24",
-   "headline": "Catat ! Dua Jalur Angkot Si Benteng Tangerang Bakal Disetop Tahun Depan",
-   "url": "https://koran-jakarta.com/2026-12-24/catat-dua-jalur-angkot-si-benteng-tangerang-bakal-disetop-tahun-depan",
-   "source": "koran-jakarta.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": 0.884,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "8c5005f9937f63c5",
-   "date": "2026-12-24",
-   "headline": "Penempatan Lulusan Akpol di Polsek Tuai Dukungan DPR , Ini Tujuan yang Ingin Dicapai",
-   "url": "https://koran-jakarta.com/2026-12-24/penempatan-lulusan-akpol-di-polsek-tuai-dukungan-dpr-ini-tujuan-yang-ingin-dicapai",
-   "source": "koran-jakarta.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "9eafe0f897b3c1f7",
-   "date": "2026-12-24",
-   "headline": "Tapioka Mahal , Ketergantungan Impor Tak Jadi Jawaban",
-   "url": "https://koran-jakarta.com/2026-12-24/tapioka-mahal-ketergantungan-impor-tak-jadi-jawaban",
-   "source": "koran-jakarta.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "cfdb86e3d82768bb",
-   "date": "2026-12-24",
-   "headline": "Rupiah Babak Belur ! Pelemahan Hampir 10 Persen , Asumsi Pemerintah Terlampaui",
-   "url": "https://koran-jakarta.com/2026-12-24/rupiah-babak-belur-pelemahan-hampir-10-persen-asumsi-pemerintah-terlampaui",
-   "source": "koran-jakarta.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.969,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "19dbf79ebf93a696",
-   "date": "2026-12-24",
-   "headline": "Anggota DPR RI Dukung Penempatan Lulusan Akpol di Polsek",
-   "url": "https://koran-jakarta.com/2026-12-24/anggota-dpr-ri-dukung-penempatan-lulusan-akpol-di-polsek",
-   "source": "koran-jakarta.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "312e6faca9897f28",
-   "date": "2026-12-24",
-   "headline": "Komisi Penyiaran Buka Lowongan Kerja , Tutup 25 Desember 2026",
-   "url": "https://www.liputan6.com/bisnis/read/8359292/komisi-penyiaran-buka-lowongan-kerja-tutup-25-desember-2026",
-   "source": "liputan6.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "a06007e14c375f28",
-   "date": "2026-12-24",
-   "headline": "24 Desember 1923 : Sejarah Tradisi Natal Gedung Putih , Berawal dari Pohon Setinggi 14 , 6 Meter",
-   "url": "https://www.liputan6.com/global/read/8357997/24-desember-1923-sejarah-tradisi-natal-gedung-putih-berawal-dari-pohon-setinggi-146-meter",
-   "source": "liputan6.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "81ad76e11ff38c23",
-   "date": "2026-12-24",
-   "headline": "Panen Anggur dari Lahan Terbatas , Cerita Warga Probolinggo Mengolah Pekarangan",
-   "url": "https://koran-jakarta.com/2026-12-24/panen-anggur-dari-lahan-terbatas-cerita-warga-probolinggo-mengolah-pekarangan",
-   "source": "koran-jakarta.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.987,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "5cfebc4507e93437",
-   "date": "2026-12-24",
-   "headline": "Harga Minyak Anjlok 3 % Imbas Pernyataan Trump",
-   "url": "https://www.liputan6.com/bisnis/read/8359553/harga-minyak-anjlok-3-imbas-pernyataan-trump",
-   "source": "liputan6.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": null,
-   "rule": "anjlok",
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "cae63439be4c16bc",
-   "date": "2026-12-24",
-   "headline": "Top 3 : Suahasil Tegaskan Impor Pakaian Bekas Ilegal",
-   "url": "https://www.liputan6.com/bisnis/read/8359500/top-3-suahasil-tegaskan-impor-pakaian-bekas-ilegal",
-   "source": "liputan6.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "3960d828369ad315",
-   "date": "2026-12-24",
-   "headline": "Tegas , China Pecat Mantan Wali Kota Chongqing dari Partai Komunis atas Dugaan Korupsi",
-   "url": "https://www.liputan6.com/global/read/8359529/tegas-china-pecat-mantan-wali-kota-chongqing-dari-partai-komunis-atas-dugaan-korupsi",
-   "source": "liputan6.com",
-   "via": "gdelt",
-   "published": "2026-12-24T01:15:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": null,
-   "rule": "korupsi",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "eb508ce41b932693",
-   "date": "2026-12-24",
-   "headline": "KKP Gagalkan Penyelundupan 2 , 42 Juta Benih Lobster Ilegal",
-   "url": "https://www.merdeka.com/uang/read/8359233/kkp-gagalkan-penyelundupan-242-juta-benih-lobster-ilegal",
-   "source": "merdeka.com",
-   "via": "gdelt",
-   "published": "2026-12-23T14:30:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "25c471d6e3d40d7a",
-   "date": "2026-12-24",
-   "headline": "Upaya OJK Menerapkan Reformasi Pasar Modal Indonesia",
-   "url": "https://www.liputan6.com/bisnis/read/8359430/upaya-ojk-menerapkan-reformasi-pasar-modal-indonesia",
-   "source": "liputan6.com",
-   "via": "gdelt",
-   "published": "2026-12-23T14:30:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d2961e5d68b04e66",
-   "date": "2026-12-24",
-   "headline": "Jet - jet Tempur Israel Bombardir Lebanon saat Massa Hizbullah Demo di Beirut",
-   "url": "https://international.sindonews.com/read/1786733/43/jet-jet-tempur-israel-bombardir-lebanon-saat-massa-hizbullah-demo-di-beirut-1798031543",
-   "source": "international.sindonews.com",
-   "via": "gdelt",
-   "published": "2026-12-23T14:30:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": null,
-   "rule": "demo",
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "91b5ff69d0811c9c",
-   "date": "2026-12-24",
-   "headline": "Ekspor Udang RI Mandek di 200 Ribu Ton , Kalah Jauh dari Ekuador",
-   "url": "https://www.merdeka.com/uang/read/8359204/ekspor-udang-ri-mandek-di-200-ribu-ton-kalah-jauh-dari-ekuador",
-   "source": "merdeka.com",
-   "via": "gdelt",
-   "published": "2026-12-23T14:30:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": 0.867,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "ca1aeb2844d1fe15",
-   "date": "2026-12-24",
-   "headline": "Kemenhut siapkan prioritas aksi konservasi komodo 2027 - 2030",
-   "url": "https://www.antaranews.com/berita/5935103/kemenhut-siapkan-prioritas-aksi-konservasi-komodo-2027-2030",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-23T14:30:00Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "2648f5215c183874",
-   "date": "2026-12-24",
-   "headline": "Begini Cara BGN Pastikan Kapasitas Dapur Sesuai Penerima Manfaat",
-   "url": "https://www.cnbcindonesia.com/news/20261224133533-4-797031/begini-cara-bgn-pastikan-kapasitas-dapur-sesuai-penerima-manfaat",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T07:10:33.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "positive",
-   "score": 0.569,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "b4a0a694d7b8a0fc",
-   "date": "2026-12-24",
-   "headline": "Gibran Mundur dari Jabatan Wapres, Prabowo dengan Berat Hati Menerima",
-   "url": "https://www.cnbcindonesia.com/news/20261224133032-4-797032/gibran-mundur-dari-jabatan-wapres-prabowo-dengan-berat-hati-menerima",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T07:05:00.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "positive",
-   "score": 0.543,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "df80f2632f24c0c6",
-   "date": "2026-12-24",
-   "headline": "Trump Tangkap Presiden: Drama Minyak, Krisis, hingga Skandal Taruhan",
-   "url": "https://www.cnbcindonesia.com/news/20261224102002-4-796992/trump-tangkap-presiden-drama-minyak-krisis-hingga-skandal-taruhan",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T06:00:00.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": null,
-   "rule": "krisis, skandal",
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "1a798ccf26b87dd8",
-   "date": "2026-12-24",
-   "headline": "Instruksi Bank Indonesia untuk Penyedia Jasa Pembayaran di Masa Nataru",
-   "url": "https://www.cnbcindonesia.com/news/20261224114502-8-797018/instruksi-bank-indonesia-untuk-penyedia-jasa-pembayaran-di-masa-nataru",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T05:33:51.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "63bbc496bb70e04a",
-   "date": "2026-12-24",
-   "headline": "Demo Besar-Besaran, Ribuan Mahasiswa Tolak Pemakzulan Ketua MA",
-   "url": "https://www.cnbcindonesia.com/news/20261224113633-7-797010/demo-besar-besaran-ribuan-mahasiswa-tolak-pemakzulan-ketua-ma",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T05:20:00.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "negative",
-   "score": 0.697,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "3f7ad8ba63d8d48a",
-   "date": "2026-12-24",
-   "headline": "BGN Lanjutkan Penyelesaian 315 SPPG yang Dibangun Pakai APBN 2025",
-   "url": "https://www.cnbcindonesia.com/news/20261224113127-4-797008/bgn-lanjutkan-penyelesaian-315-sppg-yang-dibangun-pakai-apbn-2025",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T04:37:11.000Z",
-   "collected": "2026-12-24T08:25:02.357Z",
-   "label": "neutral",
-   "score": 0.939,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -10689,23 +10712,23 @@
   "neutral": [
    [
     "natal",
-    49
+    50
    ],
    [
     "prabowo",
-    23
+    24
    ],
    [
     "polri",
-    23
+    24
+   ],
+   [
+    "pemerintah",
+    21
    ],
    [
     "pilkada",
     21
-   ],
-   [
-    "pemerintah",
-    20
    ],
    [
     "ojk",
@@ -10728,33 +10751,37 @@
     18
    ],
    [
-    "kota",
+    "perkuat",
     17
    ],
    [
-    "perkuat",
-    16
+    "siapkan",
+    17
    ]
   ],
   "positive": [
    [
     "apresiasi",
-    20
+    21
    ],
    [
     "judol",
     12
    ],
    [
+    "kapolri",
+    7
+   ],
+   [
+    "bongkar",
+    7
+   ],
+   [
     "polri",
     7
    ],
    [
-    "kapolri",
-    6
-   ],
-   [
-    "bongkar",
+    "prabowo",
     6
    ],
    [
@@ -10762,7 +10789,7 @@
     5
    ],
    [
-    "prabowo",
+    "pemkot",
     5
    ],
    [
@@ -10780,13 +10807,9 @@
    [
     "sindikat judol",
     4
-   ],
-   [
-    "bongkar judol",
-    4
    ]
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-26T23:26:14.523Z"
+ "gdeltBackfillAt": "2026-12-27T09:54:01.178Z"
 }
