@@ -1663,11 +1663,11 @@
   },
   {
    "date": "2026-12-28",
-   "raw": 59.9,
-   "n": 98,
-   "pos": 8,
-   "neu": 74,
-   "neg": 16,
+   "raw": 60.3,
+   "n": 112,
+   "pos": 9,
+   "neu": 83,
+   "neg": 20,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -1682,13 +1682,13 @@
     },
     "cnbcindonesia.com": {
      "pos": 0,
-     "neu": 22,
-     "neg": 15
+     "neu": 28,
+     "neg": 16
     },
     "detik.com": {
-     "pos": 5,
-     "neu": 25,
-     "neg": 1
+     "pos": 6,
+     "neu": 28,
+     "neg": 4
     },
     "republika.co.id": {
      "pos": 0,
@@ -1696,8 +1696,8 @@
      "neg": 0
     }
    },
-   "foreign": 3,
-   "value": 53.9
+   "foreign": 4,
+   "value": 54
   }
  ],
  "today": {
@@ -1803,35 +1803,50 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "65ca8de806ac2e0c",
+   "1b9e5ee301d283c8",
+   "b53a083d4eb2a19a",
+   "79e00b1f12019334",
+   "1929241ecc6387d5",
+   "f66b7d24627ed75b",
+   "3b0be32cfc9851be",
+   "2cd97c9bfd7b5583",
+   "b0db1dbe6246a3f4",
+   "4c7e4cd709d1faed",
+   "cdb5f75c4aee08d1",
+   "7ecae614be910362",
+   "f5cb6cd569bb3032",
+   "8819d22e28e2adfb",
+   "9c72dbc5fe62a91e"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-27T21:16:48.911Z",
-  "latest": 53.9,
+  "updatedAt": "2026-12-28T01:29:54.899Z",
+  "latest": 54,
   "latestDate": "2026-12-28",
-  "articlesToday": 98,
-  "newThisRun": 101,
-  "ruleOverridesThisRun": 11,
-  "ruleOverridesToday": 11,
+  "articlesToday": 112,
+  "newThisRun": 15,
+  "ruleOverridesThisRun": 3,
+  "ruleOverridesToday": 14,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
    "antaranews.com": 2,
    "tempo.co": 14,
-   "cnbcindonesia.com": 40,
-   "detik.com": 31,
+   "cnbcindonesia.com": 46,
+   "detik.com": 35,
    "republika.co.id": 14
   },
   "liveDays": 23,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.163,
+   "pNeg": 0.179,
    "baselineMean": 0.154,
    "baselineSd": 0.038,
-   "zNeg": 0.23,
-   "zVol": 2.2,
+   "zNeg": 0.63,
+   "zVol": 1.39,
    "baselineDays": 22,
    "priorWeight": 0.24,
    "prior": {
@@ -1839,7 +1854,7 @@
     "pNegSd": 0.06
    }
   },
-  "foreignToday": 3,
+  "foreignToday": 4,
   "ceremonialSkipped": {
    "antaranews.com": 1,
    "tempo.co": 8,
@@ -1848,10 +1863,236 @@
    "republika.co.id": 1
   },
   "notes": [
+   "riwayat GDELT gagal (HTTP 429)",
    "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "65ca8de806ac2e0c",
+   "date": "2026-12-28",
+   "headline": "Aturan Baru Terbit, Barang Rampasan Negara Bisa Jadi Modal BUMN",
+   "url": "https://www.cnbcindonesia.com/news/20261228072330-4-797565/aturan-baru-terbit-barang-rampasan-negara-bisa-jadi-modal-bumn",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-28T01:20:00.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "neutral",
+   "score": 0.996,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "1b9e5ee301d283c8",
+   "date": "2026-12-28",
+   "headline": "Dari RT hingga BPS, Begini Data Penerima Bansos Diolah Negara",
+   "url": "https://www.cnbcindonesia.com/news/20261228071505-4-797564/dari-rt-hingga-bps-begini-data-penerima-bansos-diolah-negara",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-28T01:10:00.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "b53a083d4eb2a19a",
+   "date": "2026-12-28",
+   "headline": "Helikopter Jatuh saat Menuju Proyek PLTA, Kondisi Korban Mengenaskan",
+   "url": "https://www.cnbcindonesia.com/news/20261228074315-4-797576/helikopter-jatuh-saat-menuju-proyek-plta-kondisi-korban-mengenaskan",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-28T00:55:00.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "neutral",
+   "score": 0.985,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "79e00b1f12019334",
+   "date": "2026-12-28",
+   "headline": "Kritik Keras Anggaran Pemerintah, Gubernur Bank Sentral Pilih Mundur",
+   "url": "https://www.cnbcindonesia.com/news/20261228062609-4-797558/kritik-keras-anggaran-pemerintah-gubernur-bank-sentral-pilih-mundur",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-28T00:05:00.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "negative",
+   "score": null,
+   "rule": "mundur",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "1929241ecc6387d5",
+   "date": "2026-12-28",
+   "headline": "Coretax Berbenah: dari Warisan Masalah hingga Ujian Musim Lapor SPT",
+   "url": "https://www.cnbcindonesia.com/news/20261227185145-4-797516/coretax-berbenah-dari-warisan-masalah-hingga-ujian-musim-lapor-spt",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-28T00:00:46.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "neutral",
+   "score": 0.994,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f66b7d24627ed75b",
+   "date": "2026-12-28",
+   "headline": "Potret Chaos \"Perang Saudara\" di Israel, Tel Aviv Lumpuh",
+   "url": "https://www.cnbcindonesia.com/news/20261227202853-7-797528/potret-chaos-perang-saudara-di-israel-tel-aviv-lumpuh",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-27T23:30:00.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "negative",
+   "score": 0.819,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "luar"
+  },
+  {
+   "id": "3b0be32cfc9851be",
+   "date": "2026-12-28",
+   "headline": "Bisnis Dibatasi OJK, Ada Apa dengan PT Reasuransi Nasional Indonesia?",
+   "url": "https://www.cnbcindonesia.com/market/20261227232243-17-797552/bisnis-dibatasi-ojk-ada-apa-dengan-pt-reasuransi-nasional-indonesia",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-28T00:20:43.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "neutral",
+   "score": 0.993,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2cd97c9bfd7b5583",
+   "date": "2026-12-28",
+   "headline": "ADHI Dapat Jaminan Utang Bank dari Danantara Rp 1 T, Ini Tujuannya",
+   "url": "https://www.cnbcindonesia.com/market/20261227220220-17-797541/adhi-dapat-jaminan-utang-bank-dari-danantara-rp-1-t-ini-tujuannya",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-27T23:20:22.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "neutral",
+   "score": 0.991,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "b0db1dbe6246a3f4",
+   "date": "2026-12-28",
+   "headline": "MUI Apresiasi Kapolri Bongkar Narkoba Air Itam: Selamatkan Masa Depan Bangsa",
+   "url": "https://news.detik.com/berita/d-8816159/mui-apresiasi-kapolri-bongkar-narkoba-air-itam-selamatkan-masa-depan-bangsa",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-28T01:18:46.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "positive",
+   "score": 0.826,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "4c7e4cd709d1faed",
+   "date": "2026-12-28",
+   "headline": "Mantan Mendes Pilihan Amran di Pucuk Sekretariat Wapres",
+   "url": "https://news.detik.com/berita/d-8816147/mantan-mendes-pilihan-amran-di-pucuk-sekretariat-wapres",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-28T00:51:37.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "neutral",
+   "score": 0.993,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "cdb5f75c4aee08d1",
+   "date": "2026-12-28",
+   "headline": "Antara Kritik Usul Koruptor Cukup Didenda Berlipat dan Klarifikasi Waka KPK",
+   "url": "https://news.detik.com/berita/d-8816141/antara-kritik-usul-koruptor-cukup-didenda-berlipat-dan-klarifikasi-waka-kpk",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-28T00:24:26.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "7ecae614be910362",
+   "date": "2026-12-28",
+   "headline": "Jejak Hitam Ledi Kartel Narkoba Air Itam Dibongkar Kapolri",
+   "url": "https://news.detik.com/berita/d-8816135/jejak-hitam-ledi-kartel-narkoba-air-itam-dibongkar-kapolri",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-28T00:03:08.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "negative",
+   "score": 0.933,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "f5cb6cd569bb3032",
+   "date": "2026-12-28",
+   "headline": "Waka Komisi III DPR Puji Kerja Nyata Kapolri Bongkar Kartel Narkoba Air Itam",
+   "url": "https://news.detik.com/berita/d-8816133/waka-komisi-iii-dpr-puji-kerja-nyata-kapolri-bongkar-kartel-narkoba-air-itam",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T23:49:21.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "neutral",
+   "score": 0.981,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8819d22e28e2adfb",
+   "date": "2026-12-28",
+   "headline": "Ledi Kartel Narkoba Air Itam Ditangkap, Sahroni Dukung Kapolri Gaspol!",
+   "url": "https://news.detik.com/berita/d-8816130/ledi-kartel-narkoba-air-itam-ditangkap-sahroni-dukung-kapolri-gaspol",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T23:20:36.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "negative",
+   "score": null,
+   "rule": "ditangkap",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "9c72dbc5fe62a91e",
+   "date": "2026-12-28",
+   "headline": "ICW hingga Muhammadiyah Kecam Waka KPK soal Koruptor Cukup Didenda Berlipat",
+   "url": "https://news.detik.com/berita/d-8816124/icw-hingga-muhammadiyah-kecam-waka-kpk-soal-koruptor-cukup-didenda-berlipat",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-27T22:20:35.000Z",
+   "collected": "2026-12-28T01:29:54.899Z",
+   "label": "negative",
+   "score": null,
+   "rule": "kecam",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "0c2ca3e884e80b1c",
    "date": "2026-12-28",
@@ -10626,231 +10867,6 @@
    "rule": "korupsi",
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "8e20d500c8036a48",
-   "date": "2026-12-26",
-   "headline": "Kotanya Hancur, Penampakan Sanaa Usai Diguncang Serangan Mematikan",
-   "url": "https://www.cnbcindonesia.com/news/20261224204734-7-797108/kotanya-hancur-penampakan-sanaa-usai-diguncang-serangan-mematikan",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T13:58:59.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "negative",
-   "score": 0.825,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "ba9df814837a2c3c",
-   "date": "2026-12-26",
-   "headline": "Pastikan Operasional MBG Berjalan Sesuai SOP, BGN Lakukan Hal Ini!",
-   "url": "https://www.cnbcindonesia.com/news/20261224202309-4-797096/pastikan-operasional-mbg-berjalan-sesuai-sop-bgn-lakukan-hal-ini",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T13:26:14.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "positive",
-   "score": 0.954,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "17d51eb9bd87bb36",
-   "date": "2026-12-26",
-   "headline": "Jalan Mulus, Wali Kota Pekanbaru Kini Fokus atasi Masalah Banjir",
-   "url": "https://www.cnbcindonesia.com/news/20261224192348-4-797081/jalan-mulus-wali-kota-pekanbaru-kini-fokus-atasi-masalah-banjir",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T12:55:49.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "neutral",
-   "score": 0.815,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "59ac61fe3cf0a120",
-   "date": "2026-12-26",
-   "headline": "Raja Malaysia Respons Drama Politik Kabinet Anwar Ibrahim, Beri Titah",
-   "url": "https://www.cnbcindonesia.com/news/20261224170914-4-797061/raja-malaysia-respons-drama-politik-kabinet-anwar-ibrahim-beri-titah",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T12:50:00.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "0dad522534a5ab76",
-   "date": "2026-12-26",
-   "headline": "Jelang Nataru, Pemkot Pekanbaru Gelar Rakor Bareng TNI dan Polri",
-   "url": "https://www.cnbcindonesia.com/news/20261224191504-4-797079/jelang-nataru-pemkot-pekanbaru-gelar-rakor-bareng-tni-dan-polri",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T12:30:06.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "neutral",
-   "score": 0.979,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "ff1f741ff4ba033c",
-   "date": "2026-12-26",
-   "headline": "Perkuat Mitigasi, Pemkot Pekanbaru Petakan Daerah Rawan Banjir",
-   "url": "https://www.cnbcindonesia.com/news/20261224190350-4-797077/perkuat-mitigasi-pemkot-pekanbaru-petakan-daerah-rawan-banjir",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T12:06:27.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "7a93bfeb56916d1c",
-   "date": "2026-12-26",
-   "headline": "Analisis: Alasan PM Malaysia Anwar Ibrahim Selamat dari Kudeta Koalisi",
-   "url": "https://www.cnbcindonesia.com/news/20261224161315-4-797057/analisis-alasan-pm-malaysia-anwar-ibrahim-selamat-dari-kudeta-koalisi",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T11:20:15.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "neutral",
-   "score": 0.97,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "5fb1b32338ee7071",
-   "date": "2026-12-26",
-   "headline": "25 Merek Beras Fortifikasi Abal-Abal Dicekal, Polisi Seret 4 Tersangka",
-   "url": "https://www.cnbcindonesia.com/news/20261223171105-4-796884/25-merek-beras-fortifikasi-abal-abal-dicekal-polisi-seret-4-tersangka",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T11:00:00.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "negative",
-   "score": null,
-   "rule": "tersangka",
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "7004552c0242efc5",
-   "date": "2026-12-26",
-   "headline": "Geger Skandal Kecurangan Pemilu, KPU Tetangga RI Serahkan Bukti ke MA!",
-   "url": "https://www.cnbcindonesia.com/news/20261224141259-4-797034/geger-skandal-kecurangan-pemilu-kpu-tetangga-ri-serahkan-bukti-ke-ma",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T10:30:00.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "negative",
-   "score": null,
-   "rule": "skandal, kecurangan",
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "2648f5215c183874",
-   "date": "2026-12-26",
-   "headline": "Begini Cara BGN Pastikan Kapasitas Dapur Sesuai Penerima Manfaat",
-   "url": "https://www.cnbcindonesia.com/news/20261224133533-4-797031/begini-cara-bgn-pastikan-kapasitas-dapur-sesuai-penerima-manfaat",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T07:10:33.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "positive",
-   "score": 0.569,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "b4a0a694d7b8a0fc",
-   "date": "2026-12-26",
-   "headline": "Gibran Mundur dari Jabatan Wapres, Prabowo dengan Berat Hati Menerima",
-   "url": "https://www.cnbcindonesia.com/news/20261224133032-4-797032/gibran-mundur-dari-jabatan-wapres-prabowo-dengan-berat-hati-menerima",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T07:05:00.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "positive",
-   "score": 0.543,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "df80f2632f24c0c6",
-   "date": "2026-12-26",
-   "headline": "Trump Tangkap Presiden: Drama Minyak, Krisis, hingga Skandal Taruhan",
-   "url": "https://www.cnbcindonesia.com/news/20261224102002-4-796992/trump-tangkap-presiden-drama-minyak-krisis-hingga-skandal-taruhan",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T06:00:00.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "negative",
-   "score": null,
-   "rule": "krisis, skandal",
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "1a798ccf26b87dd8",
-   "date": "2026-12-26",
-   "headline": "Instruksi Bank Indonesia untuk Penyedia Jasa Pembayaran di Masa Nataru",
-   "url": "https://www.cnbcindonesia.com/news/20261224114502-8-797018/instruksi-bank-indonesia-untuk-penyedia-jasa-pembayaran-di-masa-nataru",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T05:33:51.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "63bbc496bb70e04a",
-   "date": "2026-12-26",
-   "headline": "Demo Besar-Besaran, Ribuan Mahasiswa Tolak Pemakzulan Ketua MA",
-   "url": "https://www.cnbcindonesia.com/news/20261224113633-7-797010/demo-besar-besaran-ribuan-mahasiswa-tolak-pemakzulan-ketua-ma",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-24T05:20:00.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "negative",
-   "score": 0.697,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "7b7b2cb7869a9477",
-   "date": "2026-12-26",
-   "headline": "Video:Tantangan Pemerintah Capai Target Pertumbuhan Ekonomi 6% di 2027",
-   "url": "https://www.cnbcindonesia.com/market/20261215111119-19-794271/videotantangan-pemerintah-capai-target-pertumbuhan-ekonomi-6-di-2027",
-   "source": "cnbcindonesia.com",
-   "via": "rss",
-   "published": "2026-12-25T08:00:33.000Z",
-   "collected": "2026-12-25T21:28:08.265Z",
-   "label": "negative",
-   "score": 0.567,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -10868,6 +10884,10 @@
     7
    ],
    [
+    "mundur",
+    7
+   ],
+   [
     "orang",
     7
    ],
@@ -10880,11 +10900,7 @@
     6
    ],
    [
-    "ekonomi",
-    6
-   ],
-   [
-    "mundur",
+    "narkoba",
     6
    ],
    [
@@ -10892,7 +10908,7 @@
     6
    ],
    [
-    "tersangka",
+    "ekonomi",
     5
    ],
    [
@@ -10900,8 +10916,8 @@
     5
    ],
    [
-    "tersangka korupsi",
-    4
+    "kpk",
+    5
    ]
   ],
   "neutral": [
@@ -10910,11 +10926,11 @@
     37
    ],
    [
-    "prabowo",
-    22
+    "narkoba",
+    23
    ],
    [
-    "narkoba",
+    "prabowo",
     22
    ],
    [
@@ -10927,10 +10943,6 @@
    ],
    [
     "polri",
-    18
-   ],
-   [
-    "nataru",
     17
    ],
    [
@@ -10946,37 +10958,41 @@
     15
    ],
    [
+    "nataru",
+    15
+   ],
+   [
     "orang",
     15
    ],
    [
-    "kota",
+    "air",
     15
    ]
   ],
   "positive": [
    [
     "apresiasi",
-    13
+    14
    ],
    [
     "prabowo",
-    7
+    6
    ],
    [
     "pemkot",
     6
    ],
    [
-    "presiden prabowo",
-    4
-   ],
-   [
     "kapolri",
-    4
+    5
    ],
    [
     "bongkar",
+    5
+   ],
+   [
+    "presiden prabowo",
     4
    ],
    [
@@ -11006,5 +11022,5 @@
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2026-12-27T16:50:39.454Z"
+ "gdeltBackfillAt": "2026-12-28T01:29:54.899Z"
 }
