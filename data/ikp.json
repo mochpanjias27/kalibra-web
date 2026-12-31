@@ -2377,11 +2377,11 @@
   },
   {
    "date": "2026-12-31",
-   "raw": 58.3,
-   "n": 366,
+   "raw": 55.5,
+   "n": 378,
    "pos": 25,
-   "neu": 296,
-   "neg": 45,
+   "neu": 306,
+   "neg": 47,
    "source": "live",
    "bySource": {
     "koran-jakarta.com": {
@@ -2621,13 +2621,13 @@
     },
     "cnbcindonesia.com": {
      "pos": 5,
-     "neu": 62,
-     "neg": 10
+     "neu": 68,
+     "neg": 11
     },
     "detik.com": {
      "pos": 2,
-     "neu": 30,
-     "neg": 6
+     "neu": 34,
+     "neg": 7
     },
     "republika.co.id": {
      "pos": 0,
@@ -2635,8 +2635,8 @@
      "neg": 0
     }
    },
-   "foreign": 31,
-   "value": 58.8
+   "foreign": 33,
+   "value": 58
   }
  ],
  "today": {
@@ -3038,20 +3038,34 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "be25ce44318fec84",
+   "bf7488a0e7b4a640",
+   "42573889c3c492e0",
+   "f6ba7024279a9f49",
+   "33f0cdfa3d99e712",
+   "6a752d5cc68ec80d",
+   "95653f4a572e54e9",
+   "95486f89d8ee04d5",
+   "314171edc8738a34",
+   "f61d9bd2c11a6cbd",
+   "7be655bb9369b542",
+   "ef4d4b8fc1eeea95",
+   "f59501b098d6557b",
+   "c5109f7b43398473"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-30T21:14:06.436Z",
-  "latest": 58.8,
+  "updatedAt": "2026-12-31T01:51:17.528Z",
+  "latest": 58,
   "latestDate": "2026-12-31",
-  "articlesToday": 366,
-  "newThisRun": 397,
-  "ruleOverridesThisRun": 46,
-  "ruleOverridesToday": 46,
+  "articlesToday": 378,
+  "newThisRun": 14,
+  "ruleOverridesThisRun": 2,
+  "ruleOverridesToday": 48,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
-   "gdelt": 244,
+   "gdelt": 0,
    "antaranews.com": 5,
    "tempo.co": 14,
    "cnbcindonesia.com": 80,
@@ -3062,11 +3076,11 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.123,
+   "pNeg": 0.124,
    "baselineMean": 0.156,
    "baselineSd": 0.037,
-   "zNeg": -0.9,
-   "zVol": 4.39,
+   "zNeg": -0.86,
+   "zVol": 3.53,
    "baselineDays": 25,
    "priorWeight": 0.22,
    "prior": {
@@ -3074,19 +3088,229 @@
     "pNegSd": 0.06
    }
   },
-  "foreignToday": 31,
+  "foreignToday": 33,
   "ceremonialSkipped": {
    "antaranews.com": 1,
    "tempo.co": 8,
-   "cnbcindonesia.com": 1,
+   "cnbcindonesia.com": 0,
    "detik.com": 0,
    "republika.co.id": 1
   },
   "notes": [
-   "riwayat GDELT gagal (HTTP 429)"
+   "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "be25ce44318fec84",
+   "date": "2026-12-31",
+   "headline": "Utang DBH Pemerintah Pusat ke Pemda Capai Rp113 Triliun hingga 2025",
+   "url": "https://www.cnbcindonesia.com/news/20261231070756-4-798601/utang-dbh-pemerintah-pusat-ke-pemda-capai-rp113-triliun-hingga-2025",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-31T01:30:00.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.993,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "bf7488a0e7b4a640",
+   "date": "2026-12-31",
+   "headline": "Menkeu Tetapkan Daftar Perusahaan Kena Tambahan Pungutan PNBP Tambang",
+   "url": "https://www.cnbcindonesia.com/news/20261231064701-4-798594/menkeu-tetapkan-daftar-perusahaan-kena-tambahan-pungutan-pnbp-tambang",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-31T01:10:00.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.999,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "42573889c3c492e0",
+   "date": "2026-12-31",
+   "headline": "Bukan Cuma Bom, Trump Hajar Kuba Lewat Minyak Venezuela",
+   "url": "https://www.cnbcindonesia.com/news/20261231071148-4-798600/bukan-cuma-bom-trump-hajar-kuba-lewat-minyak-venezuela",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-31T01:05:00.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.614,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "luar"
+  },
+  {
+   "id": "f6ba7024279a9f49",
+   "date": "2026-12-31",
+   "headline": "Jangan Kelewat! Batas Pelunasan Pokok Utang Pajak PSA Hari Ini",
+   "url": "https://www.cnbcindonesia.com/news/20261231050628-4-798590/jangan-kelewat-batas-pelunasan-pokok-utang-pajak-psa-hari-ini",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-31T00:00:00.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.964,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "33f0cdfa3d99e712",
+   "date": "2026-12-31",
+   "headline": "Bunuh Anak-Anak di Gaza, Israel Malah Gabung Dewan Eksekutif UNICEF",
+   "url": "https://www.cnbcindonesia.com/news/20261230145802-4-798471/bunuh-anak-anak-di-gaza-israel-malah-gabung-dewan-eksekutif-unicef",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-30T23:30:00.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "negative",
+   "score": 0.885,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "luar"
+  },
+  {
+   "id": "6a752d5cc68ec80d",
+   "date": "2026-12-31",
+   "headline": "Terkuak! Ini Peran Dirut Supra Sekuritas di Kasus Goreng Saham DSSA",
+   "url": "https://www.cnbcindonesia.com/market/20261231081918-17-798620/terkuak-ini-peran-dirut-supra-sekuritas-di-kasus-goreng-saham-dssa",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-31T01:50:18.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.944,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "95653f4a572e54e9",
+   "date": "2026-12-31",
+   "headline": "Kronologi Terbongkarnya Kasus DSSA dan MPAM hingga Penetapan Tersangka",
+   "url": "https://www.cnbcindonesia.com/market/20261231075046-17-798606/kronologi-terbongkarnya-kasus-dssa-dan-mpam-hingga-penetapan-tersangka",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-31T01:25:16.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "95486f89d8ee04d5",
+   "date": "2026-12-31",
+   "headline": "2026 Kelabu, Begini Strategi OJK-BEI Bikin Investor Tenang di 2027",
+   "url": "https://www.cnbcindonesia.com/market/20261230231513-17-798589/2026-kelabu-begini-strategi-ojk-bei-bikin-investor-tenang-di-2027",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-30T23:20:13.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.981,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "314171edc8738a34",
+   "date": "2026-12-31",
+   "headline": "Kasus DSSA Untungkan 11 Perusahaan British Virgin Islands Rp10,6 T",
+   "url": "https://www.cnbcindonesia.com/market/20261230153826-17-798492/kasus-dssa-untungkan-11-perusahaan-british-virgin-islands-rp106-t",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2026-12-30T08:40:17.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.925,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f61d9bd2c11a6cbd",
+   "date": "2026-12-31",
+   "headline": "NasDem Minta Timsel KPU-Bawaslu Cermati Track Record Calon",
+   "url": "https://news.detik.com/berita/d-8820955/nasdem-minta-timsel-kpu-bawaslu-cermati-track-record-calon",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-31T01:36:25.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.998,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "7be655bb9369b542",
+   "date": "2026-12-31",
+   "headline": "Ragam Saran Agar Seleksi KPU-Bawaslu Tak Berujung Masalah",
+   "url": "https://news.detik.com/berita/d-8820938/ragam-saran-agar-seleksi-kpu-bawaslu-tak-berujung-masalah",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-31T01:20:15.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "ef4d4b8fc1eeea95",
+   "date": "2026-12-31",
+   "headline": "Seleksi Calon Anggota KPU-Bawaslu Rujuk UU Pemilu Selama Revisi Belum Sah",
+   "url": "https://news.detik.com/berita/d-8820882/seleksi-calon-anggota-kpu-bawaslu-rujuk-uu-pemilu-selama-revisi-belum-sah",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-30T23:46:32.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.989,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "f59501b098d6557b",
+   "date": "2026-12-31",
+   "headline": "5 Fakta 'Orang Dalam' Main Mata di Pasar Modal Berujung Jadi Tersangka",
+   "url": "https://news.detik.com/berita/d-8820853/5-fakta-orang-dalam-main-mata-di-pasar-modal-berujung-jadi-tersangka",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-30T23:30:43.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tersangka",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "c5109f7b43398473",
+   "date": "2026-12-31",
+   "headline": "Deddy PDIP Nilai Pembentukan Timsel KPU-Bawaslu Cenderung Bermasalah",
+   "url": "https://news.detik.com/berita/d-8820838/deddy-pdip-nilai-pembentukan-timsel-kpu-bawaslu-cenderung-bermasalah",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-30T22:30:30.000Z",
+   "collected": "2026-12-31T01:51:17.528Z",
+   "label": "neutral",
+   "score": 0.991,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "9dd1d624db738394",
    "date": "2026-12-31",
@@ -11876,231 +12100,21 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "79040e05ba9a1b6e",
-   "date": "2026-12-30",
-   "headline": "Penyesuaian Tarif Transjakarta Rp 5 . 000 : Siapa yang Hemat , Siapa yang Terdampak ? ",
-   "url": "https://www.jawapos.com/jabodetabek/2612300225/penyesuaian-tarif-transjakarta-rp-5000-siapa-yang-hemat-siapa-yang-terdampak",
-   "source": "jawapos.com",
-   "via": "gdelt",
-   "published": "2026-12-30T04:00:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "291906d504ac2656",
-   "date": "2026-12-30",
-   "headline": "Mulai 1 Januari 2027 , Pemerintah Terapkan Bebas Kendaraan ODOL Se - Indonesia",
-   "url": "https://www.jawapos.com/ekonomi/2612300218/mulai-1-januari-2027-pemerintah-terapkan-bebas-kendaraan-odol-se-indonesia",
-   "source": "jawapos.com",
-   "via": "gdelt",
-   "published": "2026-12-30T04:00:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "5aef6389cae391d5",
-   "date": "2026-12-30",
-   "headline": "Pertama dalam 2 Tahun Terakhir , PSSI Tak Cari Pelatih Baru Timnas Indonesia pada Desember : Okezone Bola",
-   "url": "https://bola.okezone.com/read/2026/12/30/51/3262764/pertama-dalam-2-tahun-terakhir-pssi-tak-cari-pelatih-baru-timnas-indonesia-pada-desember",
-   "source": "bola.okezone.com",
-   "via": "gdelt",
-   "published": "2026-12-30T04:00:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.995,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "a8d8a63072b56e7b",
-   "date": "2026-12-30",
-   "headline": "Data Penerima Perlu Dibenahi agar Subsidi Energi Tepat Sasaran",
-   "url": "https://ekonomi.republika.co.id/berita/tqu9co416/data-penerima-perlu-dibenahi-agar-subsidi-energi-tepat-sasaran",
-   "source": "ekonomi.republika.co.id",
-   "via": "gdelt",
-   "published": "2026-12-30T04:00:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d00e177695a28730",
-   "date": "2026-12-30",
-   "headline": "Tarif Integrasi Usai Ongkos Transjakarta Naik : Jadi Mahal atau Lebih Terjangkau ? ",
-   "url": "https://news.republika.co.id/berita/tqu96v484/tarif-integrasi-usai-ongkos-transjakarta-naik-jadi-mahal-atau-lebih-terjangkau",
-   "source": "news.republika.co.id",
-   "via": "gdelt",
-   "published": "2026-12-30T04:00:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "negative",
-   "score": 0.794,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "84c92c960dd3cb6f",
-   "date": "2026-12-30",
-   "headline": "6 Pemain Keturunan Tambahan yang Bisa Bantu Timnas Indonesia Lolos Piala Dunia 2030 : Okezone Bola",
-   "url": "https://bola.okezone.com/read/2026/12/30/51/3262755/6-pemain-keturunan-tambahan-yang-bisa-bantu-timnas-indonesia-lolos-piala-dunia-2030",
-   "source": "bola.okezone.com",
-   "via": "gdelt",
-   "published": "2026-12-30T04:00:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "408909f223c511cc",
-   "date": "2026-12-30",
-   "headline": "Catat , Ini Jadwal Operasional Bank Libur Tahun Baru 2027",
-   "url": "https://www.cnnindonesia.com/edukasi/20261228085006-561-1443492/catat-ini-jadwal-operasional-bank-libur-tahun-baru-2027",
-   "source": "cnnindonesia.com",
-   "via": "gdelt",
-   "published": "2026-12-30T03:45:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e30b420bd45e70a6",
-   "date": "2026-12-30",
-   "headline": "Pakar Sebut Ketahanan Siber Jadi Pendekatan Wajib di 2027",
-   "url": "https://www.cnnindonesia.com/teknologi/20261229112448-185-1443963/serangan-siber-terus-melonjak-ini-peringatan-pakar-buat-2027",
-   "source": "cnnindonesia.com",
-   "via": "gdelt",
-   "published": "2026-12-30T03:45:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8c5d5bf68f4c236e",
-   "date": "2026-12-30",
-   "headline": "Harga Minyak Dunia Naik ke US$90 Usai Kapal Tanker Diserang di Hormuz",
-   "url": "https://www.cnnindonesia.com/ekonomi/20261229104835-85-1443944/harga-minyak-dunia-naik-ke-us-90-usai-kapal-tanker-diserang-di-hormuz",
-   "source": "cnnindonesia.com",
-   "via": "gdelt",
-   "published": "2026-12-30T03:45:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.996,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "c84d8d11daffa869",
-   "date": "2026-12-30",
-   "headline": "Prabowo Kumpulkan Petinggi TNI - Polri di Istana Sepulang dari Papua",
-   "url": "https://www.cnnindonesia.com/nasional/20261230062432-20-1444266/prabowo-kumpulkan-petinggi-tni-polri-di-istana-sepulang-dari-papua",
-   "source": "cnnindonesia.com",
-   "via": "gdelt",
-   "published": "2026-12-30T03:45:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "7bb47a2d61e93f6b",
-   "date": "2026-12-30",
-   "headline": "Evaluasi Sekda Pekalongan Menunggu Keputusan Sukirman",
-   "url": "https://joglosemar.co/evaluasi-sekda-pekalongan-menunggu-plt-bupati-sukirman/",
-   "source": "joglosemar.co",
-   "via": "gdelt",
-   "published": "2026-12-30T03:45:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "d6e31f39fc13397c",
-   "date": "2026-12-30",
-   "headline": "Kenapa Anak Fidel Castro Alina Fernandez Dukung AS Bombardir Kuba ? ",
-   "url": "https://www.cnnindonesia.com/internasional/20261229193408-134-1444206/kenapa-anak-fidel-castro-alina-fernandez-dukung-as-bombardir-kuba",
-   "source": "cnnindonesia.com",
-   "via": "gdelt",
-   "published": "2026-12-30T03:45:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "negative",
-   "score": 0.995,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "luar"
-  },
-  {
-   "id": "5cf842d4924d07eb",
-   "date": "2026-12-30",
-   "headline": "Wapres Amran Ajak Bos BUMN Rapat Jam 6 Pagi , Kawal Investasi",
-   "url": "https://news.harianjogja.com/r-1284284/wapres-amran-ajak-bos-bumn-rapat-jam-6-pagi-kawal-investasi",
-   "source": "news.harianjogja.com",
-   "via": "gdelt",
-   "published": "2026-12-30T03:45:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "2d98e8b151bcddb3",
-   "date": "2026-12-30",
-   "headline": "Pemerintah Umumkan Zero ODOL Berlaku Serentak 1 Januari 2027",
-   "url": "https://www.cnnindonesia.com/nasional/20261230094119-20-1444307/pemerintah-umumkan-zero-odol-berlaku-serentak-1-januari-2027",
-   "source": "cnnindonesia.com",
-   "via": "gdelt",
-   "published": "2026-12-30T03:45:00Z",
-   "collected": "2026-12-30T07:00:19.987Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
   "negative": [
    [
     "tersangka",
-    20
+    22
    ],
    [
     "kasus",
-    14
+    15
    ],
    [
     "dssa",
-    13
+    14
    ],
    [
     "saham",
@@ -12142,7 +12156,7 @@
   "neutral": [
    [
     "saham",
-    31
+    32
    ],
    [
     "ojk",
@@ -12150,35 +12164,35 @@
    ],
    [
     "pemerintah",
-    26
-   ],
-   [
-    "okezone",
-    24
+    25
    ],
    [
     "prabowo",
-    24
+    23
    ],
    [
-    "investasi",
-    20
-   ],
-   [
-    "amran",
-    20
+    "okezone",
+    22
    ],
    [
     "kasus",
-    19
+    21
    ],
    [
     "dssa",
+    21
+   ],
+   [
+    "investasi",
+    19
+   ],
+   [
+    "amran",
     19
    ],
    [
     "saham dssa",
-    16
+    17
    ],
    [
     "economy",
