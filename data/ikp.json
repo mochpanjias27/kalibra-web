@@ -2720,11 +2720,11 @@
   },
   {
    "date": "2027-01-01",
-   "raw": 52.3,
-   "n": 139,
-   "pos": 10,
-   "neu": 110,
-   "neg": 19,
+   "raw": 53,
+   "n": 144,
+   "pos": 11,
+   "neu": 113,
+   "neg": 20,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -2743,9 +2743,9 @@
      "neg": 15
     },
     "detik.com": {
-     "pos": 2,
-     "neu": 30,
-     "neg": 4
+     "pos": 3,
+     "neu": 33,
+     "neg": 5
     },
     "republika.co.id": {
      "pos": 0,
@@ -2754,7 +2754,7 @@
     }
    },
    "foreign": 6,
-   "value": 55.4
+   "value": 55.6
   }
  ],
  "today": {
@@ -2904,35 +2904,40 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "89cec81774137d53",
+   "e4412e801c652e6f",
+   "9eead27630056b3f",
+   "2cba2f3825a3e990",
+   "a357fc6257b47a22"
   ]
  },
  "meta": {
-  "updatedAt": "2026-12-31T17:26:52.425Z",
-  "latest": 55.4,
+  "updatedAt": "2026-12-31T22:47:52.725Z",
+  "latest": 55.6,
   "latestDate": "2027-01-01",
-  "articlesToday": 139,
-  "newThisRun": 145,
-  "ruleOverridesThisRun": 21,
-  "ruleOverridesToday": 21,
+  "articlesToday": 144,
+  "newThisRun": 5,
+  "ruleOverridesThisRun": 1,
+  "ruleOverridesToday": 22,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
    "antaranews.com": 5,
    "tempo.co": 15,
    "cnbcindonesia.com": 75,
-   "detik.com": 36,
+   "detik.com": 33,
    "republika.co.id": 14
   },
   "liveDays": 27,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.137,
+   "pNeg": 0.139,
    "baselineMean": 0.155,
    "baselineSd": 0.037,
-   "zNeg": -0.5,
-   "zVol": 1.79,
+   "zNeg": -0.44,
+   "zVol": 1.87,
    "baselineDays": 26,
    "priorWeight": 0.21,
    "prior": {
@@ -2949,11 +2954,85 @@
    "republika.co.id": 1
   },
   "notes": [
-   "riwayat GDELT gagal (HTTP 429)",
    "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "89cec81774137d53",
+   "date": "2027-01-01",
+   "headline": "Presiden Prabowo: Selamat Tahun Baru 2027",
+   "url": "https://news.detik.com/berita/d-8822632/presiden-prabowo-selamat-tahun-baru-2027",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-31T22:38:34.000Z",
+   "collected": "2026-12-31T22:47:52.725Z",
+   "label": "neutral",
+   "score": 0.986,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "e4412e801c652e6f",
+   "date": "2027-01-01",
+   "headline": "Pemprov DKI Targetkan Groundbreaking PLTSa Bantargebang Januari 2027",
+   "url": "https://news.detik.com/berita/d-8822579/pemprov-dki-targetkan-groundbreaking-pltsa-bantargebang-januari-2027",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-31T18:01:02.000Z",
+   "collected": "2026-12-31T22:47:52.725Z",
+   "label": "neutral",
+   "score": 0.996,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "9eead27630056b3f",
+   "date": "2027-01-01",
+   "headline": "Pramono Cerita Konser BTS Ditonton di 2.800 Bioskop 80 Negara",
+   "url": "https://news.detik.com/berita/d-8822571/pramono-cerita-konser-bts-ditonton-di-2-800-bioskop-80-negara",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-31T17:54:04.000Z",
+   "collected": "2026-12-31T22:47:52.725Z",
+   "label": "neutral",
+   "score": 0.987,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "2cba2f3825a3e990",
+   "date": "2027-01-01",
+   "headline": "Resolusi 2027, Pramono Mau Jakarta Jadi Kota Aman hingga Layak Huni",
+   "url": "https://news.detik.com/berita/d-8822540/resolusi-2027-pramono-mau-jakarta-jadi-kota-aman-hingga-layak-huni",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-31T17:29:50.000Z",
+   "collected": "2026-12-31T22:47:52.725Z",
+   "label": "positive",
+   "score": 0.814,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "a357fc6257b47a22",
+   "date": "2027-01-01",
+   "headline": "Pramono Wanti-wanti Ancaman Hujan Ekstrem dan Rob, Siapkan Antisipasi",
+   "url": "https://news.detik.com/berita/d-8822535/pramono-wanti-wanti-ancaman-hujan-ekstrem-dan-rob-siapkan-antisipasi",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2026-12-31T17:21:46.000Z",
+   "collected": "2026-12-31T22:47:52.725Z",
+   "label": "negative",
+   "score": null,
+   "rule": "ancaman",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "0c2ca3e884e80b1c",
    "date": "2027-01-01",
@@ -11878,81 +11957,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "57575a948fc910ad",
-   "date": "2026-12-31",
-   "headline": "Strategi Pemerintah Percepat Penyaluran Pembiayaan Perumahan dan Tapera di 2027",
-   "url": "https://www.viva.co.id/bisnis/1954221-strategi-pemerintah-percepat-penyaluran-pembiayaan-perumahan-dan-tapera-di-2027",
-   "source": "viva.co.id",
-   "via": "gdelt",
-   "published": "2026-12-30T13:30:00Z",
-   "collected": "2026-12-30T21:14:06.436Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "ad451b425d25dc8a",
-   "date": "2026-12-31",
-   "headline": "Jejak intervensi AS di Amerika Latin",
-   "url": "https://www.antaranews.com/berita/5943398/jejak-intervensi-as-di-amerika-latin",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-30T13:30:00Z",
-   "collected": "2026-12-30T21:14:06.436Z",
-   "label": "negative",
-   "score": 0.553,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "luar"
-  },
-  {
-   "id": "bea9483e0a6a59fb",
-   "date": "2026-12-31",
-   "headline": "Pertamina Patra Niaga pastikan standar pelayanan SPBU selalu terjaga",
-   "url": "https://www.antaranews.com/berita/5943404/pertamina-patra-niaga-pastikan-standar-pelayanan-spbu-selalu-terjaga",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-30T13:30:00Z",
-   "collected": "2026-12-30T21:14:06.436Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "1e7612836b33e806",
-   "date": "2026-12-31",
-   "headline": "Minta Potensi Investasi Rp17 . 000 T Dikawal Ketat , Wapres : Jangan Permainkan Investor",
-   "url": "https://www.jpnn.com/news/minta-potensi-investasi-rp17000-t-dikawal-ketat-wapres-jangan-permainkan-investor",
-   "source": "jpnn.com",
-   "via": "gdelt",
-   "published": "2026-12-30T13:30:00Z",
-   "collected": "2026-12-30T21:14:06.436Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e437880d68df0374",
-   "date": "2026-12-31",
-   "headline": "Menyongsong 2027 : Mengawal Visi Kesejahteraan Rakyat",
-   "url": "https://www.jpnn.com/news/menyongsong-2027-mengawal-visi-kesejahteraan-rakyat",
-   "source": "jpnn.com",
-   "via": "gdelt",
-   "published": "2026-12-30T13:30:00Z",
-   "collected": "2026-12-30T21:14:06.436Z",
-   "label": "neutral",
-   "score": 0.997,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -11978,6 +11982,10 @@
     6
    ],
    [
+    "ancaman",
+    5
+   ],
+   [
     "rupiah",
     5
    ],
@@ -12000,16 +12008,12 @@
    [
     "sekuritas",
     4
-   ],
-   [
-    "ancaman",
-    4
    ]
   ],
   "neutral": [
    [
     "pemerintah",
-    30
+    29
    ],
    [
     "malam",
