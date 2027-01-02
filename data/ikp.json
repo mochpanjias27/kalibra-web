@@ -2963,11 +2963,11 @@
   },
   {
    "date": "2027-01-02",
-   "raw": 48.3,
-   "n": 122,
+   "raw": 47.1,
+   "n": 124,
    "pos": 12,
-   "neu": 95,
-   "neg": 15,
+   "neu": 96,
+   "neg": 16,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -2983,11 +2983,11 @@
     "cnbcindonesia.com": {
      "pos": 6,
      "neu": 49,
-     "neg": 14
+     "neg": 15
     },
     "detik.com": {
      "pos": 3,
-     "neu": 14,
+     "neu": 15,
      "neg": 1
     },
     "republika.co.id": {
@@ -2997,7 +2997,7 @@
     }
    },
    "foreign": 6,
-   "value": 51.2
+   "value": 50.8
   }
  ],
  "today": {
@@ -3130,35 +3130,37 @@
    "e40c526cd4da54fb",
    "1e91f0bb74358be6",
    "9ef47c8fe4a7ea41",
-   "691a11e76c4c4bfa"
+   "691a11e76c4c4bfa",
+   "a63081e8dbef763a",
+   "4e46882cac62eff3"
   ]
  },
  "meta": {
-  "updatedAt": "2027-01-01T20:16:46.987Z",
-  "latest": 51.2,
+  "updatedAt": "2027-01-02T01:27:47.659Z",
+  "latest": 50.8,
   "latestDate": "2027-01-02",
-  "articlesToday": 122,
-  "newThisRun": 128,
-  "ruleOverridesThisRun": 14,
-  "ruleOverridesToday": 14,
+  "articlesToday": 124,
+  "newThisRun": 2,
+  "ruleOverridesThisRun": 1,
+  "ruleOverridesToday": 15,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
    "antaranews.com": 5,
    "tempo.co": 16,
-   "cnbcindonesia.com": 75,
-   "detik.com": 18,
+   "cnbcindonesia.com": 74,
+   "detik.com": 19,
    "republika.co.id": 14
   },
   "liveDays": 28,
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.123,
+   "pNeg": 0.129,
    "baselineMean": 0.153,
    "baselineSd": 0.037,
-   "zNeg": -0.82,
-   "zVol": 1.46,
+   "zNeg": -0.66,
+   "zVol": 0.73,
    "baselineDays": 27,
    "priorWeight": 0.21,
    "prior": {
@@ -3175,11 +3177,40 @@
    "republika.co.id": 1
   },
   "notes": [
-   "riwayat GDELT gagal (HTTP 429)",
    "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "a63081e8dbef763a",
+   "date": "2027-01-02",
+   "headline": "Menteri Pendidikan Mundur Gegara Lakukan Penggalangan Dana",
+   "url": "https://www.cnbcindonesia.com/news/20270102062809-4-799133/menteri-pendidikan-mundur-gegara-lakukan-penggalangan-dana",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2027-01-01T23:40:00.000Z",
+   "collected": "2027-01-02T01:27:47.659Z",
+   "label": "negative",
+   "score": null,
+   "rule": "mundur",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "4e46882cac62eff3",
+   "date": "2027-01-02",
+   "headline": "Anggota DPR Minta Pemerintah RI Tekan AS Akhiri Invasi ke Kuba",
+   "url": "https://news.detik.com/berita/d-8823649/anggota-dpr-minta-pemerintah-ri-tekan-as-akhiri-invasi-ke-kuba",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2027-01-01T22:01:36.000Z",
+   "collected": "2027-01-02T01:27:47.659Z",
+   "label": "neutral",
+   "score": 0.918,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "0c2ca3e884e80b1c",
    "date": "2027-01-02",
@@ -12149,36 +12180,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "luar"
-  },
-  {
-   "id": "b2b3ee851886dc9e",
-   "date": "2026-12-31",
-   "headline": "Ingin kuliah kriminologi ? Ini daftar kampus negeri dan jenjangnya",
-   "url": "https://www.antaranews.com/berita/5944052/ingin-kuliah-kriminologi-ini-daftar-kampus-negeri-dan-jenjangnya",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.906,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "92c0c6f7ae02125d",
-   "date": "2026-12-31",
-   "headline": "KIP Kuliah 2027 : Syarat ekonomi , desil DTSEN , dan cara daftar",
-   "url": "https://www.antaranews.com/berita/5944121/kip-kuliah-2027-syarat-ekonomi-desil-dtsen-dan-cara-daftar",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
   }
  ],
  "terms": {
@@ -12247,7 +12248,7 @@
    ],
    [
     "pemerintah",
-    23
+    24
    ],
    [
     "siapkan",
