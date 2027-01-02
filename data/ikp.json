@@ -2963,11 +2963,11 @@
   },
   {
    "date": "2027-01-02",
-   "raw": 47.1,
-   "n": 124,
-   "pos": 12,
-   "neu": 96,
-   "neg": 16,
+   "raw": 44.1,
+   "n": 134,
+   "pos": 13,
+   "neu": 103,
+   "neg": 18,
    "source": "live",
    "bySource": {
     "antaranews.com": {
@@ -2982,12 +2982,12 @@
     },
     "cnbcindonesia.com": {
      "pos": 6,
-     "neu": 49,
-     "neg": 15
+     "neu": 50,
+     "neg": 17
     },
     "detik.com": {
-     "pos": 3,
-     "neu": 15,
+     "pos": 4,
+     "neu": 21,
      "neg": 1
     },
     "republika.co.id": {
@@ -2996,8 +2996,8 @@
      "neg": 0
     }
    },
-   "foreign": 6,
-   "value": 50.8
+   "foreign": 9,
+   "value": 49.9
   }
  ],
  "today": {
@@ -3132,23 +3132,36 @@
    "9ef47c8fe4a7ea41",
    "691a11e76c4c4bfa",
    "a63081e8dbef763a",
-   "4e46882cac62eff3"
+   "4e46882cac62eff3",
+   "532bf9c3eed81669",
+   "69f05c324636d471",
+   "b5707df47ce342d7",
+   "24e807e1a075712d",
+   "88cfcaa91809d581",
+   "6896de36353dc388",
+   "e1716fbd951824da",
+   "8be0bef38cd084cd",
+   "09d373bff0169d0d",
+   "3f9e198c7b0f189b",
+   "f0f913e3f7a58f3a",
+   "4c8ea39d7ddbe9ac",
+   "7177cabd3fcb31d6"
   ]
  },
  "meta": {
-  "updatedAt": "2027-01-02T01:27:47.659Z",
-  "latest": 50.8,
+  "updatedAt": "2027-01-02T08:19:41.279Z",
+  "latest": 49.9,
   "latestDate": "2027-01-02",
-  "articlesToday": 124,
-  "newThisRun": 2,
-  "ruleOverridesThisRun": 1,
-  "ruleOverridesToday": 15,
+  "articlesToday": 134,
+  "newThisRun": 13,
+  "ruleOverridesThisRun": 3,
+  "ruleOverridesToday": 18,
   "method": "lokal:w11wo/indonesian-roberta-base-sentiment-classifier+leksikon-politik",
   "sources": {
    "gdelt": 0,
    "antaranews.com": 5,
    "tempo.co": 16,
-   "cnbcindonesia.com": 74,
+   "cnbcindonesia.com": 71,
    "detik.com": 19,
    "republika.co.id": 14
   },
@@ -3156,11 +3169,11 @@
   "proxyDays": 0,
   "formula": "IKP = 50 + 12·(0,7·z_neg + 0,3·z_volume), 0–100, EWMA λ=0,3; 50 = normal terhadap acuan",
   "relative": {
-   "pNeg": 0.129,
+   "pNeg": 0.134,
    "baselineMean": 0.153,
    "baselineSd": 0.037,
-   "zNeg": -0.66,
-   "zVol": 0.73,
+   "zNeg": -0.52,
+   "zVol": -0.43,
    "baselineDays": 27,
    "priorWeight": 0.21,
    "prior": {
@@ -3168,19 +3181,215 @@
     "pNegSd": 0.06
    }
   },
-  "foreignToday": 6,
+  "foreignToday": 9,
   "ceremonialSkipped": {
    "antaranews.com": 1,
    "tempo.co": 7,
-   "cnbcindonesia.com": 1,
+   "cnbcindonesia.com": 0,
    "detik.com": 0,
    "republika.co.id": 1
   },
   "notes": [
+   "riwayat GDELT gagal (HTTP 429)",
    "GDELT gagal (HTTP 429)"
   ]
  },
  "items": [
+  {
+   "id": "532bf9c3eed81669",
+   "date": "2027-01-02",
+   "headline": "Sudah Dimakzulkan, Anak Eks Presiden Ngotot Dirinya Masih Wapres",
+   "url": "https://www.cnbcindonesia.com/news/20270102125408-4-799186/sudah-dimakzulkan-anak-eks-presiden-ngotot-dirinya-masih-wapres",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2027-01-02T06:45:00.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "negative",
+   "score": 0.497,
+   "rule": null,
+   "modelLabel": "negative",
+   "scope": "dalam"
+  },
+  {
+   "id": "69f05c324636d471",
+   "date": "2027-01-02",
+   "headline": "Trump Sebut Mojtaba Khamenei Kemungkinan Tewas dalam Serangan ke Iran",
+   "url": "https://www.cnbcindonesia.com/news/20270102105155-4-799167/trump-sebut-mojtaba-khamenei-kemungkinan-tewas-dalam-serangan-ke-iran",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2027-01-02T04:30:00.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "negative",
+   "score": null,
+   "rule": "tewas",
+   "modelLabel": "neutral",
+   "scope": "luar"
+  },
+  {
+   "id": "b5707df47ce342d7",
+   "date": "2027-01-02",
+   "headline": "Timur Tengah Mencekam, AS Minta Para Diplomat Cari Tempat Berlindung",
+   "url": "https://www.cnbcindonesia.com/news/20270102104236-4-799166/timur-tengah-mencekam-as-minta-para-diplomat-cari-tempat-berlindung",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2027-01-02T04:15:00.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "neutral",
+   "score": 0.876,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "luar"
+  },
+  {
+   "id": "24e807e1a075712d",
+   "date": "2027-01-02",
+   "headline": "AS Keluarkan Peringatan Darurat, Jangan Pergi ke 5 Negara Timteng Ini",
+   "url": "https://www.cnbcindonesia.com/news/20270102091031-4-799159/as-keluarkan-peringatan-darurat-jangan-pergi-ke-5-negara-timteng-ini",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2027-01-02T02:30:00.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "negative",
+   "score": null,
+   "rule": "darurat",
+   "modelLabel": "neutral",
+   "scope": "luar"
+  },
+  {
+   "id": "88cfcaa91809d581",
+   "date": "2027-01-02",
+   "headline": "Tentara Terbukti Cuan Rp7,3 M Usai Taruhan Presiden Bakal Ditangkap",
+   "url": "https://www.cnbcindonesia.com/market/20270102111638-17-799177/tentara-terbukti-cuan-rp73-m-usai-taruhan-presiden-bakal-ditangkap",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2027-01-02T05:00:00.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "negative",
+   "score": null,
+   "rule": "ditangkap",
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "6896de36353dc388",
+   "date": "2027-01-02",
+   "headline": "Ekonom Sebut Rupiah Jadi Penyerap Guncangan Ekonomi Nasional",
+   "url": "https://www.cnbcindonesia.com/market/20270102102618-17-799165/ekonom-sebut-rupiah-jadi-penyerap-guncangan-ekonomi-nasional",
+   "source": "cnbcindonesia.com",
+   "via": "rss",
+   "published": "2027-01-02T03:29:36.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "neutral",
+   "score": 0.996,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "e1716fbd951824da",
+   "date": "2027-01-02",
+   "headline": "Anggota DPR Dukung Kapolri Bersihkan Polri, Usut Dalang Serangan Personal",
+   "url": "https://news.detik.com/berita/d-8823994/anggota-dpr-dukung-kapolri-bersihkan-polri-usut-dalang-serangan-personal",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2027-01-02T07:06:27.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "neutral",
+   "score": 0.987,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "8be0bef38cd084cd",
+   "date": "2027-01-02",
+   "headline": "Legislator Dukung Kapolri Tak Gentar Hadapi Perlawanan Saat Benahi Polri",
+   "url": "https://news.detik.com/berita/d-8823898/legislator-dukung-kapolri-tak-gentar-hadapi-perlawanan-saat-benahi-polri",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2027-01-02T05:25:23.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "neutral",
+   "score": 0.986,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "09d373bff0169d0d",
+   "date": "2027-01-02",
+   "headline": "Polri Catat Ada 148 Kecelakaan di Hari Pertama 2027, Korban Jiwa 31 Orang",
+   "url": "https://news.detik.com/berita/d-8823856/polri-catat-ada-148-kecelakaan-di-hari-pertama-2027-korban-jiwa-31-orang",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2027-01-02T04:41:30.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "neutral",
+   "score": 0.997,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "3f9e198c7b0f189b",
+   "date": "2027-01-02",
+   "headline": "Legislator Dukung Kapolri, Yakin Serangan Personal Ulah Pihak Tak Ingin RI Aman",
+   "url": "https://news.detik.com/berita/d-8823815/legislator-dukung-kapolri-yakin-serangan-personal-ulah-pihak-tak-ingin-ri-aman",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2027-01-02T03:44:24.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "positive",
+   "score": 0.909,
+   "rule": null,
+   "modelLabel": "positive",
+   "scope": "dalam"
+  },
+  {
+   "id": "f0f913e3f7a58f3a",
+   "date": "2027-01-02",
+   "headline": "Poengky Indarti: Reformasi Kultural Jadi Kunci Keberhasilan Reformasi Polri Jilid 2",
+   "url": "https://news.detik.com/berita/d-8823764/poengky-indarti-reformasi-kultural-jadi-kunci-keberhasilan-reformasi-polri-jilid-2",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2027-01-02T02:18:39.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "neutral",
+   "score": 0.975,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "4c8ea39d7ddbe9ac",
+   "date": "2027-01-02",
+   "headline": "PKB Yakin Kapolri Tak Gentar terhadap Serangan Personal yang Masif",
+   "url": "https://news.detik.com/berita/d-8823754/pkb-yakin-kapolri-tak-gentar-terhadap-serangan-personal-yang-masif",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2027-01-02T01:59:51.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "neutral",
+   "score": 0.972,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
+  {
+   "id": "7177cabd3fcb31d6",
+   "date": "2027-01-02",
+   "headline": "Komisi I DPR Minta Pemerintah Siapkan Skenario Evakuasi WNI di Kuba",
+   "url": "https://news.detik.com/berita/d-8823743/komisi-i-dpr-minta-pemerintah-siapkan-skenario-evakuasi-wni-di-kuba",
+   "source": "detik.com",
+   "via": "rss",
+   "published": "2027-01-02T01:56:15.000Z",
+   "collected": "2027-01-02T08:19:41.279Z",
+   "label": "neutral",
+   "score": 0.991,
+   "rule": null,
+   "modelLabel": "neutral",
+   "scope": "dalam"
+  },
   {
    "id": "a63081e8dbef763a",
    "date": "2027-01-02",
@@ -11985,201 +12194,6 @@
    "rule": null,
    "modelLabel": "neutral",
    "scope": "dalam"
-  },
-  {
-   "id": "ffa3208dbcaa2d96",
-   "date": "2026-12-31",
-   "headline": "BPS : Inflasi Indonesia Lebih Rendah dari Vietnam dan Thailand",
-   "url": "https://www.metrotvnews.com/read/kM6CgRjJ-bps-inflasi-indonesia-lebih-rendah-dari-vietnam-dan-thailand",
-   "source": "metrotvnews.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:30:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.961,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "8805243d5aae6d8f",
-   "date": "2026-12-31",
-   "headline": "DPRD Surabaya Siapkan 20 Raperda pada 2027 , Perlindungan Disabilitas Jadi Prioritas",
-   "url": "https://beritajatim.com/dprd-surabaya-siapkan-20-raperda-pada-2027-perlindungan-disabilitas-jadi-prioritas",
-   "source": "beritajatim.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:30:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "35572e240f56698e",
-   "date": "2026-12-31",
-   "headline": "Daya Beli Masyarakat RI Ternyata Masih Kuat , Apa Buktinya ? ",
-   "url": "https://www.beritasatu.com/ekonomi/3052854/daya-beli-masyarakat-ri-ternyata-masih-kuat-apa-buktinya",
-   "source": "beritasatu.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "positive",
-   "score": 0.993,
-   "rule": null,
-   "modelLabel": "positive",
-   "scope": "dalam"
-  },
-  {
-   "id": "7ac8b68cfd924150",
-   "date": "2026-12-31",
-   "headline": "Ancaman Terorisme Bergeser , 1 . 524 Anak Terpapar Ekstremisme",
-   "url": "https://www.beritasatu.com/nasional/3052873/ancaman-terorisme-bergeser-1524-anak-terpapar-ekstremisme",
-   "source": "beritasatu.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "negative",
-   "score": 0.984,
-   "rule": null,
-   "modelLabel": "negative",
-   "scope": "dalam"
-  },
-  {
-   "id": "e1768daff10805da",
-   "date": "2026-12-31",
-   "headline": "Dari Nikel ke Baterai , Hilirisasi Serap 15 Ribu Pekerja dan Dongkrak Ekspor hingga Hampir USD40 Miliar",
-   "url": "https://www.antaranews.com/berita/5944106/dari-nikel-ke-baterai-hilirisasi-serap-15-ribu-pekerja-dan-dongkrak-ekspor-hingga-hampir-usd40-miliar",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.995,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "eb94d608efca7648",
-   "date": "2026-12-31",
-   "headline": "Kawal Program Prioritas Prabowo di Desa , Peran Pendamping Desa Jadi Kunci",
-   "url": "https://ekbis.sindonews.com/read/1788905/34/kawal-program-prioritas-prabowo-di-desa-peran-pendamping-desa-jadi-kunci-1798697522",
-   "source": "ekbis.sindonews.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "75d852688ffc2938",
-   "date": "2026-12-31",
-   "headline": "Thareq Kemal Habibie , Putra Mantan Presiden BJ Habibie Meninggal Dunia",
-   "url": "https://nasional.sindonews.com/read/1788881/15/thareq-kemal-habibie-putra-mantan-presiden-bj-habibie-meninggal-dunia-1798697535",
-   "source": "nasional.sindonews.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.975,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "9e05a85800c28315",
-   "date": "2026-12-31",
-   "headline": "15 Perjalanan KA Daop 8 Surabaya Terhenti Imbas Gempa Trenggalek M 6 , 8",
-   "url": "https://www.beritasatu.com/jatim/3052832/15-perjalanan-ka-daop-8-surabaya-terhenti-imbas-gempa-trenggalek-m-68",
-   "source": "beritasatu.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "2b70ecd16fdce614",
-   "date": "2026-12-31",
-   "headline": "Soal subsidi energi , Bakom : Pemerintah masih amati dinamika geopolitik",
-   "url": "https://www.antaranews.com/berita/5944163/soal-subsidi-energi-bakom-pemerintah-masih-amati-dinamika-geopolitik",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "17b0df9853434dc0",
-   "date": "2026-12-31",
-   "headline": "9 Acara Malam Tahun Baru 2027 di Jakarta , Ada Konser dan Kembang Api",
-   "url": "https://www.beritasatu.com/dki-jakarta/3052857/9-acara-malam-tahun-baru-2027-di-jakarta-ada-konser-dan-kembang-api",
-   "source": "beritasatu.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.995,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "e3fefe22f9025d6c",
-   "date": "2026-12-31",
-   "headline": "Polda Metro Siagakan 3 . 357 Personel Amankan Malam Tahun Baru 2027",
-   "url": "https://www.beritasatu.com/dki-jakarta/3052876/polda-metro-siagakan-3357-personel-amankan-malam-tahun-baru-2027",
-   "source": "beritasatu.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.999,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "dalam"
-  },
-  {
-   "id": "5b9be80ba553ffc4",
-   "date": "2026-12-31",
-   "headline": "Hormuz Bergejolak , Pemerintah Alihkan Impor LPG ke Amerika dan Perluas Pemasok Minyak",
-   "url": "https://www.antaranews.com/berita/5944097/hormuz-bergejolak-pemerintah-alihkan-impor-lpg-ke-amerika-dan-perluas-pemasok-minyak",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.998,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "luar"
-  },
-  {
-   "id": "dc91c570332f1e80",
-   "date": "2026-12-31",
-   "headline": "Ekonomi Juga Harus Bebas Aktif , Bahlil Jelaskan Alasan Kontrak Energi dengan Rusia",
-   "url": "https://www.antaranews.com/berita/5944094/ekonomi-juga-harus-bebas-aktif-bahlil-jelaskan-alasan-kontrak-energi-dengan-rusia",
-   "source": "antaranews.com",
-   "via": "gdelt",
-   "published": "2026-12-31T07:15:00Z",
-   "collected": "2026-12-31T09:01:03.451Z",
-   "label": "neutral",
-   "score": 0.859,
-   "rule": null,
-   "modelLabel": "neutral",
-   "scope": "luar"
   }
  ],
  "terms": {
@@ -12229,18 +12243,22 @@
     6
    ],
    [
-    "ancaman",
+    "presiden",
     5
    ]
   ],
   "neutral": [
    [
     "prabowo",
-    31
+    30
    ],
    [
     "malam",
-    28
+    26
+   ],
+   [
+    "kapolri",
+    25
    ],
    [
     "ojk",
@@ -12259,27 +12277,23 @@
     22
    ],
    [
-    "kapolri",
-    22
+    "dukung",
+    17
    ],
    [
     "kasus",
     17
    ],
    [
-    "presiden",
-    16
-   ],
-   [
     "saham",
     16
    ],
    [
-    "bupati",
+    "presiden",
     15
    ],
    [
-    "dukung",
+    "bupati",
     15
    ]
   ],
@@ -12317,10 +12331,6 @@
     3
    ],
    [
-    "ternyata",
-    3
-   ],
-   [
     "melonjak",
     3
    ],
@@ -12331,9 +12341,13 @@
    [
     "istana",
     3
+   ],
+   [
+    "pesta",
+    3
    ]
   ]
  },
  "schema": 5,
- "gdeltBackfillAt": "2027-01-01T20:16:46.987Z"
+ "gdeltBackfillAt": "2027-01-02T08:19:41.279Z"
 }
