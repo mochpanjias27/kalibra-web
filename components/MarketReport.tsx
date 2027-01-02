@@ -33,7 +33,7 @@ function useMarket() {
   const [m, setM] = useState<Market | null>(null);
   useEffect(() => {
     let alive = true;
-    const load = () => fetch("/api/market").then((r) => r.json()).then((j) => alive && setM(j)).catch(() => alive && setM({ ok: false }));
+    const load = () => fetch(`/api/market?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" }).then((r) => r.json()).then((j) => alive && setM(j)).catch(() => alive && setM({ ok: false }));
     load();
     const t = setInterval(load, 5 * 60 * 1000); // segarkan tiap 5 menit selama halaman terbuka
     return () => { alive = false; clearInterval(t); };

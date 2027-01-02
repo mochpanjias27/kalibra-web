@@ -4,6 +4,9 @@ import { fetchRepoJson } from "@/lib/repoData";
 // Riwayat harian dari data/market.json (ditulis GitHub Actions tiap 30 menit),
 // lalu harga terkini diperbarui langsung dari Yahoo Finance (cache 5 menit).
 export const revalidate = 300;
+// Jangan simpan respons rute di cache ISR: sebelumnya respons lama (11 Des 2026) terus disajikan
+// karena regenerasi di latar belakang tidak berjalan. Data repo tetap di-cache 5 menit lewat fetch.
+export const dynamic = "force-dynamic";
 
 type Inst = {
   name: string; desc: string; unit: string; decimals: number; inverse?: boolean; source: string | null;
@@ -52,7 +55,7 @@ export async function GET() {
       if (q.intraday.length) inst.intraday = q.intraday;
       inst.live = true;
     }));
-    return NextResponse.json({ ok: true, ...data }, { headers: { "cache-control": "public, s-maxage=300, stale-while-revalidate=900" } });
+    return NextResponse.json({ ok: true, ...data }, { headers: { "cache-control": "public, max-age=0, s-maxage=120, stale-while-revalidate=60" } });
   } catch {
     return NextResponse.json({ ok: false });
   }
